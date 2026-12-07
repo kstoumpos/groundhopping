@@ -3,6 +3,8 @@ module.exports = {
   content: [
     './*.php',
     './template-parts/**/*.php',
+    './inc/**/*.php', // inc/i18n.php renders the language switcher markup
+    './assets/js/**/*.js', // match-finder.js toggles classes at runtime; scan it so those utilities actually get compiled
   ],
   theme: {
     // extend (not override) as of the homepage redesign: the new design
@@ -13,13 +15,25 @@ module.exports = {
     // detail pages, not yet redesigned.
     extend: {
       colors: {
-        'amf-red': '#d90429',
-        'hazard-yellow': '#ffd60a',
-        'spray-neon': '#00f5d4',
-        'wfl-purple': '#a855f7',
-        'concrete-dark': '#0a0b0d',
-        'card-dark': '#121316',
-        'paper-light': '#eaeae2',
+        // Logo palette (Nov 2026 refresh #2 — resampled directly from the
+        // new "ultras badge" crest: a near-black navy background, a
+        // distressed parchment-cream ring, a vivid flame-orange flare and
+        // an emerald green double stripe. Same token names as before, so
+        // every template keeps working unchanged — only the hex values
+        // moved, closer to the actual badge than the previous refresh.
+        'amf-red': '#e8511e',
+        // Accessibility (Dec 2026): a deeper cut of the same flame orange for
+        // anything that carries white text, or orange text on white/cream.
+        // #e8511e only reaches 3.7:1 against white; this reaches 5.1:1
+        // (WCAG AA). Plain amf-red stays for large display text, borders
+        // and bars on the navy, where it already passes.
+        'amf-red-deep': '#c4420f',
+        'hazard-yellow': '#f4883f',
+        'spray-neon': '#00a862',
+        'wfl-purple': '#9333ea', // was #a855f7 (3.96:1 under white text); now 5.4:1
+        'concrete-dark': '#0a2440',
+        'card-dark': '#123355',
+        'paper-light': '#f3e2c8',
 
         // Unused by any current template; kept for a future status-badge
         // pattern (e.g. a "live now" indicator distinct from amf-red).
@@ -28,11 +42,19 @@ module.exports = {
       },
       fontFamily: {
         // Homepage / header / footer:
-        display: ['"Chakra Petch"', 'sans-serif'],
-        mono: ['"IBM Plex Mono"', 'monospace'],
-        tag: ['"Permanent Marker"', 'cursive'],
+        // Second family in each stack = Greek fallback (the first has no
+        // Greek glyphs); loaded in ag_enqueue_fonts() in functions.php.
+        display: ['"Chakra Petch"', 'Tektur', 'sans-serif'],
+        mono: ['"IBM Plex Mono"', '"Noto Sans Mono"', 'monospace'],
+        tag: ['"Permanent Marker"', 'Tektur', 'cursive'],
+        // The crest badge's own ring lettering — a heavy vintage slab
+        // (flared serif feet on straight strokes). Reserved for the few
+        // spots that ARE the badge's voice (the ticker, the text-logo
+        // fallback) rather than swapped in site-wide, so it reads as a
+        // deliberate echo of the mark, not a full typeface change.
+        crest: ['"Alfa Slab One"', '"Roboto Slab"', 'serif'],
         // Still used on grounds / campaign detail pages, not yet redesigned:
-        label: ['Oswald', 'Arial Narrow', 'system-ui', 'sans-serif'],
+        label: ['Oswald', '"Sofia Sans Extra Condensed"', 'Arial Narrow', 'system-ui', 'sans-serif'],
         sans: ['Inter', 'system-ui', '-apple-system', 'sans-serif'],
       },
       borderRadius: {

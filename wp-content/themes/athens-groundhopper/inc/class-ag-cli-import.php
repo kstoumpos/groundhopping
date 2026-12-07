@@ -11,10 +11,16 @@
  *   wp ag-import fixtures      data/fixtures.csv
  *   wp ag-import campaigns     data/campaigns.csv
  *   wp ag-import competitions  data/competitions.csv
+ *   wp ag-import coordinates   data/coordinates.csv
+ *   wp ag-import logos         data/logos.csv
+ *   wp ag-import names-en      data/names-en.csv
  *
  * Run them in that order — clubs reference grounds by title, fixtures
  * reference both clubs and grounds, campaigns reference grounds,
- * competitions reference clubs.
+ * competitions reference clubs. coordinates and names-en can run any time
+ * after clubs/grounds (both match by post ID, not title — see each
+ * subcommand's own docblock). logos can run any time after clubs (it
+ * matches by club title, same as fixtures/competitions).
  *
  * Common flags on every subcommand:
  *   --status=<status>   Post status for created/updated posts. Default: publish.
@@ -29,7 +35,9 @@
  * @package Athens_Groundhopper
  */
 
-if ( ! defined( 'WP_CLI' ) || ! WP_CLI ) {
+// Loaded under WP-CLI, or on demand by Tools → Groundhopping Sync
+// (inc/class-ag-admin-sync.php), which defines AG_ADMIN_IMPORT first.
+if ( ( ! defined( 'WP_CLI' ) || ! WP_CLI ) && ! defined( 'AG_ADMIN_IMPORT' ) ) {
 	return;
 }
 
@@ -552,6 +560,304 @@ class Athens_Groundhopper_Import_Command {
 		return (int) $result['term_id'];
 	}
 
+	/**
+	 * Apply geocoded latitude/longitude coordinates to existing Ground
+	 * posts. Unlike every other subcommand here, rows are matched by
+	 * WordPress post ID, not title — this file is meant to be generated
+	 * from data already read out of this same site (e.g. via the REST
+	 * API), so the ID is already known and exact, and matching this way
+	 * sidesteps accent/case title-matching edge cases entirely.
+	 *
+	 * ## OPTIONS
+	 *
+	 * <file>
+	 * : Path to the CSV file.
+	 *
+	 * [--dry-run]
+	 * : Preview only, writes nothing.
+	 *
+	 * [--force]
+	 * : Overwrite coordinates that are already set (non-zero). Without
+	 * this flag, a ground that already has ag_lat/ag_lng set is left
+	 * alone and reported as skipped, so re-running the same file never
+	 * clobbers a hand-corrected pin.
+	 *
+	 * ## CSV COLUMNS
+	 *
+	 * id (required — the Ground post ID), lat (required), lng (required),
+	 * title (optional, for your own reference only — never used for
+	 * matching)
+	 *
+	 * ## EXAMPLES
+	 *
+	 *     wp ag-import coordinates data/coordinates.csv --dry-run
+	 *     wp ag-import coordinates data/coordinates.csv
+	 *
+	 * @when after_wp_load
+	 */
+	public function coordinates( $args, $assoc_args ) {
+		$this->prepare_flags( $assoc_args );
+		$force = isset( $assoc_args['force'] );
+		$rows  = $this->read_csv( $args[0] );
+
+		$counts = array(
+			'updated' => 0,
+			'skipped' => 0,
+		);
+
+		foreach ( $rows as $i => $row ) {
+			$line = $i + 2;
+
+			$post_id = (int) ( $row['id'] ?? 0 );
+			$lat     = $row['lat'] ?? '';
+			$lng     = $row['lng'] ?? '';
+
+			if ( $post_id < 1 || ! is_numeric( $lat ) || ! is_numeric( $lng ) ) {
+				WP_CLI::warning( "Row {$line}: missing/invalid id, lat, or lng — skipped." );
+				++$counts['skipped'];
+				continue;
+			}
+
+			$post = get_post( $post_id );
+			if ( ! $post || 'ground' !== $post->post_type ) {
+				WP_CLI::warning( "Row {$line}: post #{$post_id} is not a Ground (or doesn't exist) — skipped." );
+				++$counts['skipped'];
+				continue;
+			}
+
+			$existing_lat = get_post_meta( $post_id, 'ag_lat', true );
+			$existing_lng = get_post_meta( $post_id, 'ag_lng', true );
+			$already_set  = ( '' !== $existing_lat && 0.0 !== (float) $existing_lat )
+				|| ( '' !== $existing_lng && 0.0 !== (float) $existing_lng );
+
+			if ( $already_set && ! $force ) {
+				WP_CLI::log( "Skipped \"{$post->post_title}\" (#{$post_id}) — already has coordinates, use --force to overwrite." );
+				++$counts['skipped'];
+				continue;
+			}
+
+			if ( $this->dry_run ) {
+				WP_CLI::log( "[dry-run] Would set \"{$post->post_title}\" (#{$post_id}) to {$lat}, {$lng}." );
+				++$counts['updated'];
+				continue;
+			}
+
+			update_post_meta( $post_id, 'ag_lat', (float) $lat );
+			update_post_meta( $post_id, 'ag_lng', (float) $lng );
+
+			++$counts['updated'];
+			WP_CLI::log( "Set \"{$post->post_title}\" (#{$post_id}) to {$lat}, {$lng}." );
+		}
+
+		WP_CLI::success(
+			sprintf(
+				'Coordinates — %d updated, %d skipped%s.',
+				$counts['updated'],
+				$counts['skipped'],
+				$this->dry_run ? ' (dry run)' : ''
+			)
+		);
+	}
+
+	/**
+	 * Apply an 'ag_name_en' English display name to existing Club or Ground
+	 * posts. Like coordinates(), rows are matched by WordPress post ID, not
+	 * title — this file is meant to be generated from data already read out
+	 * of this same site (e.g. via the REST API), so the ID is already known
+	 * and exact.
+	 *
+	 * 'ag_name_en' is purely additive: the Greek post_title stays canonical
+	 * for permalinks/slugs and for the title-matching the weekly union-site
+	 * fixture sync and every other subcommand here rely on. See
+	 * ag_display_name() in functions.php, which every front-end template
+	 * calls instead of get_the_title() to show a club or ground's name.
+	 *
+	 * ## OPTIONS
+	 *
+	 * <file>
+	 * : Path to the CSV file.
+	 *
+	 * [--dry-run]
+	 * : Preview only, writes nothing.
+	 *
+	 * [--force]
+	 * : Overwrite an ag_name_en that's already set. Without this flag, a
+	 * post that already has one is left alone and reported as skipped, so
+	 * re-running the same file never clobbers a hand-corrected name.
+	 *
+	 * ## CSV COLUMNS
+	 *
+	 * id (required — the Club or Ground post ID), type (required — "club"
+	 * or "ground"), name_en (required), title (optional, for your own
+	 * reference only — never used for matching)
+	 *
+	 * ## EXAMPLES
+	 *
+	 *     wp ag-import names-en data/names-en.csv --dry-run
+	 *     wp ag-import names-en data/names-en.csv
+	 *     wp ag-import names-en data/names-en.csv --force
+	 *
+	 * @when after_wp_load
+	 * @subcommand names-en
+	 */
+	public function names_en( $args, $assoc_args ) {
+		$this->prepare_flags( $assoc_args );
+		$force = isset( $assoc_args['force'] );
+		$rows  = $this->read_csv( $args[0] );
+
+		$counts = array(
+			'updated' => 0,
+			'skipped' => 0,
+		);
+
+		foreach ( $rows as $i => $row ) {
+			$line = $i + 2;
+
+			$post_id = (int) ( $row['id'] ?? 0 );
+			$type    = trim( $row['type'] ?? '' );
+			$name_en = trim( $row['name_en'] ?? '' );
+
+			if ( $post_id < 1 || ! in_array( $type, array( 'club', 'ground' ), true ) || '' === $name_en ) {
+				WP_CLI::warning( "Row {$line}: missing/invalid id, type, or name_en — skipped." );
+				++$counts['skipped'];
+				continue;
+			}
+
+			$post = get_post( $post_id );
+			if ( ! $post || $type !== $post->post_type ) {
+				WP_CLI::warning( "Row {$line}: post #{$post_id} is not a " . ucfirst( $type ) . " (or doesn't exist) — skipped." );
+				++$counts['skipped'];
+				continue;
+			}
+
+			$existing = get_post_meta( $post_id, 'ag_name_en', true );
+			if ( '' !== $existing && ! $force ) {
+				WP_CLI::log( "Skipped \"{$post->post_title}\" (#{$post_id}) — already has an English name (\"{$existing}\"), use --force to overwrite." );
+				++$counts['skipped'];
+				continue;
+			}
+
+			if ( $this->dry_run ) {
+				WP_CLI::log( "[dry-run] Would set \"{$post->post_title}\" (#{$post_id}) English name to \"{$name_en}\"." );
+				++$counts['updated'];
+				continue;
+			}
+
+			update_post_meta( $post_id, 'ag_name_en', sanitize_text_field( $name_en ) );
+
+			++$counts['updated'];
+			WP_CLI::log( "Set \"{$post->post_title}\" (#{$post_id}) English name to \"{$name_en}\"." );
+		}
+
+		WP_CLI::success(
+			sprintf(
+				'English names — %d updated, %d skipped%s.',
+				$counts['updated'],
+				$counts['skipped'],
+				$this->dry_run ? ' (dry run)' : ''
+			)
+		);
+	}
+
+	/**
+	 * Bulk-attach Club logos (the club's featured image) from a CSV, so you
+	 * don't have to open every club in wp-admin and set it by hand.
+	 *
+	 * ## OPTIONS
+	 *
+	 * <file>
+	 * : Path to the CSV file.
+	 *
+	 * [--dry-run]
+	 * : Preview only, writes nothing — still fetches/copies nothing either,
+	 * just resolves club titles and reports what it would do.
+	 *
+	 * [--force]
+	 * : Overwrite a logo that's already set. Without this flag, a club that
+	 * already has a featured image is left alone and reported as skipped,
+	 * so re-running the same file never clobbers a logo you set by hand.
+	 *
+	 * ## CSV COLUMNS
+	 *
+	 * club (required — must match an existing Club's title exactly, or
+	 * closely enough for the accent/case-insensitive fallback match used
+	 * everywhere else in this importer), logo (required — either an
+	 * http(s) URL to download, or a path to a file already on this
+	 * machine; a relative path is resolved against the directory you run
+	 * `wp` from, same as the CSV file argument itself)
+	 *
+	 * ## EXAMPLES
+	 *
+	 *     wp ag-import logos data/logos.csv --dry-run
+	 *     wp ag-import logos data/logos.csv
+	 *     wp ag-import logos data/logos.csv --force
+	 *
+	 * @when after_wp_load
+	 */
+	public function logos( $args, $assoc_args ) {
+		$this->prepare_flags( $assoc_args );
+		$force = isset( $assoc_args['force'] );
+		$rows  = $this->read_csv( $args[0] );
+
+		$counts = array(
+			'attached' => 0,
+			'skipped'  => 0,
+			'failed'   => 0,
+		);
+
+		foreach ( $rows as $i => $row ) {
+			$line  = $i + 2;
+			$title = trim( $row['club'] ?? '' );
+			$logo  = trim( $row['logo'] ?? '' );
+
+			if ( '' === $title || '' === $logo ) {
+				WP_CLI::warning( "Row {$line}: missing club or logo — skipped." );
+				++$counts['skipped'];
+				continue;
+			}
+
+			$club_id = $this->find_post_id_by_title( 'club', $title );
+			if ( ! $club_id ) {
+				WP_CLI::warning( "Row {$line}: club \"{$title}\" not found — import clubs.csv first. Skipped." );
+				++$counts['skipped'];
+				continue;
+			}
+
+			if ( has_post_thumbnail( $club_id ) && ! $force ) {
+				WP_CLI::log( "Skipped \"{$title}\" (#{$club_id}) — already has a logo, use --force to overwrite." );
+				++$counts['skipped'];
+				continue;
+			}
+
+			if ( $this->dry_run ) {
+				WP_CLI::log( "[dry-run] Would set \"{$title}\" (#{$club_id}) logo from {$logo}." );
+				++$counts['attached'];
+				continue;
+			}
+
+			$result = $this->import_club_logo( $club_id, $logo, $title );
+			if ( is_wp_error( $result ) ) {
+				WP_CLI::warning( "\"{$title}\" (#{$club_id}): {$result->get_error_message()}." );
+				++$counts['failed'];
+				continue;
+			}
+
+			set_post_thumbnail( $club_id, $result );
+			++$counts['attached'];
+			WP_CLI::log( "Set \"{$title}\" (#{$club_id}) logo from {$logo}." );
+		}
+
+		WP_CLI::success(
+			sprintf(
+				'Logos — %d attached, %d skipped, %d failed%s.',
+				$counts['attached'],
+				$counts['skipped'],
+				$counts['failed'],
+				$this->dry_run ? ' (dry run)' : ''
+			)
+		);
+	}
+
 	// ---------------------------------------------------------------
 	// Shared helpers
 	// ---------------------------------------------------------------
@@ -761,6 +1067,59 @@ class Athens_Groundhopper_Import_Command {
 			return;
 		}
 		set_post_thumbnail( $post_id, $attachment_id );
+	}
+
+	/**
+	 * Import one image (an http(s) URL, or a local file path) as a media
+	 * library attachment and return its ID — but don't set it as the
+	 * featured image (the `logos` command does that itself, since it also
+	 * needs to log/count that step separately from the import).
+	 *
+	 * Unlike maybe_set_thumbnail() above (grounds — URL only, silently
+	 * skips an unset photo_url), this always attempts the import and
+	 * returns a WP_Error on failure so the caller can report it per-row.
+	 *
+	 * @return int|WP_Error Attachment ID, or WP_Error on failure.
+	 */
+	private function import_club_logo( $post_id, $source, $title ) {
+		require_once ABSPATH . 'wp-admin/includes/media.php';
+		require_once ABSPATH . 'wp-admin/includes/file.php';
+		require_once ABSPATH . 'wp-admin/includes/image.php';
+
+		if ( preg_match( '#^https?://#i', $source ) ) {
+			return media_sideload_image( $source, $post_id, $title . ' logo', 'id' );
+		}
+
+		// A local file path — resolve it the same way the CSV argument
+		// itself is resolved, relative to the directory `wp` was run from.
+		$path = path_is_absolute( $source ) ? $source : getcwd() . '/' . $source;
+
+		if ( ! is_readable( $path ) ) {
+			return new WP_Error( 'ag_logo_not_found', "file not found or not readable: {$path}" );
+		}
+
+		// media_handle_sideload() moves (or deletes, on failure) whatever
+		// file is at tmp_name — copy to a throwaway temp file first so the
+		// user's own logo file on disk is never touched.
+		$tmp_copy = wp_tempnam( $path );
+		if ( ! copy( $path, $tmp_copy ) ) {
+			return new WP_Error( 'ag_logo_copy_failed', "couldn't copy {$path} to a temp file." );
+		}
+
+		$attachment_id = media_handle_sideload(
+			array(
+				'name'     => basename( $path ),
+				'tmp_name' => $tmp_copy,
+			),
+			$post_id,
+			$title . ' logo'
+		);
+
+		if ( is_wp_error( $attachment_id ) && file_exists( $tmp_copy ) ) {
+			@unlink( $tmp_copy ); // phpcs:ignore WordPress.PHP.NoSilencedErrors -- best-effort cleanup, failure here doesn't matter
+		}
+
+		return $attachment_id;
 	}
 
 	private function yes_no( $value ) {

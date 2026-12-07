@@ -8,7 +8,7 @@
 get_header();
 ?>
 
-<main class="bg-concrete-dark min-h-screen">
+<main id="main-content" tabindex="-1" class="bg-concrete-dark min-h-screen">
 
 	<?php
 	while ( have_posts() ) :
@@ -23,46 +23,59 @@ get_header();
 		<?php endif; ?>
 
 		<div class="max-w-[1200px] mx-auto w-full px-8 pt-8">
-			<h1 class="font-display font-normal text-h1 text-paper-light"><?php the_title(); ?></h1>
+			<h1 class="font-display font-normal text-h1 text-paper-light"><?php echo esc_html( ag_display_name( $ground_id ) ); ?></h1>
 		</div>
+
+		<?php
+		$ag_map_lat = get_post_meta( $ground_id, 'ag_lat', true );
+		$ag_map_lng = get_post_meta( $ground_id, 'ag_lng', true );
+		?>
 
 		<div class="max-w-[1200px] mx-auto w-full px-8 py-10 grid grid-cols-1 md:grid-cols-[1fr_360px] gap-12 items-start">
 
-			<div class="text-body text-zinc-400">
-				<?php the_content(); ?>
+			<div>
+
+				<?php if ( $ag_map_lat && $ag_map_lng ) : ?>
+					<div id="ag-ground-map" class="ag-card w-full h-72 mb-6"></div>
+				<?php endif; ?>
+
+				<div class="text-body text-zinc-400">
+					<?php the_content(); ?>
+				</div>
+
 			</div>
 
 			<div>
 
 				<div class="ag-card p-6 mb-6">
-					<h3 class="font-label font-semibold text-label-lg uppercase text-paper-light mb-4">Ground facts</h3>
+					<h3 class="font-label font-semibold text-label-lg uppercase text-paper-light mb-4"><?php esc_html_e( 'Ground facts', 'athens-groundhopper' ); ?></h3>
 					<dl class="text-body-sm text-zinc-400 flex flex-col gap-2">
 
 						<?php $address = get_post_meta( $ground_id, 'ag_address', true ); ?>
 						<?php if ( $address ) : ?>
-							<div class="flex justify-between gap-4"><dt>Address</dt><dd class="text-right text-paper-light"><?php echo esc_html( $address ); ?></dd></div>
+							<div class="flex justify-between gap-4"><dt><?php esc_html_e( 'Address', 'athens-groundhopper' ); ?></dt><dd class="text-right text-paper-light"><?php echo esc_html( $address ); ?></dd></div>
 						<?php endif; ?>
 
 						<?php $surface = get_post_meta( $ground_id, 'ag_surface', true ); ?>
 						<?php if ( $surface ) : ?>
-							<div class="flex justify-between gap-4"><dt>Surface</dt><dd class="text-paper-light"><?php echo esc_html( 'artificial_turf' === $surface ? 'Artificial turf' : ucfirst( $surface ) ); ?></dd></div>
+							<div class="flex justify-between gap-4"><dt><?php esc_html_e( 'Surface', 'athens-groundhopper' ); ?></dt><dd class="text-paper-light"><?php echo esc_html( ag_surface_label( $surface ) ); ?></dd></div>
 						<?php endif; ?>
 
 						<?php $length = get_post_meta( $ground_id, 'ag_length_m', true ); $width = get_post_meta( $ground_id, 'ag_width_m', true ); ?>
 						<?php if ( $length && $width ) : ?>
-							<div class="flex justify-between gap-4"><dt>Dimensions</dt><dd class="text-paper-light"><?php echo esc_html( $length . ' × ' . $width . ' m' ); ?></dd></div>
+							<div class="flex justify-between gap-4"><dt><?php esc_html_e( 'Dimensions', 'athens-groundhopper' ); ?></dt><dd class="text-paper-light"><?php echo esc_html( $length . ' × ' . $width . ' m' ); ?></dd></div>
 						<?php endif; ?>
 
 						<?php $capacity = get_post_meta( $ground_id, 'ag_capacity', true ); ?>
 						<?php if ( '' !== $capacity ) : ?>
-							<div class="flex justify-between gap-4"><dt>Capacity</dt><dd class="text-paper-light"><?php echo esc_html( number_format_i18n( (int) $capacity ) ); ?></dd></div>
+							<div class="flex justify-between gap-4"><dt><?php esc_html_e( 'Capacity', 'athens-groundhopper' ); ?></dt><dd class="text-paper-light"><?php echo esc_html( number_format_i18n( (int) $capacity ) ); ?></dd></div>
 						<?php endif; ?>
 
 						<?php
 						$facilities = array(
-							'Changing rooms' => get_post_meta( $ground_id, 'ag_has_changing_rooms', true ),
-							'Lighting'       => get_post_meta( $ground_id, 'ag_has_lighting', true ),
-							'Stands'         => get_post_meta( $ground_id, 'ag_has_stands', true ),
+							__( 'Changing rooms', 'athens-groundhopper' ) => get_post_meta( $ground_id, 'ag_has_changing_rooms', true ),
+							__( 'Lighting', 'athens-groundhopper' )       => get_post_meta( $ground_id, 'ag_has_lighting', true ),
+							__( 'Stands', 'athens-groundhopper' )         => get_post_meta( $ground_id, 'ag_has_stands', true ),
 						);
 						foreach ( $facilities as $label => $value ) :
 							if ( '' === $value ) {
@@ -71,7 +84,7 @@ get_header();
 							?>
 							<div class="flex justify-between gap-4">
 								<dt><?php echo esc_html( $label ); ?></dt>
-								<dd class="<?php echo 'yes' === $value ? 'text-spray-neon' : 'text-zinc-500'; ?>"><?php echo 'yes' === $value ? 'Yes' : 'No'; ?></dd>
+								<dd class="<?php echo 'yes' === $value ? 'text-emerald-400' : 'text-zinc-400'; ?>"><?php echo esc_html( 'yes' === $value ? __( 'Yes', 'athens-groundhopper' ) : __( 'No', 'athens-groundhopper' ) ); ?></dd>
 							</div>
 							<?php
 						endforeach;
@@ -79,17 +92,20 @@ get_header();
 
 						<?php $union = get_post_meta( $ground_id, 'ag_union', true ); ?>
 						<?php if ( $union ) : ?>
-							<div class="flex justify-between gap-4"><dt>Union</dt><dd class="text-paper-light"><?php echo esc_html( ag_union_label( $union ) ); ?></dd></div>
+							<div class="flex justify-between gap-4"><dt><?php esc_html_e( 'Union', 'athens-groundhopper' ); ?></dt><dd class="text-paper-light"><?php echo esc_html( ag_union_label( $union ) ); ?></dd></div>
 						<?php endif; ?>
 
+						<?php if ( ! ag_aed_paused() ) : // AED campaign paused — see ag_aed_paused() in functions.php ?>
 						<div class="flex justify-between gap-4 pt-2 border-t border-zinc-800">
-							<dt>AED</dt>
+							<dt><?php esc_html_e( 'AED', 'athens-groundhopper' ); ?></dt>
 							<dd class="text-paper-light"><?php echo esc_html( ag_aed_status_label( get_post_meta( $ground_id, 'ag_aed_status', true ) ) ); ?></dd>
 						</div>
+						<?php endif; ?>
 
 					</dl>
 				</div>
 
+				<?php if ( ! ag_aed_paused() ) : ?>
 				<?php
 				$ag_campaign = new WP_Query( ag_ground_campaign_args( $ground_id ) );
 				if ( $ag_campaign->have_posts() ) :
@@ -97,7 +113,7 @@ get_header();
 						$ag_campaign->the_post();
 						?>
 						<div class="ag-card p-6">
-							<h3 class="font-label font-semibold text-label-lg uppercase text-paper-light mb-4">AED fund</h3>
+							<h3 class="font-label font-semibold text-label-lg uppercase text-paper-light mb-4"><?php esc_html_e( 'AED fund', 'athens-groundhopper' ); ?></h3>
 							<?php get_template_part( 'template-parts/campaign-progress', null, array( 'post_id' => get_the_ID() ) ); ?>
 						</div>
 						<?php
@@ -105,13 +121,16 @@ get_header();
 					wp_reset_postdata();
 				else :
 					?>
-					<p class="text-body-sm text-zinc-400">No AED campaign running for this ground yet.</p>
+					<p class="text-body-sm text-zinc-400"><?php esc_html_e( 'No AED campaign running for this ground yet.', 'athens-groundhopper' ); ?></p>
 					<?php
 				endif;
 				?>
+				<?php endif; ?>
 			</div>
 
 		</div>
+
+		<?php get_template_part( 'template-parts/related-stories', null, array( 'type' => 'ground' ) ); ?>
 
 		<?php
 	endwhile;

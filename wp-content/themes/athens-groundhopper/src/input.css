@@ -3,6 +3,46 @@
 @tailwind utilities;
 
 /*
+ * Preflight is off (see tailwind.config.js — it fights WordPress core
+ * block CSS), but that also strips the one reset every border utility
+ * silently depends on: browsers default border-style to `none`, and per
+ * spec a `none` border computes to 0 width no matter what border-width
+ * is set to. Without this, every `.border`/`border-*` class in the theme
+ * sets a width and a color that never actually paint. This restores just
+ * that, not the rest of preflight.
+ */
+@layer base {
+  *,
+  ::before,
+  ::after {
+    border-width: 0;
+    border-style: solid;
+  }
+
+  /*
+   * Accessibility (Dec 2026) — one visible keyboard-focus ring for the
+   * whole site. Two tones so it shows on every background the theme uses:
+   * the orange outline reads on the navy, the navy halo reads on the
+   * cream bar and the white cards. :focus-visible means mouse clicks
+   * don't trigger it, only keyboard/assistive navigation. !important
+   * because several buttons carry their own outline-* utilities (the
+   * match-finder pills use outline-transparent / outline-white to show
+   * their pressed state) and those would otherwise hide the ring.
+   */
+  :focus-visible {
+    outline: 3px solid theme('colors.hazard-yellow') !important;
+    outline-offset: 2px !important;
+    box-shadow: 0 0 0 6px theme('colors.concrete-dark');
+  }
+  /* <main> is a skip-link target only (tabindex="-1"); no ring for it. */
+  main:focus,
+  main:focus-visible {
+    outline: none !important;
+    box-shadow: none;
+  }
+}
+
+/*
  * A handful of small, named, reused-everywhere combinations. These are NOT
  * a return to scattered CSS — they're @apply shorthands for patterns that
  * repeat across templates/parts (a primary button, a progress bar), kept
@@ -11,13 +51,13 @@
  */
 @layer components {
   .ag-btn {
-    @apply inline-flex items-center justify-center font-label font-semibold text-label-lg uppercase tracking-[0.4px] px-8 py-4 rounded-none;
+    @apply inline-flex items-center justify-center font-label font-semibold text-label-lg uppercase tracking-[0.4px] px-8 py-4 rounded-none transition;
   }
   .ag-btn-primary {
-    @apply ag-btn bg-amf-red text-white;
+    @apply ag-btn bg-amf-red-deep text-white rounded-md hover:opacity-90;
   }
   .ag-btn-outline {
-    @apply ag-btn bg-transparent text-paper-light border border-zinc-800;
+    @apply ag-btn bg-transparent text-paper-light border border-zinc-800 hover:bg-paper-light hover:text-concrete-dark;
   }
   .ag-progress-track {
     @apply bg-zinc-900 h-2 w-full;
@@ -26,9 +66,209 @@
     @apply bg-amf-red h-full;
   }
   .ag-pill {
-    @apply rounded-full;
+    @apply inline-flex items-center rounded-full px-3 py-1.5 text-xs font-label font-semibold uppercase tracking-wide;
   }
   .ag-card {
     @apply bg-card-dark border border-zinc-800;
+  }
+  .ag-fixture-card {
+    @apply ag-card p-4 rounded-md border-zinc-600 transition-colors hover:border-hazard-yellow;
+  }
+  /*
+   * Story text (single.php). Tailwind's base reset is off in this theme
+   * and there's no typography plugin, so the article body gets its own
+   * small, readable rhythm here.
+   */
+  .ag-prose {
+    @apply text-body-lg text-zinc-200;
+  }
+  .ag-prose > * + * {
+    @apply mt-5;
+  }
+  .ag-prose p {
+    @apply my-0;
+  }
+  .ag-prose h2 {
+    @apply font-display text-2xl md:text-3xl font-bold text-paper-light mt-12 mb-0 leading-tight;
+  }
+  .ag-prose h3 {
+    @apply font-display text-xl font-bold text-paper-light mt-8 mb-0;
+  }
+  .ag-prose a {
+    @apply text-hazard-yellow underline underline-offset-2 hover:text-paper-light;
+  }
+  .ag-prose strong {
+    @apply text-paper-light;
+  }
+  .ag-prose blockquote {
+    @apply mx-0 border-l-4 border-amf-red pl-5 font-display text-xl text-paper-light italic;
+  }
+  .ag-prose ul,
+  .ag-prose ol {
+    @apply pl-6 my-0;
+  }
+  .ag-prose li + li {
+    @apply mt-2;
+  }
+  .ag-prose img,
+  .ag-prose figure img {
+    @apply max-w-full h-auto rounded-md;
+  }
+  .ag-prose figure {
+    @apply mx-0;
+  }
+  .ag-prose figcaption {
+    @apply text-caption text-zinc-500 mt-2;
+  }
+  .ag-prose hr {
+    @apply border-t border-zinc-800 my-10;
+  }
+  /* Tables in story / legal text (cookie lists in page-legal.php). */
+  .ag-prose table {
+    @apply w-full border-collapse text-body-sm;
+  }
+  .ag-prose th,
+  .ag-prose td {
+    @apply border border-zinc-700 px-3 py-2 text-left align-top;
+  }
+  .ag-prose th {
+    @apply bg-card-dark text-paper-light font-label uppercase tracking-wide text-label-sm;
+  }
+  .ag-prose code {
+    @apply font-mono text-[0.9em] text-hazard-yellow break-all;
+  }
+  /* Narrow screens: let wide tables scroll sideways instead of overflowing. */
+  @media (max-width: 640px) {
+    .ag-prose table {
+      @apply block overflow-x-auto;
+    }
+  }
+  .ag-lang-note {
+    @apply font-mono text-xs uppercase tracking-[0.15em] text-zinc-400 border-l-2 border-hazard-yellow pl-3;
+  }
+
+  /*
+   * Skip link (header.php) — first thing a keyboard or screen-reader user
+   * reaches; off-screen until focused, then pinned top-left above the
+   * sticky bar.
+   */
+  .ag-skip-link {
+    @apply absolute left-2 -top-24 z-[100] bg-hazard-yellow text-black font-label font-semibold uppercase tracking-wide px-4 py-3 no-underline;
+  }
+  .ag-skip-link:focus {
+    @apply top-2;
+  }
+
+  /*
+   * Header ticker motion: only for people who haven't asked their OS for
+   * reduced motion, and it stops while hovered/focused or when the pause
+   * button (header.php) is pressed — WCAG 2.2.2, anything that moves for
+   * more than 5 s needs a way to stop it.
+   */
+  @media (prefers-reduced-motion: no-preference) {
+    .ag-ticker-track {
+      animation: marquee 28s linear infinite;
+    }
+  }
+  .ag-ticker:hover .ag-ticker-track,
+  .ag-ticker:focus-within .ag-ticker-track,
+  .ag-ticker.is-paused .ag-ticker-track {
+    animation-play-state: paused;
+  }
+  /* Reduced motion: no loop, so wrap the lines instead of clipping them. */
+  @media (prefers-reduced-motion: reduce) {
+    .ag-ticker {
+      @apply whitespace-normal;
+    }
+    .ag-ticker-track {
+      @apply w-auto max-w-6xl mx-auto px-4;
+    }
+    .ag-ticker-track > div {
+      @apply flex-wrap justify-center gap-x-8 gap-y-1 pr-0;
+    }
+    .ag-ticker-track > [aria-hidden='true'],
+    .ag-ticker-toggle {
+      @apply hidden;
+    }
+  }
+
+  /*
+   * Cookie consent banner (inc/consent.php). Bottom-left card on desktop;
+   * on phones it spans the width but stops short of the bottom-right
+   * corner, where the OneTap accessibility button sits. Accept and Reject
+   * deliberately share one style — equal weight for both choices.
+   */
+  .ag-consent {
+    @apply fixed z-[60] bottom-3 left-3 right-[88px] sm:left-4 sm:bottom-4 sm:right-auto sm:max-w-md bg-card-dark border-2 border-hazard-yellow rounded-md p-4 sm:p-5 shadow-2xl;
+  }
+  .ag-consent[hidden] {
+    display: none;
+  }
+  .ag-consent-btn {
+    @apply inline-flex items-center justify-center min-h-[44px] px-5 font-label font-semibold uppercase tracking-wide text-label-lg bg-paper-light text-black border-2 border-paper-light rounded-sm cursor-pointer transition hover:bg-hazard-yellow hover:border-hazard-yellow;
+  }
+
+  .ag-campaign-embed {
+    @apply w-full overflow-hidden rounded-md;
+  }
+  .ag-campaign-embed iframe {
+    @apply w-full border-0;
+  }
+
+  /*
+   * Hero "title card" treatment (see front-page.php) — a floodlight glow
+   * standing in for photography when no Customizer image is set, plus a
+   * fine grain overlay so even the no-photo state reads as a deliberate
+   * 16mm-documentary look rather than an empty placeholder. The glow and
+   * grain layers are shared by both the real-photo and no-photo branches
+   * so the two look like the same frame.
+   */
+  .ag-hero-glow {
+    background:
+      radial-gradient(ellipse 55% 45% at 12% 0%, rgba(219, 93, 41, 0.38), transparent 60%),
+      radial-gradient(ellipse 45% 40% at 88% 0%, rgba(240, 146, 62, 0.26), transparent 65%);
+  }
+  .ag-hero-grain {
+    opacity: 0.1;
+    background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='140' height='140'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/><feColorMatrix type='matrix' values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.6 0'/></filter><rect width='100%25' height='100%25' filter='url(%23n)'/></svg>");
+  }
+
+  /*
+   * Ken Burns drift on the hero photo, and a slow floodlight pulse —
+   * both motion, so both live only inside prefers-reduced-motion:
+   * no-preference. Outside that query .ag-hero-img and .ag-hero-glow
+   * simply stay static, which is also their correct default appearance.
+   */
+  @media (prefers-reduced-motion: no-preference) {
+    .ag-hero-img {
+      animation: ag-kenburns 22s ease-in-out infinite alternate;
+    }
+    .ag-hero-glow {
+      animation: ag-glow-pulse 10s ease-in-out infinite;
+    }
+  }
+  @keyframes marquee {
+    from {
+      transform: translateX(0%);
+    }
+    to {
+      transform: translateX(-50%);
+    }
+  }
+  @keyframes ag-kenburns {
+    from {
+      transform: scale(1);
+    }
+    to {
+      transform: scale(1.08);
+    }
+  }
+  @keyframes ag-glow-pulse {
+    0%, 100% {
+      opacity: 0.85;
+    }
+    50% {
+      opacity: 1;
+    }
   }
 }

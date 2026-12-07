@@ -76,6 +76,76 @@ same name slightly differently in every batch so far.
 `--status=draft` imports everything as drafts instead of publishing
 immediately, if you'd rather review before it goes live.
 
+## Weekly fixture sync (union websites)
+
+Fixtures don't come from `fixtures.csv` any more for the amateur leagues —
+`inc/class-ag-fixture-sync.php` reads them straight from the unions'
+fixture pages (`/results/display_schedule.php?league_id=N` on epsath.gr,
+epspeir.gr and epsda.gr; all three run the same software) and
+creates/updates `fixture` posts. Import `grounds.csv` and `clubs.csv`
+first so it can link every fixture to its clubs and ground.
+
+```bash
+wp ag-sync fixtures --dry-run              # preview everything, writes nothing
+wp ag-sync fixtures                        # all 17 groups
+wp ag-sync fixtures --union=epspeir        # one union
+wp ag-sync fixtures --union=epsa --league=1534
+wp ag-sync status                          # last run, warnings, next run
+```
+
+It also runs by itself through WP-Cron once a week (Thursday 12:00
+Athens time). WP-Cron only fires when someone visits the site, so on the
+live server add a real cron job instead, e.g. hourly:
+`wp cron event run --due-now --path=/path/to/site`.
+
+- **Which groups**: `ag_fixture_sources()` at the top of the file —
+  union code => list of `league_id`s. New season = new IDs; update the
+  list (or use the `ag_fixture_sources` filter).
+- **Identity**: union + league + matchday + home + away, stored in
+  `ag_external_id`. Re-runs update the same post; unchanged rows are
+  skipped.
+- **Undated matches** (later matchdays) are skipped until the union gives
+  them a date. A fixture whose date later disappears is marked
+  `postponed`.
+- **Clubs / grounds** are matched by normalized title within the same
+  union. Unknown clubs are created (title + union); unknown grounds are
+  left blank and listed as warnings in `wp ag-sync status`. The union's
+  `field_id` is remembered on the ground (`ag_union_field_id`) after the
+  first match.
+- **Competition**: every fixture and its two clubs get the term
+  "<union label>" > "<division as the union writes it>", the same
+  hierarchy as `wp ag-import competitions` — so `competitions.csv` isn't
+  needed for these groups.
+- **Never touched**: door price, vibe note, transit note — those stay
+  editorial.
+- Upcoming fixtures stay `publish` rather than WordPress's `future`
+  status (a filter in the same file), so the theme's
+  "post_date IS kickoff" queries can see them.
+
+## Syncing production from wp-admin (no SSH needed)
+
+**Tools → Groundhopping Sync** (`inc/class-ag-admin-sync.php`, admins only)
+does on any host what the WP-CLI commands do locally:
+
+- **Upload CSVs** straight from this `data/` folder — several at once. The
+  type comes from the file name (`…fixtures`, `…clubs`, `…grounds`,
+  `competitions`, `campaigns`, `logos`) and files run in the safe order.
+  Same importer as `wp ag-import`, matched by title, so re-uploading
+  updates instead of duplicating, and local/production post IDs never
+  need to match. Dry run is ticked by default — run it, read the log,
+  then untick and run again.
+- `coordinates.csv` and `names-en.csv` are refused there: they match by
+  post ID, which differs between databases.
+- **Union sync**: one union at a time ("Sync τώρα", stays inside PHP's
+  time limit) or all of them in the background via WP-Cron. Below it:
+  last run, counts, warnings, next scheduled run.
+
+Weekly routine once live: the Thursday check updates the local CSVs →
+check them on groundhopping.local → upload the changed CSVs on
+production (dry run, then real). Theme code changes (e.g. a new union
+in the sync) still need the theme re-uploaded (zip via Appearance →
+Themes, or FTP).
+
 ## grounds.csv
 
 | column | required | notes |
