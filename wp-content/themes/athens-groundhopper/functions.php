@@ -60,6 +60,65 @@ function ag_custom_logo_setup() {
 add_action( 'after_setup_theme', 'ag_custom_logo_setup' );
 
 /**
+ * The logo is shown at most ~160px tall (footer) and ~96px (header), but
+ * WordPress's default `sizes` makes browsers fetch the full upload
+ * (1110×1140). Tell them the real display size so srcset picks a small file.
+ */
+function ag_custom_logo_sizes( $attr ) {
+	$attr['sizes']    = '160px';
+	$attr['decoding'] = 'async';
+	return $attr;
+}
+add_filter( 'get_custom_logo_image_attributes', 'ag_custom_logo_sizes' );
+
+/**
+ * One hero slide's <img>, with srcset so phones get a smaller file.
+ *
+ * Slide 1 is the page's LCP image: loaded eagerly with high priority.
+ * Slides 2–3 sit in the viewport at opacity 0, so loading="lazy" would not
+ * hold them back; instead they carry data-ag-src/-srcset, and
+ * hero-slider.js swaps them in after the page has loaded (or when a dot
+ * is pressed).
+ *
+ * @param string $url   Image URL as stored by the Customizer.
+ * @param string $alt   Alt text.
+ * @param bool   $first Whether this is the first (visible) slide.
+ */
+function ag_hero_img_html( $url, $alt, $first ) {
+	$id     = attachment_url_to_postid( $url );
+	$src    = $url;
+	$srcset = '';
+	if ( $id ) {
+		$full   = wp_get_attachment_image_src( $id, 'full' );
+		$src    = $full ? $full[0] : $url;
+		$srcset = (string) wp_get_attachment_image_srcset( $id, 'full' );
+	}
+	$attrs = array(
+		'alt'      => $alt,
+		'class'    => 'ag-hero-img w-full h-full object-cover',
+		'sizes'    => '100vw',
+		'decoding' => 'async',
+	);
+	if ( $first ) {
+		$attrs['src']           = $src;
+		$attrs['srcset']        = $srcset;
+		$attrs['fetchpriority'] = 'high';
+		$attrs['loading']       = 'eager';
+	} else {
+		$attrs['data-ag-src']    = $src;
+		$attrs['data-ag-srcset'] = $srcset;
+	}
+	$html = '<img';
+	foreach ( $attrs as $name => $value ) {
+		if ( '' === $value ) {
+			continue;
+		}
+		$html .= ' ' . $name . '="' . ( in_array( $name, array( 'src', 'data-ag-src' ), true ) ? esc_url( $value ) : esc_attr( $value ) ) . '"';
+	}
+	return $html . '>';
+}
+
+/**
  * Homepage hero slider — fully editable from Appearance → Customize →
  * Hero Slider. Each of up to 3 slides carries its own image, eyebrow,
  * headline, subhead, caption pill and up to two buttons — the whole hero
@@ -564,18 +623,19 @@ function ag_enqueue_radar_map() {
 	if ( ! is_front_page() ) {
 		return;
 	}
-	wp_enqueue_style( 'leaflet', 'https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.css', array(), '1.9.4' );
-	wp_enqueue_script( 'leaflet', 'https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.js', array(), '1.9.4', true );
-
+	// Leaflet is NOT enqueued here: radar-map.js loads it itself when the
+	// map nears the viewport, so it doesn't weigh on the first paint.
 	$file = get_theme_file_path( 'assets/js/radar-map.js' );
 	wp_enqueue_script(
 		'ag-radar-map',
 		get_theme_file_uri( 'assets/js/radar-map.js' ),
-		array( 'leaflet' ),
+		array(),
 		file_exists( $file ) ? filemtime( $file ) : '0.1.0',
-		true
+		array( 'in_footer' => true, 'strategy' => 'defer' )
 	);
 	wp_localize_script( 'ag-radar-map', 'agRadarMap', array(
+		'leafletJs'     => 'https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.js',
+		'leafletCss'    => 'https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.css',
 		'ajaxUrl'       => admin_url( 'admin-ajax.php' ),
 		'nonce'         => wp_create_nonce( 'ag_radar_map' ),
 		'lang'          => ag_lang(),

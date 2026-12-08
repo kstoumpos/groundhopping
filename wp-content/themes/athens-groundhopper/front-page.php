@@ -85,11 +85,14 @@ unset( $ag_s );
                     <?php foreach ( $ag_hero_slides as $ag_i => $ag_slide ) : ?>
                         <div class="absolute inset-0 transition-opacity duration-1000 ease-in-out <?php echo 0 === $ag_i ? 'opacity-100' : 'opacity-0 pointer-events-none'; ?>" data-ag-hero-slide<?php echo 0 === $ag_i ? '' : ' aria-hidden="true" inert'; ?>>
                             <div class="absolute inset-0 z-0 overflow-hidden">
-                                <img
-                                    src="<?php echo esc_url( $ag_slide['image'] ); ?>"
-                                    alt="<?php echo esc_attr( $ag_slide['caption'] ? $ag_slide['caption'] : wp_strip_all_tags( str_replace( '*', '', $ag_slide['headline'] ) ) ); ?>"
-                                    class="ag-hero-img w-full h-full object-cover"
-                                >
+                                <?php
+                                // ag_hero_img_html() escapes internally.
+                                echo ag_hero_img_html( // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped
+                                    $ag_slide['image'],
+                                    $ag_slide['caption'] ? $ag_slide['caption'] : wp_strip_all_tags( str_replace( '*', '', $ag_slide['headline'] ) ),
+                                    0 === $ag_i
+                                );
+                                ?>
                                 <div class="absolute inset-0 bg-concrete-dark/35"></div>
                                 <div class="absolute inset-0 bg-gradient-to-t from-black/85 via-black/25 to-transparent"></div>
                                 <div class="ag-hero-glow absolute inset-0 mix-blend-screen pointer-events-none"></div>
