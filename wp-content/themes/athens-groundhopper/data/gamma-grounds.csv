@@ -1,0 +1,5 @@
+title,content,address,lat,lng,surface,capacity,length_m,width_m,has_changing_rooms,has_lighting,has_stands,union,osm_id,aed_status,aed_checked_on,photo_url
+ΗΛΙΟΥΠΟΛΗΣ Ε΄,"5th municipal football ground of Ilioupoli, used occasionally by GS Ilioupolis in Gamma Ethniki. Coordinates are an area-level approximation (suburb centroid), not the exact pitch.","Ηλιούπολη, Αθήνα",37.9321047,23.7559673,grass,,,,,,,gammaethniki,,,,
+ΓΗΠΕΔΟ ΝΙΚΑΙΑΣ (ΠΡΟΟΔΕΥΤΙΚΗ ΝΕΟΛΑΙΑ),"Home ground of Proodeftiki Neolaia in Nikaia, Piraeus — distinct from Ionikos Nikaias's Neapoli ground nearby. Coordinates are an area-level approximation (town centroid), not the exact pitch.","Νίκαια, Πειραιάς",37.9682435,23.6490822,grass,,,,,,,gammaethniki,,,,
+ΝΕΑΠΟΛΗ ΝΙΚΑΙΑΣ (ΙΩΝΙΚΟΣ),"Home ground of Ionikos Nikaias in the Neapoli district of Nikaia, Piraeus.","Νεάπολη, Νίκαια, Πειραιάς",37.9771155,23.6349825,grass,,,,,,,gammaethniki,,,,
+ΔΗΜΟΤΙΚΟ ΣΤΑΔΙΟ ΒΑΡΗΣ,"Home ground of Kyanous Astir Varis in Vari, southern Attica. Coordinates are an area-level approximation (suburb centroid), not the exact pitch.","Βάρη, Αττική",37.8333268,23.8024356,grass,,,,,,,gammaethniki,,,,

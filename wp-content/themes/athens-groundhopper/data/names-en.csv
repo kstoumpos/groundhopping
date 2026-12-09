@@ -1,0 +1,645 @@
+id,type,title,name_en
+2590,club,ΒΟΛΟΣ,Volos NFC
+2589,club,ΠΑΟΚ,PAOK
+2588,club,ΠΑΝΑΙΤΩΛΙΚΟΣ,Panetolikos
+2587,club,ΟΦΗ ΚΡΗΤΗΣ,OFI Crete
+2586,club,ΛΕΒΑΔΕΙΑΚΟΣ,Levadiakos
+2585,club,ΚΑΛΑΜΑΤΑ,Kalamata
+2584,club,ΗΡΑΚΛΗΣ ΘΕΣΣΑΛΟΝΙΚΗΣ (1908),Iraklis Thessaloniki (1908)
+2583,club,ΑΣΤΕΡΑΣ ΤΡΙΠΟΛΗΣ,Asteras Tripolis
+2582,club,ΑΡΗΣ ΘΕΣΣΑΛΟΝΙΚΗΣ,Aris Thessaloniki
+2581,club,ΟΛΥΜΠΙΑΚΟΣ,Olympiacos
+2390,club,Α.Ο. ΘΗΒΑ,A.O. Thiva
+2389,club,ΠΡΟΟΔΕΥΤΙΚΗ ΝΕΟΛΑΙΑ ΝΙΚΑΙΑΣ,Proodeftiki Neolaia Nikaias
+2388,club,ΠΑΣ ΛΑΜΙΑ 1964,Pas Lamia 1964
+2387,club,Π.Α.Ο. ΔΟΞΑ ΒΥΡΩΝΑ,P.A.O. Doxa Vyrona
+2386,club,Α.Ο. ΝΕΑΣ ΑΡΤΑΚΗΣ,A.O. Neas Artakis
+2385,club,ΚΗΦΙΣΟΣ (ΦΩΚΙΔΑΣ),Kifisos (Fokidas)
+2384,club,ΙΛΥΣΙΑΚΟΣ,Ilysiakos
+2383,club,ΙΑΛΥΣΟΣ,Ialysos
+2382,club,ΔΙΑΓΟΡΑΣ ΡΟΔΟΥ,Diagoras Rodou
+2381,club,ΦΩΚΙΚΟΣ,Fokikos
+2380,club,ΤΑΜΥΝΑΙΚΟΣ ΑΛΙΒΕΡΙΟΥ,Tamynaikos Aliveriou
+2379,club,ΔΙΑΓΟΡΑΣ ΑΓ. ΠΑΡΑΣΚΕΥΗΣ,Diagoras Ag. Paraskevis
+2378,club,ΑΣΤΗΡ ΛΙΑΝΟΚΛΑΔΙΟΥ,Astir Lianokladiou
+2377,club,ΑΠΟΛΛΩΝ ΚΑΛΥΘΙΩΝ,Apollon Kalythion
+2376,club,ΠΑΝΝΑΞΙΑΚΟΣ,Pannaxiakos
+2375,club,Α.Ο. ΚΑΡΥΣΤΟΥ,A.O. Karystou
+2374,club,ΑΕΡ ΑΦΑΝΤΟΥ,Aer Afantou
+2373,club,ΑΝΑΓΕΝΝΗΣΗ ΣΧΗΜΑΤΑΡΙΟΥ,Anagennisi Schimatariou
+2372,club,Α.Ο. ΝΕΑΣ ΙΩΝΙΑΣ,A.O. Neas Ionias
+2371,club,Α.Ο. ΑΓΡΑΦΩΝ (Ο ΚΑΤΣΑΝΤΩΝΗΣ),A.O. Agrafon (O Katsantonis)
+2370,club,Α.Ε. ΜΥΚΟΝΟΥ,A.E. Mykonou
+2348,club,ΠΥΡΓΟΣ,Pyrgos
+2347,club,ΠΑΟΚ Β’,Paok B
+2346,club,ΠΑΝΣΕΡΡΑΪΚΟΣ,Panserraikos
+2345,club,ΠΑΝΘΡΑΚΙΚΟΣ,Panthrakikos
+2344,club,ΝΙΚΗ ΒΟΛΟΥ,Niki Volou
+2343,club,ΝΕΣΤΟΣ ΧΡΥΣΟΥΠΟΛΗΣ,Nestos Chrysoupolis
+2342,club,ΜΑΡΚΟ (Super League 2),Marko (Super League 2)
+2341,club,ΖΑΚΥΝΘΟΣ,Zakynthos
+2340,club,ΕΛΛΑΣ ΣΥΡΟΥ,Ellas Syrou
+2339,club,ΑΠΟΛΛΩΝ ΚΑΛΑΜΑΡΙΑΣ,Apollon Kalamarias
+2338,club,ΑΝΑΓ. ΚΑΡΔΙΤΣΑΣ,Anag. Karditsas
+2337,club,ΑΕΛ NOVIBET,Ael Novibet
+2336,club,ASTERAS AKTOR Β’,Asteras Aktor B
+2335,club,ΠΑΝΙΩΝΙΟΣ Γ.Σ.Σ.,Panionios G.S.S.
+2334,club,ATHENS KALLITHEA,Athens Kallithea
+2333,club,ΟΛΥΜΠΙΑΚΟΣ Β’,Olympiakos B
+1973,club,ΑΓ.ΔΗΜΗΤΡΙΟΣ Β΄,Ag.Dimitrios B
+1917,club,ΡΟΥΦ Β΄,Rouf B
+1915,club,ΠΡΟΜΗΘΕΑΣ,Promitheas
+1777,club,ΑΓ. ΑΝΑΡΓΥΡΟΙ,Ag. Anargyroi
+825,club,ΣΚΟΡΠΙΟΣ ΦΥΛΗΣ,Skorpios Fylis
+824,club,ΠΑΣ ΕΛΕΥΣΙΝΙΑΚΟΣ 2004,Pas Elefsiniakos 2004
+823,club,ΠΑΟ ΦΥΛΗΣ,Pao Fylis
+822,club,ΠΑΟ ΚΟΥΝΤΟΥΡΩΝ ΜΑΝΔΡΑΣ,Pao Kountouron Mandras
+821,club,ΠΑΝΛΙΟΣΙΑΚΟΣ Α.Ο.,Panliosiakos A.O.
+820,club,ΠΑΝΕΛΕΥΣΙΝΙΑΚΟΣ WHITE,Panelefsiniakos White
+819,club,ΠΑΝΕΛΕΥΣΙΝΙΑΚΟΣ BLUE,Panelefsiniakos Blue
+818,club,ΠΑΝΕΛΕΥΣΙΝΙΑΚΟΣ,Panelefsiniakos
+817,club,ΠΑΝΕΛΕΥΣΙΝΙΑΚΗ ΕΝΩΣΗ,Panelefsiniaki Enosi
+816,club,ΟΛΥΜΠΙΑΚΟΣ ΑΝΩ ΛΙΟΣΙΩΝ,Olympiakos Ano Liosion
+815,club,ΝΕΑΣ ΠΕΡΑΜΟΥ ΑΓΣ,Neas Peramou Ags
+814,club,ΜΕΓΑΡΙΚΟΣ,Megarikos
+813,club,ΜΑΝΔΡΑΙΚΟΣ WHITE,Mandraikos White
+812,club,ΜΑΝΔΡΑΙΚΟΣ BLUE,Mandraikos Blue
+811,club,ΜΑΝΔΡΑΙΚΟΣ,Mandraikos
+810,club,ΛΥΚΟΙ ΔΥΤΙΚΗΣ ΑΤΤΙΚΗΣ,Lykoi Dytikis Attikis
+809,club,ΛΑΜΠΕΡΗ ΑΣ ΕΛΕΥΣΙΝΑΣ,Lamperi As Elefsinas
+808,club,ΚΡΙΟΣ ΑΣΠΡΟΠΥΡΓΟΥ,Krios Aspropyrgou
+807,club,ΘΡΑΣΥΒΟΥΛΟΣ ΦΥΛΗΣ,Thrasyvoulos Fylis
+806,club,ΗΡΑΚΛΗΣ ΕΛΕΥΣΙΝΑΣ,Iraklis Elefsinas
+805,club,ΖΕΦΥΡΙΟΥ ΑΕ ΑΤΤΙΚΗΣ,Zefyriou Ae Attikis
+804,club,ΕΡΜΗΣ ΑΝΩ ΛΙΟΣΙΩΝ,Ermis Ano Liosion
+803,club,ΕΛΠΙΔΑ ΑΣΠΡΟΠΥΡΓΟΥ,Elpida Aspropyrgou
+802,club,ΕΙΔΥΛΛΙΑΚΟΣ,Eidylliakos
+801,club,ΕΘΝΙΚΟΣ ΠΑΝΟΡΑΜΑΤΟΣ,Ethnikos Panoramatos
+800,club,ΔΑΣ ΑΝΩ ΛΙΟΣΙΩΝ ΑΤΤ,Das Ano Liosion Att
+799,club,Δ.Α.Ο ΖΩΦΡΙΑΣ,D.A.O Zofrias
+798,club,ΒΥΖΑΣ,Vyzas
+797,club,ΑΣΤΕΡΑΣ ΜΑΓΟΥΛΑΣ,Asteras Magoulas
+796,club,ΑΣΤΕΡΑΣ ΑΝΩ ΛΙΟΣΙΩΝ,Asteras Ano Liosion
+795,club,ΑΣΑ Ν.ΠΕΡΑΜ.ΑΤΤΑΛΟΣ,Asa N.Peram.Attalos
+794,club,ΑΣ ΣΕΠΟΛΙΑΚΟΣ ΠΑΡΝΗΘ,As Sepoliakos Parnith
+793,club,ΑΣ ΠΥΡΡΙΧΙΟΣ ΑΣΠ/ΡΓΟ,As Pyrrichios Asp/Rgo
+792,club,ΑΣ ΕΥΚΛΕΙΔΗΣ,As Efkleidis
+791,club,ΑΣ ΔΥΝΑΜΗ ΑΣΠΡΟΠΥΡΓΟΥ,As Dynami Aspropyrgou
+790,club,ΑΡΓΩ ΜΕΓΑΡΩΝ,Argo Megaron
+789,club,ΑΠΣ Ο ΛΕΩΝ,Aps O Leon
+788,club,ΑΠΟΛΛΩΝ ΠΟΝΤΙΩΝ ΑΠΟ,Apollon Pontion Apo
+787,club,ΑΠΟΛΛΩΝ Α. ΛΙΟΣΙΩΝ,Apollon A. Liosion
+786,club,ΑΟ ΠΗΓΑΣΟΣ ΘΡΙΑΣΙΟΥ,Ao Pigasos Thriasiou
+785,club,ΑΟ ΕΛΕΥΣΙΝΑΣ,Ao Elefsinas
+784,club,ΑΝΩ ΛΙΟΣΙΩΝ Δ.Α.Σ.,Ano Liosion D.A.S.
+783,club,ΑΚΡΑΤΗΤΟΣ,Akratitos
+782,club,ΑΙΑΣ ΠΑΡΑΛΙΑΣ ΑΣΠΡ.,Aias Paralias Aspr.
+781,club,Α.Π.Σ ΙΚΑΡΟΣ,A.P.S Ikaros
+780,club,Α.Π.Ο. ΟΜΟΝΟΙΑ ΑΝΩ ΛΙΟΣΙΩΝ,A.P.O. Omonoia Ano Liosion
+779,club,Α.Ο.ΠΑΡΝΗΘΑΣ,A.O.Parnithas
+778,club,Α.Ο. ΜΙΜΑΣ ΜΙΚΡΑΣΙΑΤΙΚΗ,A.O. Mimas Mikrasiatiki
+777,club,Α.Ο. ΑΤΡΟΜΗΤΟΣ ΕΛΕΥΣΙΝΑΣ,A.O. Atromitos Elefsinas
+776,club,Α.Ο. ΑΣΠΡΟΠΥΡΓΟΣ,A.O. Aspropyrgos
+775,club,ΦΟΙΒΟΣ ΒΑΡΗΣ Β,Foivos Varis B
+774,club,ΤΡΙΓΛΙΑΣ ΡΑΦΗΝΑΣ ΑΟ,Triglias Rafinas Ao
+773,club,ΤΑ ΓΕΡΑΚΙΑ,Ta Gerakia
+772,club,ΣΤΑΜΑΤΑΣ ΑΟ,Stamatas Ao
+771,club,ΣΑΡΩΝΙΚΟΣ ΑΝΑΒΥΣΣΟΥ,Saronikos Anavyssou
+770,club,ΡΕΠΟ,Repo
+769,club,ΠΡΩΤΕΥΣ Π.ΦΩΚΑΙΑΣ,Protefs P.Fokaias
+768,club,ΠΑΣ ΩΡΩΠΟΣ,Pas Oropos
+767,club,ΠΑΟ ΚΑΛΥΒΙΩΝ,Pao Kalyvion
+766,club,ΠΑΟ ΚΑΛΑΜΟΥ ΠΑΟΚ,Pao Kalamou Paok
+765,club,ΠΑΝΒΟΡΕΙΑΚΟΣ ΑΣ,Panvoreiakos As
+764,club,ΠΑΜΠΑΙΑΝΙΚΟΣ,Pampaianikos
+763,club,ΠΑΛΛΗΝΙΑΚΟΣ,Palliniakos
+762,club,ΠΑΛΛΑΥΡΕΩΤΙΚΟΣ,Pallavreotikos
+761,club,ΠΑΙΑΝΙΑΚΟΣ ΑΣ,Paianiakos As
+760,club,ΟΛΥΜΠΙΑΚΟΣ ΛΑΥΡΙΟΥ,Olympiakos Lavriou
+759,club,ΟΛΥΜΠΙΑΚΟΣ ΑΓ.ΣΤΕΦΑΝΟΥ,Olympiakos Ag.Stefanou
+758,club,ΝΙΚΗΤΕΣ ΑΝΘΟΥΣΑΣ,Nikites Anthousas
+757,club,ΝΙΚΗ ΔΡΟΣΙΑΣ,Niki Drosias
+756,club,ΝΕΟΙ ΟΡΙΖΟΝΤΕΣ,Neoi Orizontes
+755,club,ΝΕΕΣ ΑΤΡΟΜΗΤΟΥ 2018,Nees Atromitou 2018
+754,club,ΜΑΧΗ ΜΑΡΑΘΩΝΑ,Machi Marathona
+753,club,ΜΑΡΚΟ,Marko
+752,club,ΛΕΟΝΤΙΚΟΣ (ΓΥΝ),Leontikos (Gyn)
+751,club,ΚΥΑΝΟΥΣ ΑΣΤΗΡ ΒΑΡΗΣ,Kyanous Astir Varis
+750,club,ΚΥΑΝΟΥΣ Α ΒΑΡΗΣ Β,Kyanous A Varis B
+749,club,ΚΡΥΟΝΕΡΙΟΥ ΑΠΟ,Kryoneriou Apo
+748,club,ΚΟΣΜΟΣ Β. ΠΡΟΑΣΤΙΩΝ,Kosmos V. Proastion
+747,club,ΚΙΝΗΣΗ ΚΑΙ ΣΥΝΕΡΓΑΣΙΑ,Kinisi Kai Synergasia
+746,club,ΙΠΠΕΙΣ ΑΧΑΡΝΩΝ,Ippeis Acharnon
+745,club,ΘΥΕΛΛΑ ΑΠΟ ΡΑΦΗΝΑΣ Β,Thyella Apo Rafinas B
+744,club,ΘΥΕΛΛΑ ΑΠΟ ΡΑΦΗΝΑΣ,Thyella Apo Rafinas
+743,club,ΕΘΝΙΚΟΣ ΠΑΛΛΗΝΗΣ,Ethnikos Pallinis
+742,club,ΕΘΝΙΚΟΣ ΝΕΑΣ ΜΑΚΡΗΣ,Ethnikos Neas Makris
+741,club,ΔΟΞΑ ΑΝΟΙΞΗΣ,Doxa Anoixis
+740,club,ΔΙΟΝΥΣΟΣ ΑΤΤΙΚΗΣ,Dionysos Attikis
+739,club,ΔΙΕΘΝΗΣ ΑΚΑΔΗΜΙΑ 3Β,Diethnis Akadimia 3V
+738,club,ΓΛΥΚΩΝ ΝΕΡΩΝ ΑΟ,Glykon Neron Ao
+737,club,ΓΙΑΝΝΗΣ ΠΑΘΙΑΚΑΚΗΣ,Giannis Pathiakakis
+736,club,ΓΕΡΑΚΑ ΑΕ ΟΦ ΠΑΝ/ΚΟΥ,Geraka Ae Of Pan/Kou
+735,club,ΒΟΥΛΙΑΓΜΕΝΗ,Vouliagmeni
+734,club,ΒΟΡΕΙΟΙ ΒΟΥΛΑΣ,Voreioi Voulas
+733,club,ΑΧΙΛΛΕΥΣ Κ.ΑΧΑΡΝΩΝ,Achillefs K.Acharnon
+732,club,ΑΧΑΡΝΑΙΚΟΣ Β,Acharnaikos B
+731,club,ΑΧΑΡΝΑΙΚΟΣ,Acharnaikos
+730,club,ΑΣΕ ΚΩΣΤΕΑ ΓΕΙΤΟΝΑ,Ase Kostea Geitona
+729,club,ΑΣ ΑΣΤΕΡΑΣ Γ. ΝΕΡΩΝ,As Asteras G. Neron
+728,club,ΑΡΗΣ ΒΟΥΛΑΣ Β,Aris Voulas B
+727,club,ΑΡΗΣ ΒΟΥΛΑΣ,Aris Voulas
+726,club,ΑΠΣ ΟΛΥΜΠΙΑΚΟΣ ΒΑΡΗΣ,Aps Olympiakos Varis
+725,club,ΑΠΕΣ ΚΑΠΑΝΔΡΙΤΙΟΥ ΠΟΛΥΔΕΝΔΡΙΟΥ,Apes Kapandritiou Polydendriou
+724,club,ΑΠΕ ΛΑΥΡΕΩΤΙΚΗ,Ape Lavreotiki
+723,club,ΑΟ ΦΟΙΝΙΚΑΣ ΠΙΚΕΡΜΙΟΥ,Ao Foinikas Pikermiou
+722,club,ΑΟ ΣΥΚΑΜΙΝΟΥ,Ao Sykaminou
+721,club,ΑΟ ΠΑΙΑΝΙΑΣ,Ao Paianias
+720,club,ΑΟ ΚΟΥΒΑΡΑ,Ao Kouvara
+719,club,ΑΟ ΚΟΡΩΠΙ,Ao Koropi
+718,club,ΑΟ ΚΕΡΑΤΕΑΣ,Ao Kerateas
+717,club,ΑΟ ΑΥΛΩΝΟΣ 1958,Ao Avlonos 1958
+716,club,ΑΟ ΑΤΡΟΜΗΤΟΣ ΔΡΟΣΙΑΣ,Ao Atromitos Drosias
+715,club,ΑΟ ΑΤΛΑΝΤΙΣ,Ao Atlantis
+714,club,ΑΟ ΑΡΤΕΜΙΣ,Ao Artemis
+713,club,ΑΝΟΙΞΗ,Anoixi
+712,club,ΑΘΛΗΤΙΚΟΣ ΟΜΙΛΟΣ ΖΩΗ,Athlitikos Omilos Zoi
+711,club,ΑΗΤΤΗΤΟΣ ΣΠΑΤΩΝ,Aittitos Spaton
+710,club,ΑΕ ΠΟΡΤΟ ΡΑΦΤΗ,Ae Porto Rafti
+709,club,ΑΕ ΠΙΚΕΡΜΙΟΥ,Ae Pikermiou
+708,club,ΑΕ ΜΕΝΙΔΙΟΥ,Ae Menidiou
+707,club,ΑΕ ΔΟΞΑ ΚΟΡΩΠΙΟΥ,Ae Doxa Koropiou
+706,club,ΑΓΣΑ ΘΗΣΕΑΣ ΝΕΑΣ ΜΑΚΡΗΣ,Agsa Thiseas Neas Makris
+705,club,Α.Π.Ο ΝΙΚΗΦΟΡΟΣ,A.P.O Nikiforos
+704,club,Α.Ο ΦΟΙΒΟΣ ΒΑΡΗΣ,A.O Foivos Varis
+703,club,ΑΠΣ ΔΟΞΑ ΑΓ.ΑΝΝΑΣ,Aps Doxa Ag.Annas
+702,club,ΦΟΙΝΙΚΑΣ ΑΓΙΑΣ ΣΟΦΙΑΣ,Foinikas Agias Sofias
+701,club,ΦΙΛΑΘΛΟΙ,Filathloi
+700,club,ΦΑΛΗΡΙΚΟΣ,Falirikos
+699,club,ΠΥΘΑΓΟΡΑΣ,Pythagoras
+698,club,ΠΡΟΦΗΤΗΣ ΗΛΙΑΣ,Profitis Ilias
+697,club,ΠΡΟΟΔΕΥΤΙΚΗ,Proodeftiki
+696,club,ΠΗΓΑΣΟΣ ΑΓΙΟΥ ΔΙΟΝΥΣΙΟΥ,Pigasos Agiou Dionysiou
+695,club,ΠΕΙΡΑΙΚΟΣ,Peiraikos
+694,club,ΠΑΝΦΑΛΗΡΙΚΟΣ,Panfalirikos
+693,club,ΠΑΝΤΖΙΤΖΙΦΙΑΚΟΣ Β,Pantzitzifiakos B
+692,club,ΠΑΝΝΕΑΠΟΛΙΚΟΣ,Panneapolikos
+691,club,ΠΑΝΙΩΝΙΟΣ ΚΕΡΑΤΣΙΝΙΟΥ,Panionios Keratsiniou
+690,club,ΟΛΥΜΠΙΑΚΟΣ ΣΦΠ,Olympiakos Sfp
+689,club,ΟΔΥΣΣΕΑΣ ΜΟΣΧΑΤΟΥ WFC,Odysseas Moschatou Wfc
+688,club,ΝΙΚΗ ΡΕΝΤΗ,Niki Renti
+687,club,ΝΕΟΙ ΕΥΓΕΝΕΙΑΣ,Neoi Evgeneias
+686,club,ΝΕΟΙ ΔΡΑΠΕΤΣΩΝΑΣ,Neoi Drapetsonas
+685,club,ΝΕΟ ΙΚΟΝΙΟ Β,Neo Ikonio B
+684,club,ΝΕΟ ΙΚΟΝΙΟ,Neo Ikonio
+683,club,ΛΕΟΝΤΕΣ ΚΑΜΙΝΙΩΝ,Leontes Kaminion
+682,club,ΚΑΡΑΒΑΣ,Karavas
+681,club,ΙΩΝΙΚΟΣ ΝΙΚΑΙΑΣ,Ionikos Nikaias
+680,club,ΘΥΕΛΛΑ ΜΟΣΧΑΤΟΥ,Thyella Moschatou
+679,club,ΘΗΣΕΑΣ,Thiseas
+678,club,ΗΦΑΙΣΤΟΣ,Ifaistos
+677,club,ΗΡΑΚΛΗΣ ΝΙΚΑΙΑΣ,Iraklis Nikaias
+676,club,ΕΡΜΗΣ ΚΟΡΥΔΑΛΛΟΥ Β,Ermis Korydallou B
+675,club,ΕΡΜΗΣ ΚΟΡΥΔΑΛΛΟΥ,Ermis Korydallou
+674,club,ΕΝΩΣΗ Α.Α. ΡΕΝΤΗ Β,Enosi A.A. Renti B
+673,club,ΕΝΩΣΗ Α.Α. ΡΕΝΤΗ,Enosi A.A. Renti
+672,club,ΕΛΛΑΣ ΠΟΝΤΙΩΝ,Ellas Pontion
+671,club,ΕΘΝΙΚΟΣ ΟΦΠΦ Β,Ethnikos Ofpf B
+670,club,ΕΘΝΙΚΟΣ ΟΦΠΦ,Ethnikos Ofpf
+669,club,Ε.Π.Ο.ΣΑΛΑΜΙΝΟΜΑΧΩΝ,E.P.O.Salaminomachon
+668,club,ΔΟΞΑ ΠΕΙΡΑΙΑ,Doxa Peiraia
+667,club,ΔΙΑΣ ΚΟΡΥΔΑΛΛΟΥ Β,Dias Korydallou B
+666,club,ΔΙΑΣ ΚΟΡΥΔΑΛΛΟΥ,Dias Korydallou
+665,club,ΔΑΦΝΗ ΤΑΜΠΟΥΡΙΩΝ,Dafni Tampourion
+664,club,Γ.Σ. ΟΛΥΜΠΙΑΚΟΣ ΣΑΛΑΜΙΝΑΣ,G.S. Olympiakos Salaminas
+663,club,ΑΤΡΟΜΗΤΟΣ ΠΕΙΡΑΙΑ,Atromitos Peiraia
+662,club,ΑΣΧ ΠΟΣΕΙΔΩΝ,Asch Poseidon
+661,club,ΑΣΤΕΡΙΑ ΔΡΑΠΕΤΣΩΝΑΣ,Asteria Drapetsonas
+660,club,ΑΣΤΕΡΑΣ ΝΙΚΑΙΑΣ,Asteras Nikaias
+659,club,ΑΣΤΕΡΑΣ ΚΕΡΑΤΣΙΝΙΟΥ,Asteras Keratsiniou
+658,club,ΑΣ ΠΟΝΤΙΩΝ,As Pontion
+657,club,ΑΣ ΔΡΑΠΕΤΣΩΝΑΣ,As Drapetsonas
+656,club,ΑΡΗΣ ΑΜΦΙΑΛΗΣ,Aris Amfialis
+655,club,ΑΡΓΟΝΑΥΤΗΣ,Argonaftis
+654,club,ΑΠΣ ΝΕΟΙ ΟΛΥΜΠΙΑΚΟΥ ΚΕΡΑΤΣΙΝΙΟΥ,Aps Neoi Olympiakou Keratsiniou
+653,club,ΑΠΟ ΚΕΡΑΤΣΙΝΙ,Apo Keratsini
+652,club,ΑΠΜΣ ΑΙΓΙΝΑ ΜΥΡΜΙΔΩΝ,Apms Aigina Myrmidon
+651,club,ΑΟΝ ΡΕΝΤΙΑΚΟΣ,Aon Rentiakos
+650,club,ΑΟΚ ΦΑΛΗΡΟΥ Β,Aok Falirou B
+649,club,ΑΟΚ ΦΑΛΗΡΟΥ,Aok Falirou
+648,club,ΑΟ ΧΑΛΚΗΔΩΝ Β,Ao Chalkidon B
+647,club,ΑΟ ΧΑΛΚΗΔΩΝ,Ao Chalkidon
+646,club,ΑΟ ΠΕΙΡΑΙΑΣ,Ao Peiraias
+645,club,ΑΟ ΠΑΝΤΖΙΤΖΙΦΙΑΚΟΣ,Ao Pantzitzifiakos
+644,club,ΑΟ ΚΟΡΥΔΑΛΛΟΣ,Ao Korydallos
+643,club,ΑΟ ΚΑΣΤΕΛΛΑΣ,Ao Kastellas
+642,club,ΑΟ ΑΣΤΕΡΑΣ-ΠΟΛΥΚΡΑΤΗΣ,Ao Asteras-Polykratis
+641,club,ΑΟ ΑΓΙΟΥ ΔΗΜΗΤΡΙΟΥ,Ao Agiou Dimitriou
+640,club,ΑΝΩ ΝΕΑΠΟΛΗ,Ano Neapoli
+639,club,ΑΝΑΓΕΝΝΗΣΗ ΜΟΣΧΑΤΟΥ,Anagennisi Moschatou
+638,club,ΑΜΦΙΑΛΗ Β,Amfiali B
+637,club,ΑΜΦΙΑΛΗ,Amfiali
+636,club,ΑΜΠΕΛΑΚΙΑΚΟΣ,Ampelakiakos
+635,club,ΑΙΑΣ ΣΑΛΑΜΙΝΑΣ,Aias Salaminas
+634,club,ΑΘΗΝΑΪΚΗ ΑΓΙΟΥ ΔΗΜΗΤΡΙΟΥ,Athinaiki Agiou Dimitriou
+633,club,ΑΕΤΟΣ ΚΟΡΥΔΑΛΛΟΥ,Aetos Korydallou
+632,club,ΑΕ ΧΑΤΖΗΚΥΡΙΑΚΕΙΟΥ,Ae Chatzikyriakeiou
+631,club,ΑΕ ΧΑΡΑΥΓΗ ΑΣΤΕΡΑΣ,Ae Charavgi Asteras
+630,club,ΑΕ ΣΑΡΩΝΙΚΟΣ ΑΙΓΙΝΑΣ,Ae Saronikos Aiginas
+629,club,ΑΕ ΠΕΡΑΜΑΤΟΣ,Ae Peramatos
+628,club,ΑΕ ΝΙΚΑΙΑ,Ae Nikaia
+627,club,ΑΕ ΜΟΣΧΑΤΟΥ,Ae Moschatou
+626,club,ΑΕ ΜΑΥΡΟΣ ΑΕΤΟΣ-ΟΛΥΜΠΙΑΔΑ,Ae Mavros Aetos-Olympiada
+625,club,ΑΕ ΜΑΝΗΣ,Ae Manis
+624,club,ΑΕ ΙΚΑΡΟΥ ΚΑΛΛΙΘΕΑΣ,Ae Ikarou Kallitheas
+623,club,Α.Α.Π. 28Β,A.A.P. 28V
+622,club,ΧΡΥΣΟΥΠΟΛΗ,Chrysoupoli
+621,club,ΧΟΛΑΡΓΟΣ,Cholargos
+620,club,ΧΑΪΔΑΡΙ Β΄,Chaidari B
+619,club,ΧΑΪΔΑΡΙ,Chaidari
+618,club,ΧΑΡΑΥΓΙΑΚΟΣ,Charavgiakos
+617,club,ΧΑΛΚΗΔΟΝΙΚΟΣ,Chalkidonikos
+616,club,ΧΑΛΑΝΔΡΙ Β΄,Chalandri B
+615,club,ΧΑΛΑΝΔΡΙ,Chalandri
+614,club,ΦΩΣΤΗΡΑΣ ΚΑΙΣ/ΝΗΣ,Fostiras Kais/Nis
+613,club,ΦΩΣΤΗΡΑΣ ΗΛΙΟΥΠΟΛΗΣ,Fostiras Ilioupolis
+612,club,ΦΩΣΤΗΡΑΣ ΑΘΗΝΩΝ,Fostiras Athinon
+611,club,ΦΟΙΝΙΚΑΣ ΠΕΡΙΣΤΕΡΙΟΥ,Foinikas Peristeriou
+610,club,ΦΟΙΝΙΚΑΣ ΚΑΛΛΙΘΕΑΣ,Foinikas Kallitheas
+609,club,ΥΜΗΤΤΟΣ,Ymittos
+608,club,ΤΡΙΦΥΛΛΙΑΚΟΣ,Trifylliakos
+607,club,ΤΡΑΧΩΝΕΣ,Trachones
+606,club,ΤΕΡΨΙΘΕΑ,Terpsithea
+605,club,ΤΑΤΑΥΛΑ,Tatavla
+604,club,ΣΟΥΡΜΕΝΑ,Sourmena
+603,club,ΣΑΚΑ,Saka
+602,club,ΣΑ ΚΟΛΛΕΓΙΩΝ ΑΘΗΝΩΝ & ΨΥΧΙΚΟΥ,Sa Kollegion Athinon & Psychikou
+601,club,ΡΟΥΦ,Rouf
+600,club,ΠΡΟΜΗΘΕΑΣ,Promitheas
+599,club,ΠΡΑΣΙΝΑ ΠΟΥΛΙΑ,Prasina Poulia
+598,club,ΠΟΨ,Pops
+597,club,ΠΟΣΕΙΔΩΝΑΣ ΓΛΥΦΑΔΑΣ,Poseidonas Glyfadas
+596,club,ΠΟΔΟΣΦΑΙΡΙΚΗ ΑΘΛΗΤΙΚΗ ΕΝΩΣΗ,Podosfairiki Athlitiki Enosi
+595,club,ΠΛΑΤΩΝ,Platon
+594,club,ΠΕΥΚΗ,Pefki
+593,club,ΠΕΤΡΑΛΩΝΑ,Petralona
+592,club,ΠΕΡΑ ΚΛΟΥΜΠ,Pera Kloump
+591,club,ΠΑΤΗΣΙΑ,Patisia
+590,club,ΠΑΣ ΓΑΛΑΤΣΙ 2,Pas Galatsi 2
+589,club,ΠΑΣ ΓΑΛΑΤΣΙ,Pas Galatsi
+588,club,ΠΑΣ ΑΘΗΝΩΝ 1966,Pas Athinon 1966
+587,club,ΠΑΡΑΔΕΙΣΟΣ,Paradeisos
+586,club,ΠΑΠΑΓΟΣ,Papagos
+585,club,ΠΑΝΙΩΝΙΟΣ ΣΜΥΡΝΗΣ,Panionios Smyrnis
+584,club,ΠΑΝΙΩΝΙΟΣ ΚΑΙΣ/ΝΗΣ,Panionios Kais/Nis
+583,club,ΠΑΝΘΗΣΕΙΑΚΟΣ,Panthiseiakos
+582,club,ΠΑΝΕΡΥΘΡΑΪΚΟΣ,Panerythraikos
+581,club,ΠΑΝΑΘΗΝΑΙΚΟΣ,Panathinaikos
+580,club,ΠΑΛ.ΦΑΛΗΡΟ,Pal.Faliro
+579,club,ΠΑΓΚΡΑΤΙ,Pangrati
+578,club,ΟΡΦΕΑΣ ΑΙΓΑΛΕΩ,Orfeas Aigaleo
+577,club,ΟΛΥΜΠΙΑΚΟΣ ΣΕΠΟΛΙΩΝ,Olympiakos Sepolion
+576,club,ΟΛΥΜΠΙΑΚΟΣ Ν.ΛΙΟΣΙΩΝ,Olympiakos N.Liosion
+575,club,ΟΛΥΜΠΙΑΚΟΣ ΓΛΥΦΑΔΑΣ,Olympiakos Glyfadas
+574,club,ΝΙΚΗ ΓΑΛΑΤΣΙΟΥ,Niki Galatsiou
+573,club,ΝΙΚΗ ΑΛΙΜΟΥ,Niki Alimou
+572,club,ΝΕΟΠΕΝΤΕΛΙΚΟΣ,Neopentelikos
+571,club,ΝΕΟΙ ΑΘΗΝΑΣ ΟΦΗ,Neoi Athinas Ofi
+570,club,ΝΕΑ ΣΜΥΡΝΗ,Nea Smyrni
+569,club,ΝΕΑ ΙΩΝΙΑ,Nea Ionia
+568,club,ΜΕΛΙΣΣΙΑ,Melissia
+567,club,ΜΑΡΟΥΣΙ,Marousi
+566,club,ΛΥΚΟΙ ΧΑΪΔΑΡΙΟΥ,Lykoi Chaidariou
+565,club,ΛΥΚΟΒΡΥΣΗ Β΄,Lykovrysi B
+564,club,ΛΥΚΟΒΡΥΣΗ,Lykovrysi
+563,club,ΛΕΟΝΤΕΣ,Leontes
+562,club,ΛΑΥΡΑ ΑΡΓ/ΛΗΣ,Lavra Arg/Lis
+561,club,ΛΑΡΙΣΑΪΚΟΣ,Larisaikos
+560,club,ΚΡΟΝΟΣ ΑΘΗΝΩΝ,Kronos Athinon
+559,club,ΚΟΨΑΧΕΙΛΑ,Kopsacheila
+558,club,ΚΟΥΚΑΚΙ,Koukaki
+557,club,ΚΟΡΩΝΙΔΑ,Koronida
+556,club,ΚΟΛΩΝΟΣ,Kolonos
+555,club,ΚΟΛΛΕΓΙΟ ΝΤΕΡΗ,Kollegio Deri
+554,club,ΚΗΦΙΣΙΑ 2010,Kifisia 2010
+553,club,ΚΗΠΟΥΠΟΛΗ,Kipoupoli
+552,club,ΚΕΡΑΥΝΟΣ ΠΕΤΡ/ΛΗΣ,Keravnos Petr/Lis
+551,club,ΚΕΡΑΥΝΟΣ ΑΓ. ΒΑΡΒΑΡΑΣ,Keravnos Ag. Varvaras
+550,club,ΚΕΡΑΜΕΙΚΟΣ,Kerameikos
+549,club,ΚΕΝΤΑΥΡΟΣ ΒΡΙΛΗΣΣΙΩΝ,Kentavros Vrilission
+548,club,ΚΑΜΑΤΕΡΟ,Kamatero
+547,club,ΙΩΝΕΣ ΑΛΙΜΟΥ,Iones Alimou
+546,club,ΙΠΠΟΚΡΑΤΗΣ,Ippokratis
+545,club,ΙΛΙΣΙΑ 2004,Ilisia 2004
+544,club,ΙΕΡΑΠΟΛΗ,Ierapoli
+543,club,ΙΑΣΩΝ,Iason
+542,club,ΘΥΕΛΛΑ ΠΕΡΙΣΤΕΡΙΟΥ,Thyella Peristeriou
+541,club,ΘΥΕΛΛΑ ΑΓ. ΔΗΜΗΤΡΙΟΥ,Thyella Ag. Dimitriou
+540,club,ΘΡΙΑΜΒΟΣ ΧΑΪΔΑΡΙΟΥ,Thriamvos Chaidariou
+539,club,ΘΡΙΑΜΒΟΣ ΑΘΗΝΩΝ,Thriamvos Athinon
+538,club,ΘΕΜΙΣΤΟΚΛΗΣ,Themistoklis
+537,club,ΗΦΑΙΣΤΟΣ ΠΕΡ/ΡΙΟΥ,Ifaistos Per/Riou
+536,club,ΗΡΑΚΛΗΣ ΠΕΡΙΣΤΕΡΙΟΥ,Iraklis Peristeriou
+535,club,ΗΡΑΚΛΗΣ ΑΓ.ΔΗΜΗΤΡΙΟΥ,Iraklis Ag.Dimitriou
+534,club,ΗΛΥΣΙΑΚΟΣ Β΄,Ilysiakos B
+533,club,ΗΛΥΣΙΑΚΟΣ 1,Ilysiakos 1
+532,club,ΗΛΥΣΙΑΚΟΣ,Ilysiakos
+531,club,ΗΛΙΟΥΠΟΛΗ Κ19,Ilioupoli K19
+530,club,ΗΛΙΟΥΠΟΛΗ 1,Ilioupoli 1
+529,club,ΖΕΦΥΡΟΣ,Zefyros
+528,club,ΕΡΜΗΣ ΗΡΑΚΛΕΙΟΥ,Ermis Irakleiou
+527,club,ΕΝΩΣΗ ΒΟΤΑΝΙΚΟΥ,Enosi Votanikou
+526,club,ΕΛΠΙΔΑ ΑΓ.ΑΝΑΡΓ. Β΄,Elpida Ag.Anarg. B
+525,club,ΕΛΠΙΔΑ ΑΓ. ΑΝΑΡΓΥΡΩΝ,Elpida Ag. Anargyron
+524,club,ΕΛΕΥΘΕΡΟΥΠΟΛΗ Β΄,Eleftheroupoli B
+523,club,ΕΛΕΥΘΕΡΟΥΠΟΛΗ,Eleftheroupoli
+522,club,ΕΙΡΗΝΗ ΠΕΤΡ/ΛΗΣ,Eirini Petr/Lis
+521,club,ΕΘΝΙΚΟΣ ΑΣΤΕΡΑΣ ΚΑΙΣ/ΝΗΣ,Ethnikos Asteras Kais/Nis
+520,club,ΕΘΝΙΚΟΣ ΑΣΤΕΡΑΣ,Ethnikos Asteras
+519,club,ΔΟΞΑ ΓΚΥΖΗ,Doxa Gyzi
+518,club,ΔΟΞΑ ΒΥΡΩΝΟΣ,Doxa Vyronos
+517,club,ΔΙΑΝΑ ΗΛΙΟΥΠΟΛΗΣ,Diana Ilioupolis
+516,club,ΔΙΑΝΑ ΗΛΙΟΥΠ. Β΄,Diana Ilioup. B
+515,club,ΔΑΦΝΗ Π. ΦΑΛΗΡΟΥ,Dafni P. Falirou
+514,club,ΔΑΣΟΣ ΧΑΪΔΑΡΙΟΥ,Dasos Chaidariou
+513,club,ΓΣ.ΗΛΙΟΥΠΟΛΗΣ,Gs.Ilioupolis
+512,club,ΓΣ ΚΑΙΣΑΡΙΑΝΗΣ,Gs Kaisarianis
+511,club,ΓΣ ΑΡΓΥΡΟΥΠΟΛΗΣ Β΄,Gs Argyroupolis B
+510,club,ΓΣ ΑΡΓΥΡΟΥΠΟΛΗΣ,Gs Argyroupolis
+509,club,ΓΚΥΖΙΑΚΟΣ,Gyziakos
+508,club,ΓΑΛΑΞΙΑΣ,Galaxias
+507,club,Γ.Σ. ΚΑΛΛΙΘΕΑ,G.S. Kallithea
+506,club,ΒΥΡΩΝ,Vyron
+505,club,ΒΡΙΛΗΣΣΙΑ,Vrilissia
+504,club,ΑΤΤΙΚΟΣ,Attikos
+503,club,ΑΤΤΑΛΟΣ Ν.ΦΙΛ.,Attalos N.Fil.
+502,club,ΑΤΡΟΜΗΤΟΣ ΧΑΛΑΝΔΡΙΟΥ,Atromitos Chalandriou
+501,club,ΑΤΡΟΜΗΤΟΣ ΜΕΤ/ΣΗΣ,Atromitos Met/Sis
+500,club,ΑΤΡΟΜΗΤΟΣ ΑΘΗΝΩΝ,Atromitos Athens
+499,club,ΑΤΛΑΣ ΚΥΨΕΛΗΣ,Atlas Kypselis
+498,club,ΑΣΤΕΡΑΣ ΧΑΪΔΑΡΙΟΥ,Asteras Chaidariou
+497,club,ΑΣΤΕΡΑΣ ΖΩΓΡΑΦΟΥ,Asteras Zografou
+496,club,ΑΣΤΕΡΑΣ ΕΞΑΡΧΕΙΩΝ,Asteras Exarcheion
+495,club,ΑΣ ΟΛΥΜΠΙΑΔΑ ΥΜΗΤΤΟΥ,As Olympiada Ymittou
+494,club,ΑΡΜΕΝΙΚΗ,Armeniki
+493,club,ΑΡΙΩΝ,Arion
+492,club,ΑΡΗΣ ΧΟΛΑΡΓΟΥ,Aris Cholargou
+491,club,ΑΡΗΣ ΠΕΤΡ/ΛΗΣ,Aris Petr/Lis
+490,club,ΑΡΗΣ ΚΑΛΑΜΑΚΙΟΥ,Aris Kalamakiou
+489,club,ΑΠΟΛΛΩΝ ΧΑΛΑΝΔΡΙΟΥ,Apollon Chalandriou
+488,club,ΑΠΟΛΛΩΝ ΣΜΥΡΝΗΣ,Apollon Smyrnis
+487,club,ΑΠΟΛΛΩΝ ΑΘΗΝΩΝ – ΔΑΦΝΗ,Apollon Athinon – Dafni
+486,club,ΑΠΟ ΔΙΑΓΟΡΑΣ ΑΙΓΑΛΕΩ,Apo Diagoras Aigaleo
+485,club,ΑΟΝ ΑΡΓ/ΛΗΣ ΕΛΛΗΝΙΚΟΝ,Aon Arg/Lis Ellinikon
+484,club,ΑΟ ΠΕΡΙΣΤΕΡΙΟΥ,Ao Peristeriou
+483,club,ΑΟ ΚΩΦΩΝ,Ao Kofon
+482,club,ΑΟ ΚΑΛΑΜΑΚΙΟΥ,Ao Kalamakiou
+481,club,ΑΟ ΙΛΙΟΥ,Ao Iliou
+480,club,ΑΟ ΖΩΗ,Ao Zoi
+479,club,ΑΟ ΓΛΥΦΑΔΑΣ,Ao Glyfadas
+478,club,ΑΟ ΑΙΓΑΛΕΩ Β΄,Ao Aigaleo B
+477,club,ΑΟ ΑΙΓΑΛΕΩ,Ao Aigaleo
+476,club,ΑΝΘΟΥΠΟΛΗ,Anthoupoli
+475,club,ΑΝΑΓΕΝΝΗΣΗ ΠΕΤΡ/ΛΗΣ,Anagennisi Petr/Lis
+474,club,ΑΜΠΕΛΟΚΗΠΟΙ,Ampelokipoi
+473,club,ΑΜΙΛΛΑ ΠΕΡΙΣΤΕΡΙΟΥ,Amilla Peristeriou
+472,club,ΑΛΣΟΥΠΟΛΗ,Alsoupoli
+471,club,ΑΘΗΝΑΪΚΟΣ Β΄,Athinaikos B
+470,club,ΑΘΗΝΑΪΚΟΣ,Athinaikos
+469,club,ΑΘΗΝΑΪΔΑ,Athinaida
+468,club,ΑΕΚ,AEK Athens
+467,club,ΑΕ ΠΕΡΙΣΤΕΡΙΟΥ,Ae Peristeriou
+466,club,ΑΕ ΜΕΤΑΜΟΡΦΩΣΗΣ,Ae Metamorfosis
+465,club,ΑΕ ΚΗΦΙΣΙΑΣ,AE Kifisias
+464,club,ΑΕ ΙΛΙΟΥ,Ae Iliou
+463,club,ΑΕ ΗΡΑΚΛΕΙΟ,Ae Irakleio
+462,club,ΑΓΙΑΞ ΤΑΥΡΟΥ,Agiax Tavrou
+461,club,ΑΓ. ΠΑΡΑΣΚΕΥΗ,Ag. Paraskevi
+460,club,ΑΓ. ΙΕΡΟΘΕΟΣ,Ag. Ierotheos
+459,club,ΑΓ. ΘΩΜΑΣ,Ag. Thomas
+458,club,ΑΓ. ΕΛΕΟΥΣΑ,Ag. Eleousa
+457,club,ΑΓ. ΔΗΜΗΤΡΙΟΣ,Ag. Dimitrios
+456,club,ΑΓ. ΑΝΑΡΓΥΡΟΙ,Ag. Anargyroi
+2580,ground,OPAP ARENA (ΑΓΙΑ ΣΟΦΙΑ),OPAP Arena (Agia Sofia)
+2579,ground,ΟΑΚΑ (ΣΠΥΡΟΣ ΛΟΥΗΣ),OAKA (Spyros Louis Stadium)
+2369,ground,ΔΗΜΟΤΙΚΟ ΣΤΑΔΙΟ ΒΑΡΗΣ,Dimotiko Stadio Varis
+2368,ground,ΝΕΑΠΟΛΗ ΝΙΚΑΙΑΣ (ΙΩΝΙΚΟΣ),Neapoli Nikaias (Ionikos)
+2367,ground,ΓΗΠΕΔΟ ΝΙΚΑΙΑΣ (ΠΡΟΟΔΕΥΤΙΚΗ ΝΕΟΛΑΙΑ),Gipedo Nikaias (Proodeftiki Neolaia)
+2366,ground,ΗΛΙΟΥΠΟΛΗΣ Ε΄,Ilioupolis E
+2332,ground,ΠΡΟΠΟΝΗΤΙΚΟ ΚΕΝΤΡΟ ΟΛΥΜΠΙΑΚΟΥ (ΑΓ. Ι. ΡΕΝΤΗ),Proponitiko Kentro Olympiakou (Ag. I. Renti)
+454,ground,ΤΑΥΡΟΥ Α΄(ΣΠ.ΓΙΑΛΑΜΠΙΔΗΣ),Tavrou A(Sp.Gialampidis)
+453,ground,ΤΑΥΡΟΥ Βʼ (Χ.ΠΑΥΛΙΔΗΣ),Tavrou B (Ch.Pavlidis)
+452,ground,ΣΤΑΔΙΟ ΚΑΛΛΙΘΕΑΣ ΓΡ.ΛΑΜΠΡΑΚΗΣ,Stadio Kallitheas Gr.Lamprakis
+451,ground,ΣΑΛΑΜΙΝΑΣ,Salaminas
+450,ground,ΡΟΥΣΣΑΛΗΣ GROUP,Roussalis Group
+449,ground,ΡΕΝΤΗ – ΣΤΑΥΡΟΣ ΜΕΛΙΣΣΟΥΡΓΟΣ,Renti – Stavros Melissourgos
+448,ground,ΠΕΡΑΜΑΤΟΣ,Peramatos
+447,ground,ΠΑΡΑΛΙΑΣ ΣΑΛΑΜΙΝΑΣ,Paralias Salaminas
+446,ground,ΠΑΡΑΛΙΑ ΚΑΛΛΙΘΕΑΣ,Paralia Kallitheas
+445,ground,ΟΡΥΖΟΜΥΛΩΝ –ΑΙΓΑΛΕΩ,Oryzomylon –Aigaleo
+444,ground,ΝΙΚΑΙΑΣ – Π. ΝΙΚΟΛΑΪΔΗΣ,Nikaias – P. Nikolaidis
+443,ground,ΝΙΚΑΙΑΣ,Nikaias
+442,ground,ΝΕΑΠΟΛΗΣ,Neapolis
+441,ground,ΜΟΣΧΑΤΟΥ,Moschatou
+440,ground,ΚΟΡΥΔΑΛΛΟΥ,Korydallou
+439,ground,ΚΕΡΑΤΣΙΝΙΟΥ «ΣΙΤΑΠΟΘΗΚΕΣ»,Keratsiniou «Sitapothikes»
+438,ground,ΚΕΡΑΤΣΙΝΙΟΥ – ΝΙΚΟΣ ΓΟΔΑΣ,Keratsiniou – Nikos Godas
+437,ground,ΕΛΑΙΩΝΑΣ,Elaionas
+436,ground,ΕΙΡΗΝΗΣ ΚΑΙ ΦΙΛΙΑΣ-ΣΕΦ,Eirinis Kai Filias-Sef
+435,ground,ΕΓΚΑΤΑΣΤΑΣΕΙΣ ΟΛΥΜΠΙΑΚΟΥ ΡΕΝΤΗ,Engatastaseis Olympiakou Renti
+434,ground,ΔΡΑΠΕΤΣΩΝΑΣ «ΓΙΑΝΝΗΣ ΒΑΖΟΣ»,Drapetsonas «Giannis Vazos»
+433,ground,ΓΗΠΕΔΟ ΚΕΡΑΤΣΙΝΙΟΥ ΠΑΝ ΣΑΛΠΕΑ,Gipedo Keratsiniou Pan Salpea
+432,ground,ΓΗΠ.ΜΙΝΩΤΑΥΡΟΥ,Gip.Minotavrou
+431,ground,ΓΗΠ.ΚΑΛΛΙΘΕΑΣ ΣΤ.ΝΙΑΡΧΟΣ,Gip.Kallitheas St.Niarchos
+430,ground,ΓΗΠ. ΟΛΥΜΠΙΑΚΟΥ ΣΑΛΑΜΙΝΑΣ,Gip. Olympiakou Salaminas
+429,ground,ΓΕΩΡΓΙΟΣ ΚΑΡΑΪΣΚΑΚΗΣ,Georgios Karaiskakis Stadium
+428,ground,ΒΟΗΘΗΤΙΚΟ ΚΕΡΑΤΣΙΝΙΟΥ Π.ΣΑΛΠΕΑ,Voithitiko Keratsiniou P.Salpea
+427,ground,ΑΣΥΡΜΑΤΟΥ – ΑΓΙΟΣ ΔΗΜΗΤΡΙΟΣ,Asyrmatou – Agios Dimitrios
+426,ground,ΑΜΠΕΛΑΚΙΩΝ,Ampelakion
+425,ground,ΑΜΟΡΓΟΥ,Amorgou
+424,ground,ΑΙΓΙΝΑΣ,Aiginas
+423,ground,ACTION ΡΕΝΤΗ,Action Renti
+422,ground,ΦΡΑΓΚΕΙΟ,Frangeio
+421,ground,ΣΤΑΔΙΟ ΜΕΓΑΡΩΝ ΒΟΗΘΗΤΙΚΟ 9/9,Stadio Megaron Voithitiko 9/9
+420,ground,ΡΟΥΠΑΚΗ ΓΗΠΕΔΟ,Roupaki Gipedo
+419,ground,ΠΑΡΑΛΙΑΣ ΑΣΠΡΟΠΥΡΓΟΥ,Paralias Aspropyrgou
+418,ground,ΝΕΟΚΤΙΣΤΩΝ ΑΣΠΡΟΠΥΡΓΟΥ,Neoktiston Aspropyrgou
+417,ground,ΜΑΝΔΡΑΣ -ΒΑΛΑΡΙΑ,Mandras -Valaria
+416,ground,ΜΑΓΟΥΛΑΣ,Magoulas
+415,ground,ΚΑΛΙΜΠΑΚΗ,Kalimpaki
+414,ground,ΕΡΥΘΡΕΣ (Κριεκούκι),Erythres (Kriekouki)
+413,ground,ΕΡΜΗΣ ATHLETIC CLUB,Ermis Athletic Club
+412,ground,ΔΥΝΑΜΗΣ,Dynamis
+411,ground,ΔΗΜΟΤΙΚΟ ΣΤΑΔΙΟ ΕΛΕΥΣΙΝΑΣ,Dimotiko Stadio Elefsinas
+410,ground,ΔΗΜΟΤΙΚΟ ΣΤΑΔΙΟ ΑΣΠΡΟΠΥΡΓΟΥ,Dimotiko Stadio Aspropyrgou
+409,ground,ΔΗΜΟΤΙΚΟ ΣΤΑΔΙΟ ΑΚΡΑΤΗΤΟΥ,Dimotiko Stadio Akratitou
+408,ground,ΔΗΜΟΤΙΚΟ ΝΕΑΣ ΠΕΡΑΜΟΥ,Dimotiko Neas Peramou
+407,ground,ΔΗΜΟΤΙΚΟ ΜΕΓΑΡΩΝ (ΒΥΖΑ),Dimotiko Megaron (Vyza)
+406,ground,ΔΗΜΟΤΙΚΟ ΣΤΑΔΙΟ ΜΕΓΑΡΩΝ,Dimotiko Stadio Megaron
+405,ground,ΔΗΜ. ΣΤΑΔΙΟ ΦΥΛΉΣ,Dim. Stadio Fylis
+404,ground,ΔΗΜ. ΠΑΝΟΡΑΜΑΤΟΣ ΔΑΥΙΔ ΜΑΥΡΟΣ,Dim. Panoramatos David Mavros
+403,ground,ΓΚΟΡΥΤΣΑΣ (ΡΑΓΚΜΠΥ),Gorytsas (Rangmpy)
+402,ground,ΓΚΟΡΥΤΣΑΣ,Gorytsas
+401,ground,ΓΗΠΕΔΟ ΛΙΒΑΔΙ ΦΥΛΗΣ,Gipedo Livadi Fylis
+400,ground,ΓΗΠΕΔΟ ΚΑΜΑΤΕΡΟΥ,Gipedo Kamaterou
+399,ground,ΓΗΠΕΔΟ PLAY PARK,Gipedo Play Park
+398,ground,ΓΗΠΕΔΟ 7Χ7 ΖΕΦΥΡΙΟΥ,Gipedo 7Ch7 Zefyriou
+397,ground,ΓΗΠΕΔΑ ΚΑΡΑΤΑΙΔΗΣ,Gipeda Karataidis
+396,ground,ΓΕΩΡΓΙΟΣ ΡΟΥΜΕΛΙΩΤΗΣ,Georgios Roumeliotis
+395,ground,ΒΟΗΘΗΤΙΚΟ ΠΑΝΕΛΕΥΣΙΝΙΑΚΟΥ,Voithitiko Panelefsiniakou
+394,ground,ΒΟΗΘΗΤΙΚΟ ΓΗΠΕΔΟ ΖΕΦΥΡΙΟΥ,Voithitiko Gipedo Zefyriou
+393,ground,ΒΟΗΘΗΤΙΚΟ ΓΗΠΕΔΟ Δ.Χ.Α. ΜΕΓΑΡ,Voithitiko Gipedo D.Ch.A. Megar
+392,ground,ΒΟΗΘΗΤΙΚΟ ΑΣΠΡΟΠΥΡΓΟΥ,Voithitiko Aspropyrgou
+391,ground,ΒΙΛΙΩΝ,Vilion
+390,ground,ΑΘΛΗΤΙΚΟ ΠΑΡΚΟ ΠΑΡΝΗΘΑΣ,Athlitiko Parko Parnithas
+389,ground,SUPER BALL,Super Ball
+388,ground,SPORTLAND,Sportland
+387,ground,SOCCER LAND,Soccer Land
+386,ground,MEGARA SPORTS CLUB,Megara Sports Club
+385,ground,KIDSINACTION (ΔΡΟΜΟΣ ΠΑΧΗΣ),Kidsinaction (Dromos Pachis)
+384,ground,FOOTBALL CLUB KYRIAKOS,Football Club Kyriakos
+383,ground,DREAM SPORT,Dream Sport
+382,ground,DALUZ,Daluz
+381,ground,Χέρωμα Βάρης,Cheroma Varis
+380,ground,ΤΖΑΚΙΩΝ ΠΑΛΛΗΝΗ,Tzakion Pallini
+379,ground,Συκαμίνου,Sykaminou
+378,ground,Σταμάτας,Stamatas
+377,ground,Σπάτων Δημήτρης Δημητρίου,Spaton Dimitris Dimitriou
+376,ground,Ραφήνας,Rafinas
+375,ground,Πόρτο Ράφτη,Porto Rafti
+374,ground,Πολυδενδρίου,Polydendriou
+373,ground,Παπασιδέρη,Papasideri
+372,ground,Παλλήνης Πλαστικό,Pallinis Plastiko
+371,ground,Παλαιάς Φώκαιας,Palaias Fokaias
+370,ground,Νικολακάκη,Nikolakaki
+369,ground,Νέων Παλατίων,Neon Palation
+368,ground,Νέας Μάκρης,Neas Makris
+367,ground,Μαρκόπουλου,Markopoulou
+366,ground,Μαραθώνα,Marathona
+365,ground,ΜΑΛΑΚΑΣΑΣ,Malakasas
+364,ground,Λαυρίου Π.Βογιατζής,Lavriou P.Vogiatzis
+363,ground,Λαυρίου Γιώργος Ραφιάς,Lavriou Giorgos Rafias
+362,ground,Κωστέα-Γείτονα,Kostea-Geitona
+361,ground,Κρυονερίου,Kryoneriou
+360,ground,Κουβαρά,Kouvara
+359,ground,Κορωπίου Αντώνης Πρίφτης,Koropiou Antonis Priftis
+358,ground,Κερατέας,Kerateas
+357,ground,Καπανδριτίου,Kapandritiou
+356,ground,Καλυβίων,Kalyvion
+355,ground,Καλάμου,Kalamou
+354,ground,Κάτω Αχαρνών,Kato Acharnon
+353,ground,Δροσιάς,Drosias
+352,ground,Διώνης,Dionis
+351,ground,Διονύσου,Dionysou
+350,ground,Δημοτικό Αχαρνών,Dimotiko Acharnon
+349,ground,ΔΙΑΣΤ. ΡΑΦΗΝΑΣ,Diast. Rafinas
+348,ground,ΔΑΚ Παιανίας,Dak Paianias
+347,ground,Γραμματικού,Grammatikou
+346,ground,Γλυκών Νερών (πλαστικό),Glykon Neron (Plastiko)
+345,ground,Γλυκών Νερών,Glykon Neron
+344,ground,Γέρακα,Geraka
+343,ground,ΓΕΙΤΟΝΑ ΒΑΡΗΣ,Geitona Varis
+342,ground,Βούλας,Voulas
+341,ground,Βουλιαγμένης,Vouliagmenis
+340,ground,Βαρνάβα,Varnava
+339,ground,Βάρης,Varis
+338,ground,Αφιδνών,Afidnon
+337,ground,Αυλώνα,Avlona
+336,ground,Αρτέμιδος,Artemidos
+335,ground,Ανθούσας,Anthousas
+334,ground,Αναβύσσου,Anavyssou
+333,ground,Αγίου Στεφάνου,Agiou Stefanou
+332,ground,Αγίας Μαρίνας,Agias Marinas
+331,ground,Αγίας Άννας,Agias Annas
+330,ground,ΑΚ Παλλήνης,Ak Pallinis
+329,ground,Άνοιξης Γ.Κυριάκης,Anoixis G.Kyriakis
+328,ground,gugu goal,Gugu Goal
+327,ground,Total,Total
+326,ground,Soccer Statios,Soccer Statios
+325,ground,SUPERLEAGUE ΚΟΡΩΠΙ,Superleague Koropi
+324,ground,SUPER GOAL,Super Goal
+323,ground,STAR SPORT CLUB,Star Sport Club
+322,ground,SELECAO,Selecao
+321,ground,SAN SIRO,San Siro
+320,ground,River camp,River Camp
+319,ground,Planet Cosmos,Planet Cosmos
+318,ground,Pallini Αrena,Pallini Arena
+317,ground,KICKS SPORT CENTER,Kicks Sport Center
+316,ground,FOUS DE FOOT,Fous De Foot
+315,ground,Champion Camp,Champion Camp
+314,ground,BATISTA,Batista
+313,ground,ARENA ΒΑΡΗΣ,Arena Varis
+312,ground,ΧΡΥΣΟΥΠΟΛΗΣ,Chrysoupolis
+311,ground,ΧΟΛΑΡΓΟΥ Β΄,Cholargou B
+310,ground,ΧΟΛΑΡΓΟΥ Α΄,Cholargou A
+309,ground,ΧΑΪΔΑΡΙΟΥ ΑΘΛΗΤΙΚΟ ΚΕΝΤΡΟ,Chaidariou Athlitiko Kentro
+308,ground,ΧΑΪΔΑΡΙΟΥ (Τ.ΧΑΡΑΛΑΜΠΙΔΗΣ),Chaidariou (T.Charalampidis)
+307,ground,ΧΑΛΑΝΔΡΙΟΥ,Chalandriou
+306,ground,ΥΜΗΤΤΟΥ,Ymittou
+305,ground,ΤΡΙΦΥΛΛΙΑΚΟΥ (AFC ΧΑΛΑΝΔΡΙΟΥ),Trifylliakou (Afc Chalandriou)
+304,ground,ΤΡΑΧΩΝΩΝ ΑΛΙΜΟΥ Α΄,Trachonon Alimou A
+303,ground,ΤΖΙΤΖΙΦΙΩΝ (ΠΑΡΑΛΙΑΣ),Tzitzifion (Paralias)
+302,ground,ΤΕΡΨΙΘΕΑΣ,Terpsitheas
+301,ground,ΤΑΥΡΟΥ Β΄ (Χ.ΠΑΥΛΙΔΗΣ),Tavrou B (Ch.Pavlidis)
+300,ground,ΤΑΥΡΟΥ Α΄(ΣΠ. ΓΙΑΛΑΜΠΙΔΗΣ),Tavrou A(Sp. Gialampidis)
+299,ground,ΣΤΑΜΑΤΑΣ,Stamatas
+298,ground,ΣΤΑΔΙΟ ΣΤΕΦΑΝΟΥ ΔΕΛΤΑ,Stadio Stefanou Delta
+297,ground,ΣΠΑΤΩΝ (ΕΓΚΑΤΑΣΤΑΣΕΙΣ KICKS AK,Spaton (Engatastaseis Kicks Ak
+296,ground,ΡΟΥΦ,Rouf
+295,ground,ΠΕΥΚΗΣ,Pefkis
+294,ground,ΠΕΤΡΟΥΠΟΛΗΣ Β΄(ΑΛΚΥΩΝ),Petroupolis V(Alkyon)
+293,ground,ΠΕΤΡΟΥΠΟΛΗΣ Γ΄ (ΓΡΗΓΟΡΙΟΥ),Petroupolis C (Grigoriou)
+292,ground,ΠΕΡΙΣΤΕΡΙΟΥ (ΧΩΡΑΦΑΣ),Peristeriou (Chorafas)
+291,ground,ΠΕΡΙΣΤΕΡΙΟΥ (ΓΑΛΑΞΙΑ),Peristeriou (Galaxia)
+290,ground,ΠΑΡΑΔΕΙΣΟΥ ΑΜΑΡΟΥΣΙΟΥ,Paradeisou Amarousiou
+289,ground,ΠΑΠΑΓΟΥ,Papagou
+288,ground,ΠΑΝΙΩΝΙΟΥ (ΝΕΑΣ ΣΜΥΡΝΗΣ),Panioniou (Neas Smyrnis)
+287,ground,ΠΑΛ.ΦΑΛΗΡΟΥ (Σ.ΑΓΓΕΛΟΠΟΥΛΟΣ),Pal.Falirou (S.Angelopoulos)
+286,ground,ΝΗΑΡ. ΗΣΤ,Niar. Ist
+285,ground,ΝΕΑΣ ΙΩΝΙΑΣ,Neas Ionias
+284,ground,ΝΕΑΣ ΕΡΥΘΡΑΙΑΣ,Neas Erythraias
+283,ground,ΜΟΣΧΑΤΟΥ,Moschatou
+282,ground,ΜΕΤ/ΣΗΣ ΛΥΚΟΒΡΥΣΗΣ,Met/Sis Lykovrysis
+281,ground,ΜΕΛΙΣΣΙΩΝ,Melission
+280,ground,ΚΥΨΕΛΗΣ (ΑΛΕΠΟΤΡΥΠΑΣ),Kypselis (Alepotrypas)
+279,ground,ΚΟΛΛΕΓΙΟΥ ΝΤΕΡΗ,Kollegiou Deri
+278,ground,ΚΑΤΩ ΧΑΛΑΝΔΡΙΟΥ,Kato Chalandriou
+277,ground,ΚΑΤΩ ΑΧΑΡΝΩΝ,Kato Acharnon
+276,ground,ΚΑΜΑΤΕΡΟΥ,Kamaterou
+275,ground,ΚΑΛΑΜAKIOY ΑΛΙΜΟΥ Β΄,Kalamakioy Alimou B
+274,ground,ΚΑΙΣΑΡΙΑΝΗΣ (Μ.ΚΡΗΤΙΚΟΠΟΥΛΟΣ),Kaisarianis (M.Kritikopoulos)
+273,ground,ΚΑΙΣΑΡΙΑΝΗΣ (ΒΟΗΘΗΤΙΚΟ),Kaisarianis (Voithitiko)
+272,ground,ΙΛΙΟΥ,Iliou
+271,ground,ΗΦΑΙΣΤΟΥ,Ifaistou
+270,ground,ΗΡΑΚΛΕΙΟΥ,Irakleiou
+269,ground,ΗΛΙΟΥΠΟΛΗΣ Δ΄,Ilioupolis D
+268,ground,ΗΛΙΟΥΠΟΛΗΣ Β΄,Ilioupolis B
+267,ground,ΗΛΙΟΥΠΟΛΗΣ Α΄,Ilioupolis A
+266,ground,ΖΩΓΡΑΦΟΥ (ΓΡ.ΛΑΜΠΡΑΚΗΣ),Zografou (Gr.Lamprakis)
+265,ground,ΖΗΡΙΝΕΙΟΥ,Zirineiou
+264,ground,ΕΛΠΙΔΟΦΟΡΟΥ,Elpidoforou
+263,ground,ΕΛΛΗΝΙΚΟΥ,Ellinikou
+262,ground,ΔΗΜΟΤΙΚΟ ΣΤΑΔΙΟ ΠΕΡΙΣΤΕΡΙΟΥ,Dimotiko Stadio Peristeriou
+261,ground,ΔΗΜΟΤΙΚΟ ΣΤΑΔΙΟ ΚΑΛΛΙΘΕΑΣ,Dimotiko Stadio Kallitheas
+260,ground,ΓΟΥΔΗ,Goudi
+259,ground,ΓΛΥΦΑΔΑΣ,Glyfadas
+258,ground,ΓΑΛΑΤΣΙΟΥ,Galatsiou
+257,ground,ΒΥΡΩΝΑ ΕΡΓΑΝΗ (Δ. ΝΙΚΟΛΑΪΔΗΣ),Vyrona Ergani (D. Nikolaidis)
+256,ground,ΒΥΡΩΝΑ ΔΗΜΟΤΙΚΟ ΣΤΑΔΙΟ,Vyrona Dimotiko Stadio
+255,ground,ΒΡΙΛΗΣΣΙΩΝ,Vrilission
+254,ground,ΑΡΓΥΡΟΥΠΟΛΗΣ Β΄,Argyroupolis B
+253,ground,ΑΡΓΥΡΟΥΠΟΛΗΣ Α΄ (Γ.ΚΟΣΙΚΙΔΗΣ),Argyroupolis A (G.Kosikidis)
+252,ground,ΑΠΟΣΤΟΛΟΣ ΝΙΚΟΛΑΪΔΗΣ,Apostolos Nikolaidis
+251,ground,ΑΠΟΛΛΩΝΑ ΣΜΥΡΝΗΣ (Γ.ΚΑΜΑΡΑΣ),Apollona Smyrnis (G.Kamaras)
+250,ground,ΑΛΜΑ ΑΛΙΜΟΥ,Alma Alimou
+249,ground,ΑΚΑΔΗΜΙΑ ΠΛΑΤΩΝΟΣ,Akadimia Platonos
+248,ground,ΑΙΓΑΛΕΩ Δ.Α.Κ.,Aigaleo D.A.K.
+247,ground,ΑΙΓΑΛΕΩ (ΣΤ.ΜΑΥΡΟΘΑΛΑΣΣΙΤΗΣ),Aigaleo (St.Mavrothalassitis)
+246,ground,ΑΙΓΑΛΕΩ (ΟΡΥΖΟΜΥΛΩΝ),Aigaleo (Oryzomylon)
+245,ground,ΑΙΓΑΛΕΩ (ΕΔΕΣΣΗΣ),Aigaleo (Edessis)
+244,ground,ΑΓ.ΠΑΡΑΣΚΕΥΗΣ (ΣΤ.ΚΩΤΣΗΣ),Ag.Paraskevis (St.Kotsis)
+243,ground,ΑΓ.ΠΑΡΑΣΚΕΥΗΣ,Ag.Paraskevis
+242,ground,ΑΓ.ΔΗΜΗΤΡΙΟΥ,Ag.Dimitriou
+241,ground,ΑΓ.ΒΑΡΒΑΡΑΣ,Ag.Varvaras
+240,ground,ΑΓ.ΑΝΑΡΓΥΡΩΝ,Ag.Anargyron
+239,ground,ORION ΓΛΥΦΑΔΑΣ,Orion Glyfadas

@@ -1,0 +1,1036 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Athens Groundhopper 0.1.0\n"
+"PO-Revision-Date: 2026-12-07 10:55+0200\n"
+"Language: el\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Domain: athens-groundhopper\n"
+
+msgid "That ground’s not on the map."
+msgstr "Αυτό το γήπεδο δεν το βρήκαμε."
+
+msgid ""
+"The page you’re after has moved, been renamed, or never existed. Try a "
+"search, or jump straight to one of the guides below."
+msgstr ""
+"Η σελίδα μετακόμισε, άλλαξε όνομα ή δεν υπήρξε ποτέ. Ψάξ' την ή διάλεξε έναν"
+" από τους οδηγούς παρακάτω."
+
+msgid "Search"
+msgstr "Αναζήτηση"
+
+msgid "Search clubs, grounds, fixtures…"
+msgstr "Αναζήτηση ομάδων, γηπέδων, αγώνων…"
+
+msgid "Support the AED Fund"
+msgstr "Στήριξε το Ταμείο Απινιδωτών"
+
+msgid "Most amateur grounds in Athens don’t have a confirmed AED."
+msgstr ""
+"Τα περισσότερα ερασιτεχνικά γήπεδα της Αθήνας δεν έχουν επιβεβαιωμένο "
+"απινιδωτή."
+
+msgid ""
+"Greek law only requires a permanently installed defibrillator at large, "
+"professional-level venues. Everywhere below that — EPSA and EPSP pitches, "
+"historic refugee clubs, women’s league grounds — is left to arrange its own."
+" Most haven’t been able to."
+msgstr ""
+"Ο νόμος απαιτεί μόνιμα εγκατεστημένο απινιδωτή μόνο στα μεγάλα, "
+"επαγγελματικά γήπεδα. Όλα τα υπόλοιπα — γήπεδα ΕΠΣΑ και ΕΠΣΠ, ιστορικοί "
+"προσφυγικοί σύλλογοι, γήπεδα του γυναικείου πρωταθλήματος — πρέπει να τα "
+"καταφέρουν μόνα τους. Τα περισσότερα δεν έχουν μπορέσει."
+
+msgid ""
+"We run <strong class=\"text-paper-light\">one campaign at a time</strong>, "
+"for one ground. Every donation happens on a third-party platform, not "
+"through us, so the running total below is never a number we typed in "
+"ourselves."
+msgstr ""
+"Τρέχουμε <strong class=\"text-paper-light\">μία καμπάνια τη φορά</strong>, "
+"για ένα γήπεδο. Κάθε δωρεά γίνεται σε πλατφόρμα τρίτου, όχι μέσω εμάς, οπότε"
+" το σύνολο παρακάτω δεν είναι ποτέ νούμερο που γράψαμε εμείς."
+
+msgid "Current campaign"
+msgstr "Τρέχουσα καμπάνια"
+
+msgid "For"
+msgstr "Για το"
+
+msgid "No campaign running right now."
+msgstr "Δεν τρέχει καμία καμπάνια αυτή τη στιγμή."
+
+msgid ""
+"Check back soon — we’ll open the next one for whichever ground needs it "
+"most."
+msgstr ""
+"Ξαναπέρνα σύντομα — θα ανοίξουμε την επόμενη για το γήπεδο που τη χρειάζεται"
+" περισσότερο."
+
+msgid "Previously funded"
+msgstr "Έχουν χρηματοδοτηθεί"
+
+msgid "AED installed"
+msgstr "Ο απινιδωτής εγκαταστάθηκε"
+
+msgid "Fully funded"
+msgstr "Χρηματοδοτήθηκε πλήρως"
+
+msgid "Other ways to help"
+msgstr "Άλλοι τρόποι να βοηθήσεις"
+
+msgid "Spread the word"
+msgstr "Διάδωσέ το"
+
+msgid ""
+"Most grounds get funded by groundhoppers and supporters who’ve actually "
+"stood on that terrace. Tell your club or local group about the current "
+"campaign."
+msgstr ""
+"Τα περισσότερα γήπεδα χρηματοδοτούνται από groundhoppers και φιλάθλους που "
+"έχουν σταθεί σε εκείνη την κερκίδα. Πες στην ομάδα σου ή στην παρέα σου για "
+"την τρέχουσα καμπάνια."
+
+msgid "Flag a ground"
+msgstr "Πρότεινε ένα γήπεδο"
+
+msgid ""
+"Run or volunteer at a ground without an AED? Get in touch and we’ll get it "
+"in line for a future campaign."
+msgstr ""
+"Τρέχεις ή είσαι εθελοντής σε γήπεδο χωρίς απινιδωτή; Επικοινώνησε μαζί μας "
+"και θα το βάλουμε στη σειρά για μια επόμενη καμπάνια."
+
+msgid "Already covered?"
+msgstr "Υπάρχει ήδη;"
+
+msgid ""
+"If a ground already has a working AED, let us know so we can mark it "
+"confirmed on the site."
+msgstr ""
+"Αν ένα γήπεδο έχει ήδη απινιδωτή σε λειτουργία, ενημέρωσέ μας για να το "
+"σημειώσουμε ως επιβεβαιωμένο στο site."
+
+msgid "Questions"
+msgstr "Ερωτήσεις"
+
+msgid "Why only one campaign at a time?"
+msgstr "Γιατί μόνο μία καμπάνια τη φορά;"
+
+msgid ""
+"So attention and donations go to one ground until it’s actually funded, "
+"instead of being split thin across several at once."
+msgstr ""
+"Για να πηγαίνουν η προσοχή και οι δωρεές σε ένα γήπεδο μέχρι να "
+"χρηματοδοτηθεί, αντί να μοιράζονται σε πολλά ταυτόχρονα."
+
+msgid "How is the next ground chosen?"
+msgstr "Πώς επιλέγεται το επόμενο γήπεδο;"
+
+msgid ""
+"We pick it directly, prioritizing grounds that don’t yet have a confirmed "
+"AED and see frequent matchday use. Know a ground that should be next? Get in"
+" touch."
+msgstr ""
+"Το επιλέγουμε εμείς, με προτεραιότητα σε γήπεδα που δεν έχουν ακόμα "
+"επιβεβαιωμένο απινιδωτή και φιλοξενούν συχνά αγώνες. Ξέρεις ένα γήπεδο που "
+"πρέπει να είναι το επόμενο; Επικοινώνησε μαζί μας."
+
+msgid "Where does the money actually go?"
+msgstr "Πού πηγαίνουν τελικά τα χρήματα;"
+
+msgid ""
+"Directly to the AED unit, its installation, and a basic training session for"
+" the host club — nothing else. The donation and the running total both "
+"happen on the third-party platform linked above, not on this site."
+msgstr ""
+"Κατευθείαν στον απινιδωτή, στην εγκατάστασή του και σε μια βασική εκπαίδευση"
+" για τον σύλλογο — τίποτα άλλο. Η δωρεά και το σύνολο βρίσκονται στην "
+"πλατφόρμα τρίτου που αναφέρεται παραπάνω, όχι σε αυτό το site."
+
+msgid "Clubs"
+msgstr "Ομάδες"
+
+msgid "Plays at %s"
+msgstr "Αγωνίζεται στο %s"
+
+msgid "Previous"
+msgstr "Προηγούμενα"
+
+msgid "Next"
+msgstr "Επόμενα"
+
+msgid "No clubs added yet."
+msgstr "Δεν έχουν προστεθεί ομάδες ακόμα."
+
+msgid "Fixtures"
+msgstr "Αγώνες"
+
+msgid "Upcoming"
+msgstr "Επερχόμενοι"
+
+msgid "Results"
+msgstr "Αποτελέσματα"
+
+msgid ""
+"Fixture details are refreshed weekly. Kickoffs, grounds and prices can move "
+"— worth a quick check again a few days before you travel."
+msgstr ""
+"Ενημερώνουμε τους αγώνες κάθε εβδομάδα, αλλά ώρες, γήπεδα και τιμές "
+"αλλάζουν. Ρίξε μια ματιά ξανά λίγες μέρες πριν πας."
+
+msgid "No results yet."
+msgstr "Δεν υπάρχουν αποτελέσματα ακόμα."
+
+msgid "No upcoming fixtures scheduled."
+msgstr "Δεν υπάρχουν προγραμματισμένοι αγώνες."
+
+msgid "Grounds"
+msgstr "Γήπεδα"
+
+msgid "%s capacity"
+msgstr "χωρητικότητα %s"
+
+msgid "No grounds added yet."
+msgstr "Δεν έχουν προστεθεί γήπεδα ακόμα."
+
+msgid ""
+"An independent, club-neutral guide to Champions League nights, non-league "
+"Sundays and women’s football across Athens & Attica."
+msgstr ""
+"Ανεξάρτητος οδηγός που δεν φοράει φανέλα: βράδια Champions League, πρωινά "
+"ερασιτεχνικού και γυναικείο ποδόσφαιρο σε Αθήνα και Αττική."
+
+msgid "Guide"
+msgstr "Οδηγός"
+
+msgid "Weekend Radar"
+msgstr "Ραντάρ Σαββατοκύριακου"
+
+msgid "Tickets & Law"
+msgstr "Εισιτήρια & κανόνες"
+
+msgid "All Grounds"
+msgstr "Όλα τα γήπεδα"
+
+msgid "All Clubs"
+msgstr "Όλες οι ομάδες"
+
+msgid "Contact"
+msgstr "Επικοινωνία"
+
+msgid "against modern football"
+msgstr "κατά του μοντέρνου ποδοσφαίρου"
+
+msgid "A Groundhopping.gr field recording"
+msgstr "Groundhopping.gr · από την κερκίδα"
+
+msgid "Athens & Attica, GR"
+msgstr "Αθήνα & Αττική"
+
+msgid "Find a match tonight, anywhere in Athens."
+msgstr "Ματς απόψε; Κάπου στην Αθήνα παίζεται."
+
+msgid ""
+"Champions League nights, non-league Sundays, women’s football — one club-"
+"neutral guide to every ground, kickoff and terrace in the city."
+msgstr ""
+"Βράδια Champions League, πρωινά ερασιτεχνικού, γυναικείο ποδόσφαιρο — κάθε "
+"γήπεδο, κάθε σέντρα, κάθε κερκίδα της πόλης, σε έναν οδηγό που δεν φοράει "
+"καμία φανέλα."
+
+msgid "See this weekend’s matches"
+msgstr "Τι παίζει το Σαββατοκύριακο"
+
+msgid "Shot on every terrace in Attica"
+msgstr "Από κερκίδες σε όλη την Αττική"
+
+msgid "Hopping Match Finder"
+msgstr "Βρες το ματς σου"
+
+msgid "Month"
+msgstr "Μήνας"
+
+msgid "Any month (upcoming)"
+msgstr "Οποιοσδήποτε μήνας (επερχόμενοι)"
+
+msgid "Area"
+msgstr "Περιοχή"
+
+msgid "Any area"
+msgstr "Οποιαδήποτε περιοχή"
+
+msgid "Athens centre"
+msgstr "Κέντρο Αθήνας"
+
+msgid "Piraeus"
+msgstr "Πειραιάς"
+
+msgid "East Attica"
+msgstr "Ανατολική Αττική"
+
+msgid "West Attica"
+msgstr "Δυτική Αττική"
+
+msgid "International"
+msgstr "Διεθνή"
+
+msgid "3rd Division"
+msgstr "Γ΄ Εθνική"
+
+msgid "Non-League"
+msgstr "Ερασιτεχνικά"
+
+msgid "Women’s"
+msgstr "Γυναικείο"
+
+msgid "No upcoming fixtures yet. Try a different month or area."
+msgstr ""
+"Δεν έχουν ανακοινωθεί ακόμα αγώνες. Δοκίμασε άλλον μήνα ή άλλη περιοχή."
+
+msgid "grounds hosting a match this weekend"
+msgstr "πού παίζεται μπάλα αυτό το Σαββατοκύριακο"
+
+msgid "Saturday"
+msgstr "Σάββατο"
+
+msgid "Sunday"
+msgstr "Κυριακή"
+
+msgid "Tickets & Law — survival notes"
+msgstr "Εισιτήρια & κανόνες — τα βασικά πριν πας"
+
+msgid "Bring ID"
+msgstr "Ταυτότητα μαζί"
+
+msgid ""
+"Greek clubs commonly require a valid photo ID at the gate for away and "
+"neutral supporters. Carry a passport or EU ID card, not just a photo of one."
+msgstr ""
+"Σε πολλά γήπεδα ζητούν ταυτότητα στην είσοδο, ειδικά από φιλοξενούμενους και"
+" ουδέτερους. Πάρε μαζί σου την ταυτότητα ή το διαβατήριο — όχι φωτογραφία "
+"στο κινητό."
+
+msgid "Keep it neutral on transit"
+msgstr "Χωρίς χρώματα στα ΜΜΜ"
+
+msgid ""
+"Leave colours out of sight on the metro, bus and tram around derby fixtures."
+" This is a practical safety note, not a style choice."
+msgstr ""
+"Μέρα ντέρμπι; Κασκόλ και φανέλες μένουν στην τσάντα σε μετρό, λεωφορείο και "
+"τραμ. Δεν είναι θέμα στυλ, είναι θέμα ασφάλειας."
+
+msgid "Respect the ground"
+msgstr "Σεβασμός στη γειτονιά"
+
+msgid ""
+"Amateur grounds sit inside residential neighbourhoods. Keep noise, parking "
+"and matchday behaviour considerate — these clubs depend on local goodwill."
+msgstr ""
+"Τα ερασιτεχνικά γήπεδα είναι ανάμεσα σε πολυκατοικίες. Χαμηλά τους τόνους, "
+"προσοχή στο παρκάρισμα — αυτοί οι σύλλογοι ζουν χάρη στη γειτονιά τους."
+
+msgid "Artificial turf"
+msgstr "Συνθετικός χλοοτάπητας"
+
+msgid "Grass"
+msgstr "Φυσικός χλοοτάπητας"
+
+msgid "Clay"
+msgstr "Χώμα (κόκκινο)"
+
+msgid "Dirt"
+msgstr "Χώμα"
+
+msgid "Sand"
+msgstr "Άμμος"
+
+msgid "Hybrid grass"
+msgstr "Υβριδικός χλοοτάπητας"
+
+msgid "Search results for “%1$s” on %2$s."
+msgstr "Αποτελέσματα αναζήτησης για «%1$s» στο %2$s."
+
+msgid "At %s."
+msgstr "Στο %s."
+
+msgid "%1$s — groundhopping guide, fixtures and matchday info. Plays at %2$s."
+msgstr ""
+"%1$s — οδηγός groundhopping, αγώνες και πληροφορίες αγωνιστικής. Αγωνίζεται "
+"στο %2$s."
+
+msgid "%s — groundhopping guide, fixtures and matchday info."
+msgstr "%s — οδηγός groundhopping, αγώνες και πληροφορίες αγωνιστικής."
+
+msgid ""
+"%1$s, %2$s — matchday guide: getting there, the terrace, and the area around"
+" it."
+msgstr ""
+"%1$s, %2$s — οδηγός αγωνιστικής: πώς θα πας, η κερκίδα και η γύρω περιοχή."
+
+msgid ""
+"%s — matchday guide: getting there, the terrace, and the area around it."
+msgstr "%s — οδηγός αγωνιστικής: πώς θα πας, η κερκίδα και η γύρω περιοχή."
+
+msgid "help fund a defibrillator for this ground."
+msgstr "βοήθησε να αποκτήσει απινιδωτή αυτό το γήπεδο."
+
+msgid ""
+"Every upcoming match and recent result across Athens & Attica football — "
+"Super League down to grassroots amateur leagues and women’s football."
+msgstr ""
+"Όλοι οι επερχόμενοι αγώνες και τα πρόσφατα αποτελέσματα του ποδοσφαίρου σε "
+"Αθήνα και Αττική — από τη Super League μέχρι τα ερασιτεχνικά πρωταθλήματα "
+"και το γυναικείο ποδόσφαιρο."
+
+msgid ""
+"Every club in the Athens Groundhopper guide, from historic refugee clubs to "
+"grassroots amateur league sides."
+msgstr ""
+"Όλες οι ομάδες του οδηγού Athens Groundhopper, από ιστορικούς προσφυγικούς "
+"συλλόγους μέχρι ομάδες των ερασιτεχνικών κατηγοριών."
+
+msgid ""
+"Every ground in the Athens Groundhopper guide — matchday logistics, transit,"
+" and terrace notes."
+msgstr ""
+"Όλα τα γήπεδα του οδηγού Athens Groundhopper — πρακτικές πληροφορίες, "
+"πρόσβαση με ΜΜΜ και σημειώσεις για την κερκίδα."
+
+msgid ""
+"The independent, uncommercialized guide to Athens & Attica football — Super "
+"League, grassroots amateur leagues, and women’s football, beyond the "
+"corporate fixtures."
+msgstr ""
+"Ο ανεξάρτητος οδηγός για το ποδόσφαιρο σε Αθήνα και Αττική — από τη Super "
+"League ως τα ερασιτεχνικά και το γυναικείο ποδόσφαιρο, μακριά από τη "
+"βιτρίνα."
+
+msgid "EPSA Athens"
+msgstr "ΕΠΣ Αθηνών"
+
+msgid "EPS Piraeus"
+msgstr "ΕΠΣ Πειραιά"
+
+msgid "EPSANA (East Attica)"
+msgstr "ΕΠΣΑΝΑ (Ανατολική Αττική)"
+
+msgid "EPSDA (West Attica)"
+msgstr "ΕΠΣΔΑ (Δυτική Αττική)"
+
+msgid "ESPG (Women’s)"
+msgstr "ΕΣΠΓ (Γυναικείο)"
+
+msgid "Super League 1"
+msgstr "Super League 1"
+
+msgid "Super League 2"
+msgstr "Super League 2"
+
+msgid "Gamma Ethniki"
+msgstr "Γ΄ Εθνική"
+
+msgid "AED confirmed on site"
+msgstr "Επιβεβαιωμένος απινιδωτής στο γήπεδο"
+
+msgid "No AED confirmed on site"
+msgstr "Χωρίς επιβεβαιωμένο απινιδωτή"
+
+msgid "AED status unverified"
+msgstr "Μη επιβεβαιωμένο"
+
+msgid "Live now"
+msgstr "Ζωντανά"
+
+msgid "Full time"
+msgstr "Τελικό"
+
+msgid "Postponed"
+msgstr "Αναβλήθηκε"
+
+msgid ""
+"No fixtures match those filters right now. Try a different month, area or "
+"tier."
+msgstr "Κανένα ματς με αυτά τα φίλτρα. Άλλαξε μήνα, περιοχή ή κατηγορία."
+
+msgid "GROUNDHOPPING.GR // THE INDEPENDENT ATHENS FOOTBALL RADAR"
+msgstr "GROUNDHOPPING.GR // ΤΟ ΑΝΕΞΑΡΤΗΤΟ ΡΑΝΤΑΡ ΤΗΣ ΑΘΗΝΑΪΚΗΣ ΜΠΑΛΑΣ"
+
+msgid "KEEP IT NEUTRAL ON METRO & PUBLIC TRANSIT"
+msgstr "ΧΩΡΙΣ ΧΡΩΜΑΤΑ ΣΤΟ ΜΕΤΡΟ & ΣΤΑ ΜΜΜ"
+
+msgid "SUPPORT BOTH MEN’S EPSA & WOMEN’S LEAGUES (WFL)"
+msgstr "ΣΤΗΡΙΞΕ ΤΗΝ ΕΠΣΑ ΚΑΙ ΤΟ ΠΡΩΤΑΘΛΗΜΑ ΓΥΝΑΙΚΩΝ (WFL)"
+
+msgid "RESPECT THE NEIGHBORHOODS & LOCAL TERRACES"
+msgstr "ΣΕΒΑΣΜΟΣ ΣΤΙΣ ΓΕΙΤΟΝΙΕΣ & ΣΤΙΣ ΚΕΡΚΙΔΕΣ ΤΟΥΣ"
+
+msgid "GROUNDHOPPING.GR // AGAINST MODERN FOOTBALL"
+msgstr "GROUNDHOPPING.GR // ΚΑΤΑ ΤΟΥ ΜΟΝΤΕΡΝΟΥ ΠΟΔΟΣΦΑΙΡΟΥ"
+
+msgid "Athens Concrete & Terrace Archive"
+msgstr "Τσιμέντο, κερκίδες, Αθήνα"
+
+msgid "General question"
+msgstr "Γενική ερώτηση"
+
+msgid "Fixture or ground correction"
+msgstr "Διόρθωση αγώνα ή γηπέδου"
+
+msgid "I run or represent a club"
+msgstr "Εκπροσωπώ σύλλογο"
+
+msgid "Partnership or press"
+msgstr "Συνεργασία ή Τύπος"
+
+msgid "Something else"
+msgstr "Κάτι άλλο"
+
+msgid "Ground guide"
+msgstr "Οδηγός γηπέδου"
+
+msgid ""
+"%d fixture this weekend doesn’t have a confirmed ground location yet, so it "
+"isn’t shown on the map."
+msgstr ""
+"%d αγώνας αυτό το Σαββατοκύριακο δεν έχει ακόμα επιβεβαιωμένη τοποθεσία "
+"γηπέδου, οπότε δεν εμφανίζεται στον χάρτη."
+
+msgid ""
+"%d fixtures this weekend don’t have a confirmed ground location yet, so they"
+" aren’t shown on the map."
+msgstr ""
+"%d αγώνες αυτό το Σαββατοκύριακο δεν έχουν ακόμα επιβεβαιωμένη τοποθεσία "
+"γηπέδου, οπότε δεν εμφανίζονται στον χάρτη."
+
+msgid "Select Saturday or Sunday to see this weekend’s matches."
+msgstr "Διάλεξε Σάββατο ή Κυριακή για να δεις τι παίζει."
+
+msgid "%1$s vs %2$s"
+msgstr "%1$s - %2$s"
+
+msgid "Nothing found."
+msgstr "Δεν βρέθηκε τίποτα."
+
+msgid ""
+"Thanks — your message is on its way. We usually reply within a few days."
+msgstr "Ευχαριστούμε! Το μήνυμά σου ήρθε· συνήθως απαντάμε σε λίγες μέρες."
+
+msgid ""
+"Please fill in your name, a valid email address and a message of at least a "
+"few words."
+msgstr ""
+"Συμπλήρωσε το όνομά σου, ένα έγκυρο email και ένα μήνυμα τουλάχιστον λίγων "
+"λέξεων."
+
+msgid "The form expired before it was sent. Please try again."
+msgstr "Η φόρμα έληξε πριν σταλεί. Δοκίμασε ξανά."
+
+msgid "Too many messages in a short time. Please try again in an hour."
+msgstr "Πάρα πολλά μηνύματα σε λίγο χρόνο. Δοκίμασε ξανά σε μία ώρα."
+
+msgid "Get in touch."
+msgstr "Γράψε μας."
+
+msgid ""
+"Spotted a wrong kickoff time, run a club we should feature, or just have a "
+"question about a matchday in Athens? Send us a message."
+msgstr ""
+"Βρήκες λάθος ώρα σε κάποιο ματς; Είσαι από σύλλογο που πρέπει να μπει στον "
+"οδηγό; Ή απλώς έχεις μια απορία για μπάλα στην Αθήνα; Στείλε μας."
+
+msgid "Corrections"
+msgstr "Διορθώσεις"
+
+msgid ""
+"Include the match or ground and what changed — we check it against the "
+"league before updating."
+msgstr ""
+"Πες μας ποιο ματς ή γήπεδο και τι άλλαξε — το ελέγχουμε με την ένωση πριν το"
+" διορθώσουμε."
+
+msgid "Tell us about your ground, matchday and how visitors can find you."
+msgstr ""
+"Πες μας για το γήπεδό σας, πότε παίζετε και πώς θα σας βρει κάποιος που "
+"έρχεται πρώτη φορά."
+
+msgid "Language"
+msgstr "Γλώσσα"
+
+msgid "Write in English or Greek — whichever you prefer."
+msgstr "Ελληνικά ή αγγλικά — ό,τι σε βολεύει."
+
+msgid "Name"
+msgstr "Όνομα"
+
+msgid "Email"
+msgstr "Email"
+
+msgid "Topic"
+msgstr "Θέμα"
+
+msgid "Message"
+msgstr "Μήνυμα"
+
+msgid "We only use your details to reply to this message."
+msgstr "Τα στοιχεία σου τα χρησιμοποιούμε μόνο για να σου απαντήσουμε."
+
+msgid "Send message"
+msgstr "Αποστολή"
+
+msgid "AED Campaigns"
+msgstr "Καμπάνιες απινιδωτών"
+
+msgid "Posts"
+msgstr "Άρθρα"
+
+msgid "Pages"
+msgstr "Σελίδες"
+
+msgid "Results for “%s”."
+msgstr "Αποτελέσματα για «%s»."
+
+msgid "Nothing found for “%s”."
+msgstr "Δεν βρέθηκε τίποτα για «%s»."
+
+msgid "Why this ground needs an AED"
+msgstr "Γιατί αυτό το γήπεδο χρειάζεται απινιδωτή"
+
+msgid "Club info"
+msgstr "Στοιχεία ομάδας"
+
+msgid "Home ground"
+msgstr "Έδρα"
+
+msgid "Address"
+msgstr "Διεύθυνση"
+
+msgid "GGA code"
+msgstr "Κωδικός ΓΓΑ"
+
+msgid "Union"
+msgstr "Ένωση"
+
+msgid "Fixture"
+msgstr "Αγώνας"
+
+msgid "vs"
+msgstr "-"
+
+msgid "Updated weekly — confirm again a few days out"
+msgstr "Ενημερώνεται κάθε εβδομάδα — ξαναδές το λίγες μέρες πριν"
+
+msgid "Ground"
+msgstr "Γήπεδο"
+
+msgid "Door"
+msgstr "Είσοδος"
+
+msgid "Vibe:"
+msgstr "Ατμόσφαιρα:"
+
+msgid "Transit:"
+msgstr "Πρόσβαση:"
+
+msgid "Ground Guide & Area Tips"
+msgstr "Οδηγός γηπέδου & περιοχής"
+
+msgid "Ground facts"
+msgstr "Στοιχεία γηπέδου"
+
+msgid "Surface"
+msgstr "Επιφάνεια"
+
+msgid "Dimensions"
+msgstr "Διαστάσεις"
+
+msgid "Capacity"
+msgstr "Χωρητικότητα"
+
+msgid "Changing rooms"
+msgstr "Αποδυτήρια"
+
+msgid "Lighting"
+msgstr "Φωτισμός"
+
+msgid "Stands"
+msgstr "Κερκίδες"
+
+msgid "Yes"
+msgstr "Ναι"
+
+msgid "No"
+msgstr "Όχι"
+
+msgid "AED"
+msgstr "Απινιδωτής"
+
+msgid "AED fund"
+msgstr "Ταμείο απινιδωτή"
+
+msgid "No AED campaign running for this ground yet."
+msgstr "Δεν τρέχει ακόμα καμπάνια απινιδωτή για αυτό το γήπεδο."
+
+msgid "Funds raised toward this ground’s AED"
+msgstr "Χρήματα που συγκεντρώθηκαν για τον απινιδωτή του γηπέδου"
+
+msgid "%1$s raised of %2$s"
+msgstr "%1$s από %2$s"
+
+msgid "Donate on the platform"
+msgstr "Κάνε δωρεά στην πλατφόρμα"
+
+msgid "Full campaign details"
+msgstr "Όλες οι λεπτομέρειες της καμπάνιας"
+
+msgid "Door:"
+msgstr "Είσοδος:"
+
+msgid ""
+"You’re on the list. We’ll be in touch when there’s news — and when the app "
+"is ready."
+msgstr "Είσαι μέσα! Θα τα πούμε με τα πρώτα νέα — και όταν βγει η εφαρμογή."
+
+msgid "That email address doesn’t look right. Please check it and try again."
+msgstr "Αυτό το email δεν φαίνεται σωστό. Έλεγξέ το και δοκίμασε ξανά."
+
+msgid "Please tick the box so we know it’s OK to email you."
+msgstr ""
+"Τσέκαρε το κουτάκι για να ξέρουμε ότι μπορούμε να σου στέλνουμε email."
+
+msgid "Too many attempts in a short time. Please try again in an hour."
+msgstr "Πάρα πολλές προσπάθειες σε λίγο χρόνο. Δοκίμασε ξανά σε μία ώρα."
+
+msgid "Mailing list"
+msgstr "Newsletter"
+
+msgid "Stay in the loop."
+msgstr "Μη χάσεις τίποτα."
+
+msgid ""
+"Sign up to hear our news first — new grounds and leagues on the site, "
+"matchday picks, and early access to the Groundhopping.gr app, coming soon."
+msgstr ""
+"Γράψου στο newsletter και μάθε πρώτος τα νέα: καινούργια γήπεδα και "
+"πρωταθλήματα, τα ματς που αξίζουν κάθε Σαββατοκύριακο και πρώτη πρόσβαση "
+"στην εφαρμογή του Groundhopping.gr που έρχεται."
+
+msgid "Email address"
+msgstr "Διεύθυνση email"
+
+msgid "you@example.com"
+msgstr "esy@example.com"
+
+msgid "Subscribe"
+msgstr "Γράψου"
+
+msgid ""
+"I’d like to receive emails from Groundhopping.gr. I can unsubscribe at any "
+"time."
+msgstr ""
+"Θέλω να μου στέλνετε email από το Groundhopping.gr. Μπορώ να διαγραφώ όποτε "
+"θέλω."
+
+msgid "Home"
+msgstr "Αρχική"
+
+msgid "Athens & Attica · EN / GR"
+msgstr "Αθήνα & Αττική · EN / ΕΛ"
+
+msgid "Find a match *tonight*, anywhere in Athens."
+msgstr "Ματς *απόψε*; Κάπου στην Αθήνα παίζεται."
+
+msgid ""
+"Super League 2 nights, non-league Sundays, women's football — one club-"
+"neutral guide to every ground, kickoff and terrace in the city."
+msgstr ""
+"Βράδια Super League 2, πρωινά ερασιτεχνικού, γυναικείο ποδόσφαιρο — κάθε "
+"γήπεδο, κάθε σέντρα, κάθε κερκίδα της πόλης, σε έναν οδηγό που δεν φοράει "
+"καμία φανέλα."
+
+msgid "See this weekend's matches"
+msgstr "Τι παίζει το Σαββατοκύριακο"
+
+msgid "EPSA · EPSP · Amateur football"
+msgstr "ΕΠΣΑ · ΕΠΣΠ · Ερασιτεχνικό ποδόσφαιρο"
+
+msgid "Sunday league, *real* stakes."
+msgstr "Ερασιτεχνικό ποδόσφαιρο, *στα σοβαρά*."
+
+msgid ""
+"Grassroots football across Attica — no half-empty stands, no corporate "
+"script, just the game as it's meant to be."
+msgstr ""
+"Από τον Πειραιά ως τα Μεσόγεια: γήπεδα της γειτονιάς, κερκίδες με ψυχή, "
+"χωρίς εταιρικά σενάρια. Το παιχνίδι όπως ήταν πάντα."
+
+msgid "WFL · Women's Football League"
+msgstr "WFL · Πρωτάθλημα Γυναικών"
+
+msgid "Women's football, *undiluted*."
+msgstr "Γυναικείο ποδόσφαιρο, *ατόφιο*."
+
+msgid ""
+"Top-flight women's football in Athens — the same passion, a fraction of the "
+"attention."
+msgstr ""
+"Το κορυφαίο γυναικείο πρωτάθλημα παίζεται και στην Αθήνα — με το ίδιο πάθος "
+"και πολύ λιγότερα φώτα."
+
+msgid "Super League 2 — refugee clubs, real history"
+msgstr "Super League 2 — προσφυγικοί σύλλογοι με ιστορία"
+
+msgid "Amateur football, Athens-style"
+msgstr "Ερασιτεχνικό ποδόσφαιρο, αλά αθηναϊκά"
+
+msgid "Top-flight women’s football, Athens"
+msgstr "Γυναικείο ποδόσφαιρο πρώτης κατηγορίας, στην Αθήνα"
+
+msgid "Top-flight women's football, Athens"
+msgstr "Γυναικείο ποδόσφαιρο πρώτης κατηγορίας, στην Αθήνα"
+
+msgid "Main menu"
+msgstr "Κύριο μενού"
+
+msgid "Open menu"
+msgstr "Άνοιγμα μενού"
+
+msgid "Close menu"
+msgstr "Κλείσιμο μενού"
+
+msgid "Club stories"
+msgstr "Ιστορίες συλλόγων"
+
+msgid "Big moments"
+msgstr "Μεγάλες στιγμές"
+
+msgid "People"
+msgstr "Πρόσωπα"
+
+msgid "Blog"
+msgstr "Blog"
+
+msgid "This story is currently available in Greek only."
+msgstr "Αυτή η ιστορία είναι προς το παρόν διαθέσιμη μόνο στα ελληνικά."
+
+msgid "This story is currently available in English only."
+msgstr "Αυτή η ιστορία είναι προς το παρόν διαθέσιμη μόνο στα αγγλικά."
+
+msgid "Read the story"
+msgstr "Διάβασέ την"
+
+msgid "Stories from the terraces."
+msgstr "Ιστορίες από την κερκίδα."
+
+msgid ""
+"Club histories, great days and the people who keep amateur football in "
+"Athens going — told from the stands."
+msgstr ""
+"Ιστορίες συλλόγων, μέρες που έμειναν και οι άνθρωποι που κρατάνε ζωντανό το "
+"ερασιτεχνικό ποδόσφαιρο στην Αθήνα — όπως φαίνονται από την κερκίδα."
+
+msgid "Story categories"
+msgstr "Κατηγορίες"
+
+msgid "All stories"
+msgstr "Όλες οι ιστορίες"
+
+msgid "The first stories are on their way."
+msgstr "Οι πρώτες ιστορίες έρχονται."
+
+msgid "Know a club story that deserves telling?"
+msgstr "Ξέρεις μια ιστορία συλλόγου που αξίζει να ειπωθεί;"
+
+msgid "Tell us about it."
+msgstr "Πες μας τη."
+
+msgid "Clubs in this story"
+msgstr "Οι ομάδες της ιστορίας"
+
+msgid "Grounds in this story"
+msgstr "Τα γήπεδα της ιστορίας"
+
+msgid "More stories"
+msgstr "Κι άλλες ιστορίες"
+
+msgid "From the blog"
+msgstr "Από το blog"
+
+msgid "%d min read"
+msgid_plural "%d min read"
+msgstr[0] "%d λεπτό ανάγνωσης"
+msgstr[1] "%d λεπτά ανάγνωσης"
+
+#. translators: %s: social network name, e.g. Facebook
+msgid "Groundhopping.gr on %s"
+msgstr "Το Groundhopping.gr στο %s"
+
+msgid "Follow us"
+msgstr "Ακολούθησέ μας"
+
+msgid "Matchday photos, weekend picks and news from the grounds."
+msgstr ""
+"Φωτογραφίες από τις κερκίδες, προτάσεις για το Σαββατοκύριακο και νέα από τα"
+" γήπεδα."
+
+msgid "You can also message us on social media."
+msgstr "Μπορείς να μας στείλεις μήνυμα και στα social."
+
+msgid "Or follow us"
+msgstr "Ή ακολούθησέ μας"
+
+# Accessibility (skip link, ticker pause, hero slideshow controls)
+msgid "Skip to content"
+msgstr "Μετάβαση στο περιεχόμενο"
+
+msgid "Pause scrolling text"
+msgstr "Παύση κινούμενου κειμένου"
+
+msgid "Resume scrolling text"
+msgstr "Συνέχεια κινούμενου κειμένου"
+
+msgid "Pause slideshow"
+msgstr "Παύση προβολής"
+
+msgid "Play slideshow"
+msgstr "Συνέχεια προβολής"
+
+#. translators: 1: slide number, 2: total slides
+#, php-format
+msgid "Show slide %1$d of %2$d"
+msgstr "Εμφάνιση διαφάνειας %1$d από %2$d"
+
+# Legal pages (inc/legal.php, page-legal.php)
+msgid "Terms of Use"
+msgstr "Όροι χρήσης"
+
+msgid "Privacy Policy"
+msgstr "Πολιτική απορρήτου"
+
+msgid "Cookie Policy"
+msgstr "Πολιτική cookies"
+
+msgid "Legal pages"
+msgstr "Νομικά"
+
+#. translators: %s: date
+#, php-format
+msgid "Last updated: %s"
+msgstr "Τελευταία ενημέρωση: %s"
+
+# Cookie consent banner (inc/consent.php)
+msgid "Cookies"
+msgstr "Cookies"
+
+msgid "This site uses cookies to improve your experience. Do you agree?"
+msgstr "Αυτό το site χρησιμοποιεί cookies για να βελτιώσει την εμπειρία σου. Συμφωνείς;"
+
+msgid "Accept cookies"
+msgstr "Αποδοχή cookies"
+
+msgid "Reject"
+msgstr "Απόρριψη"
+
+msgid "Cookie settings"
+msgstr "Ρυθμίσεις cookies"
+
+msgid "Admin preview: Google Analytics isn’t connected yet, so visitors don’t see this banner."
+msgstr "Προεπισκόπηση διαχειριστή: το Google Analytics δεν έχει συνδεθεί ακόμα, οπότε οι επισκέπτες δεν βλέπουν αυτό το banner."
+
+msgid "The Independent Athens Football Guide"
+msgstr "Ο ανεξάρτητος οδηγός για το ποδόσφαιρο της Αθήνας"
+
+msgid "Athens Football Fixtures & Results"
+msgstr "Πρόγραμμα και αποτελέσματα αγώνων στην Αθήνα"
+
+msgid "Athens & Attica Football Clubs"
+msgstr "Ποδοσφαιρικές ομάδες της Αθήνας και της Αττικής"
+
+msgid "Athens Football Grounds Guide"
+msgstr "Οδηγός για τα γήπεδα της Αθήνας"
+
+msgid "Stories from Athens Amateur Football"
+msgstr "Ιστορίες από το ερασιτεχνικό ποδόσφαιρο της Αθήνας"
+
+#. translators: %s: blog category name
+#, php-format
+msgid "%s: Athens Amateur Football Stories"
+msgstr "%s: ιστορίες από το ερασιτεχνικό ποδόσφαιρο της Αθήνας"
+
+#. translators: %s: club name
+#, php-format
+msgid "%s: Fixtures, Ground & Matchday Guide"
+msgstr "%s: αγώνες, γήπεδο και πώς να πας"
+
+#. translators: %s: ground name
+#, php-format
+msgid "%s: How to Get There & Matchday Guide"
+msgstr "%s: πώς να πας και τι να περιμένεις"
+
+msgid ""
+"The independent Athens football guide: weekend fixtures, grounds and "
+"matchday tips, from Super League to amateur and women’s football."
+msgstr ""
+"Ο ανεξάρτητος οδηγός για το ποδόσφαιρο της Αθήνας: αγώνες, γήπεδα και πώς να "
+"πας, από τη Super League ως το ερασιτεχνικό και το γυναικείο ποδόσφαιρο."
+
+msgid ""
+"The histories of Athens’ amateur clubs: how they started, who keeps them "
+"going and what they mean to their neighbourhoods."
+msgstr ""
+"Οι ιστορίες των ερασιτεχνικών ομάδων της Αθήνας: πώς ξεκίνησαν, ποιοι τις "
+"κρατούν ζωντανές και τι σημαίνουν για τη γειτονιά τους."
+
+msgid ""
+"Promotions, cup runs and unforgettable matchdays: the big moments of amateur "
+"football in Athens."
+msgstr ""
+"Άνοδοι, πορείες στο Κύπελλο και αξέχαστα ματς: οι μεγάλες στιγμές του "
+"ερασιτεχνικού ποδοσφαίρου στην Αθήνα."
+
+msgid ""
+"Stories of the grounds where Athens football is played: old terraces, new "
+"pitches and the neighbourhoods around them."
+msgstr ""
+"Ιστορίες για τα γήπεδα του αθηναϊκού ποδοσφαίρου: παλιές κερκίδες, καινούργια "
+"γήπεδα και οι γειτονιές γύρω τους."
+
+msgid ""
+"The players, coaches, volunteers and fans who keep amateur football in "
+"Athens alive."
+msgstr ""
+"Παίκτες, προπονητές, εθελοντές και φίλαθλοι που κρατούν ζωντανό το "
+"ερασιτεχνικό ποδόσφαιρο της Αθήνας."
+
+msgid ""
+"Got a fixture, a correction or a story from your local ground? Get in touch "
+"with Groundhopping.gr."
+msgstr ""
+"Έχεις έναν αγώνα, μια διόρθωση ή μια ιστορία από το γήπεδο της γειτονιάς σου; "
+"Γράψε μας."
+
+msgid ""
+"The terms for using Groundhopping.gr, an independent, non-commercial guide "
+"to football in Athens."
+msgstr ""
+"Οι όροι χρήσης του Groundhopping.gr, ενός ανεξάρτητου, μη εμπορικού οδηγού "
+"για το ποδόσφαιρο της Αθήνας."
+
+msgid ""
+"How Groundhopping.gr handles personal data: what is collected, why, and your "
+"rights under the GDPR."
+msgstr ""
+"Πώς διαχειρίζεται το Groundhopping.gr τα προσωπικά δεδομένα: τι συλλέγεται, "
+"γιατί και ποια είναι τα δικαιώματά σου βάσει του GDPR."
+
+msgid ""
+"Which cookies Groundhopping.gr uses, what they do and how to change your "
+"choice."
+msgstr ""
+"Ποια cookies χρησιμοποιεί το Groundhopping.gr, τι κάνουν και πώς αλλάζεις "
+"την επιλογή σου."

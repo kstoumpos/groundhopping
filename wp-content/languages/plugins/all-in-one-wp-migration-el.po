@@ -1,0 +1,1372 @@
+# Translation of Plugins - All-in-One WP Migration and Backup - Stable (latest release) in Greek
+# This file is distributed under the same license as the Plugins - All-in-One WP Migration and Backup - Stable (latest release) package.
+msgid ""
+msgstr ""
+"PO-Revision-Date: 2026-08-10 12:25:38+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: GlotPress/4.1.0\n"
+"Language: el_GR\n"
+"Project-Id-Version: Plugins - All-in-One WP Migration and Backup - Stable (latest release)\n"
+
+#: lib/view/backups/backups-list.php:58
+msgid "Select backup %s"
+msgstr "Επιλέξτε αντίγραφο ασφαλείας %s"
+
+#: lib/view/backups/backups-list.php:39
+msgid "Select all backups"
+msgstr "Επιλέξτε όλα τα αντίγραφα ασφαλείας"
+
+#: lib/view/backups/backups-bulk-delete.php:37
+msgid "Delete selected"
+msgstr "Διαγραφή επιλεγμένων"
+
+#: lib/controller/class-ai1wm-main-controller.php:918
+msgid "Delete (%d selected)"
+msgstr "Διαγραφή (%d επιλεγμένα)"
+
+#: lib/controller/class-ai1wm-main-controller.php:917
+msgid "Are you sure you want to delete %d selected backups?"
+msgstr "Είστε βέβαιοι ότι θέλετε να διαγράψετε %d επιλεγμένα αντίγραφα ασφαλείας;"
+
+#: lib/controller/class-ai1wm-main-controller.php:916
+msgid "Are you sure you want to delete %d selected backup?"
+msgstr "Είστε βέβαιοι ότι θέλετε να διαγράψετε %d επιλεγμένο αντίγραφο ασφαλείας;"
+
+#: lib/controller/class-ai1wm-backups-controller.php:133
+msgid "%d backup could not be deleted. Please verify the file permissions of your backups folder."
+msgid_plural "%d backups could not be deleted. Please verify the file permissions of your backups folder."
+msgstr[0] "%d αντίγραφο ασφαλείας δεν ήταν δυνατό να διαγραφεί. Επαληθεύστε τα δικαιώματα αρχείων του φακέλου αντιγράφων ασφαλείας."
+msgstr[1] "%d αντίγραφα ασφαλείας δεν ήταν δυνατό να διαγραφούν. Επαληθεύστε τα δικαιώματα αρχείων του φακέλου αντιγράφων ασφαλείας."
+
+#: lib/view/export/find-replace.php:40
+msgid "Replace the database with this text"
+msgstr "Αντικατάσταση της βάσης δεδομένων με αυτό το κείμενο"
+
+#: lib/view/export/find-replace.php:38
+msgid "Search the database for this text"
+msgstr "Αναζήτηση στη βάση δεδομένων για αυτό το κείμενο"
+
+#: lib/controller/class-ai1wm-rest-controller.php:1070
+msgid "Multisite blog selection is not supported via the REST API. Please use the admin interface."
+msgstr "Η επιλογή multisite blog δεν υποστηρίζεται μέσω του REST API. Χρησιμοποιήστε τη διεπαφή διαχειριστή."
+
+#: lib/controller/class-ai1wm-rest-controller.php:1036
+msgid "Preparing..."
+msgstr "Προετοιμασία..."
+
+#: lib/controller/class-ai1wm-rest-controller.php:824
+#: lib/controller/class-ai1wm-rest-controller.php:854
+#: lib/controller/class-ai1wm-rest-controller.php:887
+#: lib/controller/class-ai1wm-rest-controller.php:911
+msgid "Backup not found."
+msgstr "Το αντίγραφο ασφαλείας δεν βρέθηκε."
+
+#: lib/controller/class-ai1wm-rest-controller.php:775
+msgid "Operation canceled by REST API."
+msgstr "Η λειτουργία ακυρώθηκε από το REST API."
+
+#: lib/controller/class-ai1wm-rest-controller.php:774
+msgid "Canceled"
+msgstr "Ακυρώθηκε"
+
+#: lib/controller/class-ai1wm-rest-controller.php:696
+msgid "The proceed parameter is required. Use DELETE /imports/{id} to cancel."
+msgstr "Απαιτείται η παράμετρος ΠΡΟΧΩΡΗΣΗΣ. Χρησιμοποιήστε το DELETE /imports/{id} για ακύρωση."
+
+#: lib/controller/class-ai1wm-rest-controller.php:688
+msgid "Import is not waiting for confirmation."
+msgstr "Η εισαγωγή δεν περιμένει επιβεβαίωση."
+
+#: lib/controller/class-ai1wm-rest-controller.php:653
+#: lib/controller/class-ai1wm-rest-controller.php:741
+msgid "Importing..."
+msgstr "Εισαγωγή..."
+
+#: lib/controller/class-ai1wm-rest-controller.php:617
+msgid "The upload finished without producing a readable file."
+msgstr "Η μεταφόρτωση ολοκληρώθηκε χωρίς να παραχθεί ένα αναγνώσιμο αρχείο."
+
+#: lib/controller/class-ai1wm-rest-controller.php:609
+msgid "The server could not accept the uploaded file. Check the server logs."
+msgstr "Ο διακομιστής δεν μπόρεσε να δεχτεί το μεταφορτωμένο αρχείο. Ελέγξτε τα αρχεία καταγραφής διακομιστή."
+
+#: lib/controller/class-ai1wm-rest-controller.php:600
+msgid "The uploaded file was only partially received."
+msgstr "Το μεταφορτωμένο αρχείο ελήφθη μόνο εν μέρει."
+
+#: lib/controller/class-ai1wm-rest-controller.php:594
+msgid "No file was uploaded."
+msgstr "Δεν μεταφορτώθηκε αρχείο."
+
+#: lib/controller/class-ai1wm-rest-controller.php:579
+msgid "No file attached. Use the \"upload_file\" multipart field."
+msgstr "Δεν επισυνάφθηκε αρχείο. Χρησιμοποιήστε το πεδίο πολλαπλών τμημάτων \"upload_file\"."
+
+#: lib/controller/class-ai1wm-rest-controller.php:503
+msgid "Preparing export..."
+msgstr "Προετοιμασία εξαγωγής ..."
+
+#: lib/controller/class-ai1wm-rest-controller.php:388
+msgid "Label must be 255 characters or fewer."
+msgstr "Η ετικέτα πρέπει να αποτελείται από 255 χαρακτήρες ή λιγότερους."
+
+#: lib/controller/class-ai1wm-rest-controller.php:357
+msgid "Import job not found."
+msgstr "Η εργασία εισαγωγής δεν βρέθηκε."
+
+#: lib/controller/class-ai1wm-main-controller.php:881
+msgid "Unlock"
+msgstr "Ξεκλείδωμα"
+
+#: lib/model/import/class-ai1wm-import-validate-crc.php:129
+msgid "This backup file is damaged and can't be imported.<br />Try downloading or transferring the file again.<br /><br /><strong>Reason:</strong> File integrity check failed (CRC mismatch). <a href=\"https://help.servmask.com/knowledgebase/import-failed-crc-mismatch/\" target=\"_blank\">Technical details</a>"
+msgstr "Αυτό το αρχείο αντιγράφου ασφαλείας είναι κατεστραμμένο και δεν είναι δυνατή η εισαγωγή του.<br />Δοκιμάστε να κατεβάσετε ή να μεταφέρετε ξανά το αρχείο.<br /><br /><strong>Αιτιολόγηση:</strong> Ο έλεγχος ακεραιότητας αρχείων απέτυχε (αναντιστοιχία CRC). <a href=\"https://help.servmask.com/knowledgebase/import-failed-crc-mismatch/\" target=\"_blank\">Τεχνικές λεπτομέρειες</a>"
+
+#: lib/model/export/class-ai1wm-export-archive-crc.php:38
+msgid "Calculating archive checksum..."
+msgstr "Υπολογισμός αθροίσματος ελέγχου αρχειοθέτησης..."
+
+#: lib/view/common/share-buttons.php:56 lib/view/common/share-buttons.php:57
+msgid "Subscribe on YouTube"
+msgstr "Εγγραφείτε στο YouTube"
+
+#: lib/view/common/share-buttons.php:47 lib/view/common/share-buttons.php:48
+msgid "Share on Facebook"
+msgstr "Mοιραστείτε στο Facebook"
+
+#: lib/view/common/share-buttons.php:38 lib/view/common/share-buttons.php:39
+msgid "Share on X"
+msgstr "Κοινοποίηση στο X"
+
+#: lib/model/import/class-ai1wm-import-validate.php:65
+msgid "Unpacking configuration..."
+msgstr "Αποσυμπίεση ρυθμίσεων…"
+
+#: lib/model/import/class-ai1wm-import-database-file.php:118
+msgid "Database unpacked."
+msgstr "Η βάση δεδομένων αποσυσκευάστηκε."
+
+#: lib/model/import/class-ai1wm-import-check-encryption.php:54
+msgid "Importing an encrypted backup is not supported on this server. The process cannot continue. Technical details: https://help.servmask.com/knowledgebase/unable-to-encrypt-and-decrypt-backups/"
+msgstr "Η εισαγωγή κρυπτογραφημένου αντιγράφου ασφαλείας δεν υποστηρίζεται σε αυτόν το διακομιστή. Η διαδικασία δεν μπορεί να συνεχιστεί. Τεχνικές λεπτομέρειες: https://help.servmask.com/knowledgebase/unable-to-encrypt-and-decrypt-backups/"
+
+#: lib/model/import/class-ai1wm-import-check-compression.php:69
+msgid "Compressed backup detected. Compression will be handled automatically."
+msgstr "Εντοπίστηκε συμπιεσμένο αντίγραφο ασφαλείας. Η συμπίεση θα αντιμετωπιστεί αυτόματα."
+
+#: lib/model/import/class-ai1wm-import-check-compression.php:56
+msgid ""
+"Importing a compressed backup is not supported on this server.\n"
+"\t\t\t\t\t\t\tPlease ensure <strong>%s</strong> extension is enabled. <a href=\"https://help.servmask.com/knowledgebase/compressed-backups/\" target=\"_blank\">Technical details</a>"
+msgstr ""
+"Η εισαγωγή συμπιεσμένου αντιγράφου ασφαλείας δεν υποστηρίζεται σε αυτόν το διακομιστή.\n"
+"\t\t\t\t\t\t\tΒεβαιωθείτε ότι <strong>%s</strong> η επέκταση είναι ενεργοποιημένη. <a href=\"https://help.servmask.com/knowledgebase/compressed-backups/\" target=\"_blank\">Τεχνικές λεπτομέρειες</a>"
+
+#: lib/controller/class-ai1wm-backups-controller.php:297
+msgid "Download a file from encrypted backup is not supported on this server. The process cannot continue. <a href=\"https://help.servmask.com/knowledgebase/unable-to-encrypt-and-decrypt-backups/\" target=\"_blank\">Technical details</a>"
+msgstr "Η λήψη ενός αρχείου από κρυπτογραφημένο αντίγραφο ασφαλείας δεν υποστηρίζεται σε αυτόν τον διακομιστή. Η διαδικασία δεν μπορεί να συνεχιστεί. <a href=\"https://help.servmask.com/knowledgebase/unable-to-encrypt-and-decrypt-backups/\" target=\"_blank\">Τεχνικές λεπτομέρειες</a>"
+
+#: lib/view/common/leave-feedback.php:64
+msgid "I agree to let All-in-One WP Migration use my <strong>email</strong> to respond to my request."
+msgstr "Συμφωνώ να αφήσω το All-in-One WP Migration να χρησιμοποιήσει <strong>το email</strong> μου για να απαντήσει στο αίτημά μου."
+
+#: lib/model/import/class-ai1wm-import-upload.php:186
+msgid ""
+"An unknown error (code: %s) occurred during the file upload. The process cannot continue.\n"
+"\t\t\t\t\t\t\t\t<a href=\"https://help.servmask.com/knowledgebase/upload-file-error/\" target=\"_blank\">Technical details</a>"
+msgstr ""
+"Παρουσιάστηκε άγνωστο σφάλμα (κωδικός: %s) κατά τη μεταφόρτωση του αρχείου. Η διαδικασία δεν μπορεί να συνεχιστεί.\n"
+"\t\t\t\t\t\t\t\t<a href=\"https://help.servmask.com/knowledgebase/upload-file-error/\" target=\"_blank\">Τεχνικές λεπτομέρειες</a>"
+
+#: lib/model/import/class-ai1wm-import-upload.php:171
+msgid ""
+"A PHP extension blocked this file upload. The process cannot continue.\n"
+"\t\t\t\t\t\t\t<a href=\"https://help.servmask.com/knowledgebase/upload-file-error/\" target=\"_blank\">Technical details</a>"
+msgstr ""
+"Μια επέκταση PHP απέκλεισε τη μεταφόρτωση αυτού του αρχείου. Η διαδικασία δεν μπορεί να συνεχιστεί.\n"
+"\t\t\t\t\t\t\t<a href=\"https://help.servmask.com/knowledgebase/upload-file-error/\" target=\"_blank\">Τεχνικές λεπτομέρειες</a>"
+
+#: lib/model/import/class-ai1wm-import-upload.php:158
+msgid ""
+"Could not save the uploaded file. Please check file permissions and try again.\n"
+"\t\t\t\t\t\t\t<a href=\"https://help.servmask.com/knowledgebase/upload-file-error/\" target=\"_blank\">Technical details</a>"
+msgstr ""
+"Δεν ήταν δυνατή η αποθήκευση του μεταφορτωμένου αρχείου. Ελέγξτε τα δικαιώματα αρχείων και δοκιμάστε ξανά.\n"
+"\t\t\t\t\t\t\t<a href=\"https://help.servmask.com/knowledgebase/upload-file-error/\" target=\"_blank\">Τεχνικές λεπτομέρειες</a>"
+
+#: lib/model/import/class-ai1wm-import-upload.php:145
+msgid ""
+"No temporary folder is available on the server. The process cannot continue.\n"
+"\t\t\t\t\t\t\t<a href=\"https://help.servmask.com/knowledgebase/upload-file-error/\" target=\"_blank\">Technical details</a>"
+msgstr ""
+"Δεν υπάρχει διαθέσιμος προσωρινός φάκελος στο διακομιστή. Η διαδικασία δεν μπορεί να συνεχιστεί.\n"
+"\t\t\t\t\t\t\t<a href=\"https://help.servmask.com/knowledgebase/upload-file-error/\" target=\"_blank\">Τεχνικές λεπτομέρειες</a>"
+
+#: lib/model/import/class-ai1wm-import-upload.php:132
+msgid ""
+"The uploaded file is too large for this server. The process cannot continue.\n"
+"\t\t\t\t\t\t\t<a href=\"https://help.servmask.com/knowledgebase/upload-file-error/\" target=\"_blank\">Technical details</a>"
+msgstr ""
+"Το μεταφορτωμένο αρχείο είναι πολύ μεγάλο για αυτόν τον διακομιστή. Η διαδικασία δεν μπορεί να συνεχιστεί.\n"
+"\t\t\t\t\t\t\t<a href=\"https://help.servmask.com/knowledgebase/upload-file-error/\" target=\"_blank\">Τεχνικές λεπτομέρειες</a>"
+
+#: lib/model/import/class-ai1wm-import-upload.php:111
+msgid ""
+"Could not upload the file because %s. The process cannot continue.\n"
+"\t\t\t\t\t\t\t\t\t<a href=\"https://help.servmask.com/knowledgebase/upload-file-error/\" target=\"_blank\">Technical details</a>"
+msgstr ""
+"Δεν ήταν δυνατή η μεταφόρτωση του αρχείου επειδή %s. Η διαδικασία δεν μπορεί να συνεχιστεί.\n"
+"\t\t\t\t\t\t\t\t\t<a href=\"https://help.servmask.com/knowledgebase/upload-file-error/\" target=\"_blank\">Τεχνικές λεπτομέρειες</a>"
+
+#: lib/model/import/class-ai1wm-import-upload.php:89
+msgid ""
+"Invalid file data. Please ensure your file is a <strong>.wpress</strong> backup created with All-in-One WP Migration.\n"
+"\t\t\t\t\t\t<a href=\"https://help.servmask.com/knowledgebase/invalid-backup-file/\" target=\"_blank\">Technical details</a>"
+msgstr ""
+"Μη έγκυρα δεδομένα αρχείων. Βεβαιωθείτε ότι το αρχείο σας είναι ένα αντίγραφο ασφαλείας <strong>.wpress</strong> που δημιουργήθηκε με το All-in-One WP Migration.\n"
+"\t\t\t\t\t\t<a href=\"https://help.servmask.com/knowledgebase/invalid-backup-file/\" target=\"_blank\">Τεχνικές λεπτομέρειες</a>"
+
+#: lib/model/import/class-ai1wm-import-upload.php:59
+msgid ""
+"The uploaded file is missing an error code. The process cannot continue.\n"
+"\t\t\t\t\t\t<a href=\"https://help.servmask.com/knowledgebase/upload-file-error/\" target=\"_blank\">Technical details</a>"
+msgstr ""
+"Από το μεταφορτωμένο αρχείο λείπει ένας κωδικός σφάλματος. Η διαδικασία δεν μπορεί να συνεχιστεί.\n"
+"\t\t\t\t\t\t<a href=\"https://help.servmask.com/knowledgebase/upload-file-error/\" target=\"_blank\">Τεχνικές λεπτομέρειες</a>"
+
+#: lib/model/import/class-ai1wm-import-upload.php:42
+msgid ""
+"The uploaded file is missing a temporary path. The process cannot continue.\n"
+"\t\t\t\t\t\t<a href=\"https://help.servmask.com/knowledgebase/upload-file-error/\" target=\"_blank\">Technical details</a>"
+msgstr ""
+"Από το μεταφορτωμένο αρχείο λείπει μια προσωρινή διαδρομή. Η διαδικασία δεν μπορεί να συνεχιστεί.\n"
+"\t\t\t\t\t\t<a href=\"https://help.servmask.com/knowledgebase/upload-file-error/\" target=\"_blank\">Τεχνικές λεπτομέρειες</a>"
+
+#: lib/view/export/advanced-settings.php:134
+msgid "Exclude plugins"
+msgstr "Εξαίρεση πρόσθετων"
+
+#: lib/view/export/advanced-settings.php:127
+msgid "Exclude must-use plugins"
+msgstr "Εξαίρεση must-use plugins"
+
+#: lib/view/export/advanced-settings.php:118
+msgid "Exclude themes"
+msgstr "Εξαίρεση θεμάτων"
+
+#: lib/view/export/advanced-settings.php:112
+msgid "Exclude media library"
+msgstr "Εξαίρεση βιβλιοθήκης πολυμέσων"
+
+#: lib/view/export/advanced-settings.php:108
+msgid "File Options"
+msgstr "Επιλογές αρχείου"
+
+#: lib/view/export/advanced-settings.php:89
+msgid "Exclude database"
+msgstr "Εξαίρεση βάσης δεδομένων"
+
+#: lib/view/export/advanced-settings.php:73
+msgid "Database Options"
+msgstr "Επιλογές βάσης δεδομένων"
+
+#: lib/view/export/advanced-settings.php:41
+msgid "Security Options"
+msgstr "Επιλογές ασφαλείας"
+
+#. Plugin Name of the plugin
+#: all-in-one-wp-migration.php
+msgid "All-in-One WP Migration and Backup"
+msgstr "All-in-One WP Migration and Backup"
+
+#: lib/view/main/multisite-notice.php:36
+msgid "WordPress Multisite requires our All-in-One WP Migration Multisite Extension. Get it here: "
+msgstr "Το WordPress Multisite απαιτεί την επέκταση All-in-One WP Migration Multisite. Αποκτήστε την εδώ: "
+
+#. translators: File name.
+#: lib/view/main/backups-htaccess-notice.php:39
+#: lib/view/main/backups-index-html-notice.php:39
+#: lib/view/main/backups-index-php-notice.php:39
+#: lib/view/main/backups-robots-txt-notice.php:39
+#: lib/view/main/backups-webconfig-notice.php:39
+#: lib/view/main/storage-htaccess-notice.php:39
+#: lib/view/main/storage-index-html-notice.php:39
+#: lib/view/main/storage-index-php-notice.php:39
+#: lib/view/main/storage-webconfig-notice.php:39
+#: lib/view/main/wordpress-htaccess-notice.php:39
+msgid "Could not create <strong>%s</strong> file. Please ensure the parent folder has read/write permissions."
+msgstr "Δεν ήταν δυνατή η δημιουργία <strong>%s</strong> αρχείου. Βεβαιωθείτε ότι ο γονικός φάκελος έχει δικαιώματα ανάγνωσης/εγγραφής."
+
+#. translators: Max upload file size
+#: lib/view/import/pro.php:38
+msgid "Your host restricts uploads to <strong>%s</strong>."
+msgstr "Ο πάροχος φιλοξενίας σας περιορίζει τις μεταφορές αρχείων σε <strong>%s</strong>."
+
+#: lib/view/export/help-section.php:38
+msgid "Hints"
+msgstr "Συμβουλές"
+
+#: lib/view/export/help-section.php:34
+msgid "Use this screen to export your database, media, themes, and plugins into one .wpress file. Later, import that file to another WordPress site."
+msgstr "Χρησιμοποιήστε αυτήν την οθόνη για να εξάγετε τη βάση δεδομένων, τα πολυμέσα, τα θέματα και τα πρόσθετα σας σε ένα αρχείο .wpress. Αργότερα, εισαγάγετε αυτό το αρχείο σε έναν άλλο ιστότοπο WordPress."
+
+#: lib/view/export/find-replace.php:37 lib/view/export/find-replace.php:46
+msgid "Search for"
+msgstr "Αναζήτηση για"
+
+#: lib/view/export/export-buttons.php:37
+msgid "Export Site To"
+msgstr "Εξαγωγή ιστοτόπου σε"
+
+#: lib/view/export/advanced-settings.php:83
+msgid "Exclude post revisions"
+msgstr "Εξαίρεση αναθεωρήσεων αναρτήσεων"
+
+#: lib/view/export/advanced-settings.php:77
+msgid "Exclude spam comments"
+msgstr "Εξαίρεση σχόλων spam"
+
+#: lib/view/common/leave-feedback.php:59
+msgid "Describe your issue or feedback..."
+msgstr "Περιγράψτε το πρόβλημα ή την ανατροφοδότησή σας..."
+
+#: lib/view/common/leave-feedback.php:56
+msgid "Email address"
+msgstr "Διεύθυνση ηλεκτρονικής αλληλογραφίας"
+
+#: lib/view/common/leave-feedback.php:49
+msgid "I need help"
+msgstr "Χρειάζομαι βοήθεια"
+
+#: lib/view/common/leave-feedback.php:40
+msgid "I have an idea"
+msgstr "Έχω μια ιδέα"
+
+#: lib/view/backups/index.php:54
+msgid "No backups found. Create a new one?"
+msgstr "Δεν βρέθηκαν αντίγραφα ασφαλείας. Δημιουργία νέου;"
+
+#: lib/view/backups/backups-list.php:96
+msgid "Over 2GB"
+msgstr "Πάνω από 2GB"
+
+#: lib/view/backups/backups-list.php:72
+msgid "Click to label this backup"
+msgstr "Κάντε κλικ για να προσθέσετε ετικέτα σε αυτό το αντίγραφο ασφαλείας"
+
+#: lib/model/import/class-ai1wm-import-validate.php:40
+msgid ""
+"Your server uses 32-bit PHP and cannot process files larger than 2GB. Please switch to 64-bit PHP and try again.\n"
+"\t\t\t\t\t\t<a href=\"https://help.servmask.com/knowledgebase/php-32bit/\" target=\"_blank\">Technical details</a>"
+msgstr ""
+"Ο διακομιστής σας χρησιμοποιεί 32-bit PHP και δεν μπορεί να επεξεργαστεί αρχεία μεγαλύτερα από 2GB. \n"
+"Παρακαλώ αλλάξτε σε 64-bit PHP και δοκιμάστε ξανά. \n"
+"<a href=\"https://help.servmask.com/knowledgebase/php-32bit/\" target=\"_blank\">Τεχνικές λεπτομέρειες</a>"
+
+#: lib/model/import/class-ai1wm-import-users.php:66
+msgid "WordPress users prepared."
+msgstr "Οι χρήστες του WordPress προετοιμάστηκαν."
+
+#: lib/model/import/class-ai1wm-import-users.php:40
+msgid "Preparing WordPress users..."
+msgstr "Προετοιμασία χρηστών WordPress..."
+
+#: lib/model/import/class-ai1wm-import-upload.php:74
+#: lib/model/import/class-ai1wm-import-validate.php:54
+msgid ""
+"Invalid file type. Please ensure your file is a <strong>.wpress</strong> backup created with All-in-One WP Migration.\n"
+"\t\t\t\t\t\t<a href=\"https://help.servmask.com/knowledgebase/invalid-backup-file/\" target=\"_blank\">Technical details</a>"
+msgstr ""
+"Μη έγκυρος τύπος αρχείου. Παρακαλώ βεβαιωθείτε ότι το αρχείο σας είναι ένα αντίγραφο ασφαλείας <strong>.wpress</strong> που δημιουργήθηκε με το All-in-One WP Migration. \n"
+"<a href=\"https://help.servmask.com/knowledgebase/invalid-backup-file/\" target=\"_blank\">Τεχνικές λεπτομέρειες</a>"
+
+#: lib/model/import/class-ai1wm-import-permalinks.php:44
+msgid "WordPress permalinks settings retrieved."
+msgstr "Οι ρυθμίσεις μόνιμων συνδέσμων του WordPress ανακτήθηκαν."
+
+#: lib/model/import/class-ai1wm-import-options.php:75
+msgid "WordPress options prepared."
+msgstr "Οι επιλογές του WordPress προετοιμάστηκαν."
+
+#: lib/model/import/class-ai1wm-import-options.php:36
+msgid "Preparing WordPress options..."
+msgstr "Προετοιμασία επιλογών WordPress..."
+
+#: lib/model/import/class-ai1wm-import-mu-plugins.php:89
+msgid "Mu-plugins activated."
+msgstr "Τα mu-plugins ενεργοποιήθηκαν."
+
+#: lib/model/import/class-ai1wm-import-enumerate.php:52
+msgid "WordPress files gathered."
+msgstr "Τα αρχεία του WordPress συγκεντρώθηκαν."
+
+#: lib/model/import/class-ai1wm-import-enumerate.php:37
+msgid "Gathering WordPress files..."
+msgstr "Συλλογή αρχείων WordPress..."
+
+#: lib/model/import/class-ai1wm-import-database.php:1016
+msgid "Database restored."
+msgstr "Η βάση δεδομένων επαναφέρθηκε."
+
+#. translators: Link to Unlimited Extension
+#: lib/model/import/class-ai1wm-import-confirm.php:69
+msgid ""
+"Importing this file will only replace matching content. Other items stay unchanged.\n"
+"\t\t\t\t\tNeed a full reset first? Try Reset Hub in our <a href=\"%s\" target=\"_blank\">Unlimited Extension</a>.<br />\n"
+"\t\t\t\t\tEnsure you have a current backup. Proceed?"
+msgstr ""
+"Η εισαγωγή αυτού του αρχείου θα αντικαταστήσει μόνο τα αντίστοιχα περιεχόμενα. Άλλα στοιχεία παραμένουν αμετάβλητα.\n"
+"Χρειάζεστε πρώτα μια πλήρη επαναφορά; Δοκιμάστε το Reset Hub στην <a href=\"%s\" target=\"_blank\">Unlimited Extension</a> μας.<br />\n"
+"Βεβαιωθείτε ότι έχετε ένα τρέχον αντίγραφο ασφαλείας. Συνέχεια;"
+
+#. translators: Link to Unlimited Extension
+#: lib/model/import/class-ai1wm-import-confirm.php:58
+msgid ""
+"Importing this file will only replace matching content. Other items stay unchanged.\n"
+"\t\t\t\t\tNeed a full reset first? Try Reset Hub in our Unlimited Extension (%s).\n"
+"\t\t\t\t\tEnsure you have a current backup. Proceed?"
+msgstr ""
+"Η εισαγωγή αυτού του αρχείου θα αντικαταστήσει μόνο τα αντίστοιχα περιεχόμενα. Άλλα στοιχεία παραμένουν αμετάβλητα. Χρειάζεστε πρώτα μια πλήρη επαναφορά; Δοκιμάστε το Reset Hub στην Unlimited Extension μας (%s). \n"
+"Βεβαιωθείτε ότι έχετε ένα τρέχον αντίγραφο ασφαλείας. Συνέχεια;"
+
+#: lib/controller/class-ai1wm-backups-controller.php:304
+#: lib/model/import/class-ai1wm-import-check-encryption.php:82
+msgid "The decryption password is not valid. The process cannot continue."
+msgstr "Ο κωδικός αποκρυπτογράφησης δεν είναι έγκυρος. Η διαδικασία δεν μπορεί να συνεχιστεί."
+
+#: lib/model/import/class-ai1wm-import-check-encryption.php:77
+msgid "Decryption password validated."
+msgstr "Ο κωδικός αποκρυπτογράφησης επαληθεύτηκε."
+
+#: lib/model/import/class-ai1wm-import-blogs.php:152
+msgid "Blogs prepared."
+msgstr "Έτοιμα ιστολόγια."
+
+#: lib/model/import/class-ai1wm-import-blogs.php:139
+msgid "The archive must contain at least one WordPress site. The process cannot continue. Please check your export settings."
+msgstr "Το αρχείο πρέπει να περιέχει τουλάχιστον έναν ιστότοπο WordPress. Η διαδικασία δεν μπορεί να συνεχιστεί. Παρακαλώ ελέγξτε τις ρυθμίσεις εξαγωγής σας."
+
+#: lib/model/import/class-ai1wm-import-blogs.php:136
+msgid "The archive must contain only a single WordPress site. The process cannot continue. Please revisit your export settings."
+msgstr "Το αρχείο πρέπει να περιέχει μόνο έναν ιστότοπο WordPress. Η διαδικασία δεν μπορεί να συνεχιστεί. Παρακαλώ ελέγξτε τις ρυθμίσεις εξαγωγής σας."
+
+#: lib/model/export/class-ai1wm-export-enumerate-themes.php:108
+msgid "Theme files gathered."
+msgstr "Τα αρχεία θεμάτων συγκεντρώθηκαν."
+
+#: lib/model/export/class-ai1wm-export-enumerate-themes.php:53
+msgid "Gathering theme files..."
+msgstr "Συλλογή αρχείων θεμάτων..."
+
+#: lib/model/export/class-ai1wm-export-enumerate-tables.php:89
+msgid "Database tables gathered."
+msgstr "Οι πίνακες βάσης δεδομένων συλλέχθηκαν."
+
+#: lib/model/export/class-ai1wm-export-enumerate-tables.php:48
+msgid "Gathering database tables..."
+msgstr "Συλλογή πινάκων βάσης δεδομένων..."
+
+#: lib/model/export/class-ai1wm-export-enumerate-plugins.php:102
+msgid "Plugin files gathered."
+msgstr "Τα αρχεία πρόσθετων συγκεντρώθηκαν."
+
+#: lib/model/export/class-ai1wm-export-enumerate-plugins.php:53
+msgid "Gathering plugin files..."
+msgstr "Συλλογή αρχείων προσθέτων..."
+
+#: lib/model/export/class-ai1wm-export-enumerate-media.php:95
+msgid "Media files gathered."
+msgstr "Τα αρχεία πολυμέσων συλλέχθηκαν."
+
+#: lib/model/export/class-ai1wm-export-enumerate-media.php:53
+msgid "Gathering media files..."
+msgstr "Συλλογή αρχείων πολυμέσων..."
+
+#: lib/model/export/class-ai1wm-export-enumerate-content.php:53
+msgid "Gathering content files..."
+msgstr "Συλλογή αρχείων περιεχομένου..."
+
+#: lib/model/export/class-ai1wm-export-database.php:165
+msgid "Database exported."
+msgstr "Η βάση δεδομένων εξήχθη."
+
+#: lib/model/export/class-ai1wm-export-database-file.php:107
+msgid "Database archived."
+msgstr "Η βάση δεδομένων αρχειοθετήθηκε."
+
+#: lib/model/export/class-ai1wm-export-config.php:199
+msgid "Configuration prepared."
+msgstr "Η διαμόρφωση είναι έτοιμη."
+
+#: lib/model/export/class-ai1wm-export-config-file.php:46
+msgid "Configuration archived."
+msgstr "Η διαμόρφωση αρχειοθετήθηκε."
+
+#: lib/model/export/class-ai1wm-export-compatibility.php:37
+#: lib/model/import/class-ai1wm-import-compatibility.php:38
+msgid "Checking for compatibility..."
+msgstr "Έλεγχος συμβατότητας..."
+
+#: lib/model/export/class-ai1wm-export-archive.php:46
+msgid "Export file created."
+msgstr "Το αρχείο εξαγωγής δημιουργήθηκε."
+
+#: lib/model/export/class-ai1wm-export-archive.php:39
+msgid "Creating export file..."
+msgstr "Δημιουργία αρχείου εξαγωγής..."
+
+#. translators: Error message.
+#: lib/model/class-ai1wm-feedback.php:81
+msgid "An error occurred while submitting your request: %s"
+msgstr "Παρουσιάστηκε σφάλμα κατά την υποβολή του αιτήματός σας: %s"
+
+#: lib/model/class-ai1wm-feedback.php:63
+msgid "Please check the consent box so we can use your email to respond to you."
+msgstr "Παρακαλώ επιλέξτε το πλαίσιο συγκατάθεσης ώστε να μπορέσουμε να χρησιμοποιήσουμε το email σας για να σας απαντήσουμε."
+
+#: lib/model/class-ai1wm-feedback.php:58
+msgid "Please describe your issue or feedback."
+msgstr "Παρακαλώ περιγράψτε το πρόβλημα ή την άποψή σας."
+
+#: lib/model/class-ai1wm-feedback.php:53
+msgid "Please select a feedback type."
+msgstr "Παρακαλώ επιλέξτε τύπο ανατροφοδότησης."
+
+#: lib/model/class-ai1wm-feedback.php:48
+msgid "Please enter a valid email address."
+msgstr "Δώστε μια έγκυρη ηλ. διεύθυνση."
+
+#. translators: 1: Extension name, 2: Plugins update page.
+#: lib/model/class-ai1wm-compatibility.php:56
+msgid "<strong>%1$s</strong> is out of date. You must <a href=\"%2$s\">update this extension</a> before using it.<br />"
+msgstr "<strong>%1$s</strong> είναι ξεπερασμένο. Πρέπει να <a href=\"%2$s\">ενημερώσετε αυτήν την επέκταση</a> πριν τη χρησιμοποιήσετε.<br />"
+
+#. translators: Extension name.
+#: lib/model/class-ai1wm-compatibility.php:53
+msgid "%s is out of date. Please update this extension before using it."
+msgstr "%s είναι ξεπερασμένο. Ενημερώστε αυτήν την επέκταση πριν τη χρησιμοποιήσετε."
+
+#: lib/controller/class-ai1wm-main-controller.php:880
+msgid "Please enter a password to restore the backup"
+msgstr "Παρακαλώ εισάγετε έναν κωδικό πρόσβασης για να επαναφέρετε το αντίγραφο ασφαλείας"
+
+#: lib/controller/class-ai1wm-main-controller.php:859
+msgid "Could not download backup"
+msgstr "Δεν ήταν δυνατή η λήψη αντιγράφων ασφαλείας"
+
+#: lib/controller/class-ai1wm-main-controller.php:927
+msgid "Could not read backup content"
+msgstr "Δεν ήταν δυνατή η ανάγνωση του περιεχομένου αντιγράφων ασφαλείας"
+
+#. translators: Disk space to free up.
+#: lib/controller/class-ai1wm-main-controller.php:888
+msgid "Not enough disk space.<br /> Free up %s before restoring."
+msgstr "Δεν υπάρχει αρκετός χώρος στο δίσκο.<br />Ελευθερώστε %s πριν από την επαναφορά."
+
+#: lib/controller/class-ai1wm-main-controller.php:907
+msgid ""
+"Invalid file type. Please ensure that your file is a <strong>.wpress</strong> file created with All-in-One WP Migration.\n"
+"\t\t\t\t\t<a href=\"https://help.servmask.com/knowledgebase/invalid-backup-file/\" target=\"_blank\">Technical details</a>"
+msgstr ""
+"Μη έγκυρος τύπος αρχείου. Παρακαλώ βεβαιωθείτε ότι το αρχείο σας είναι ένα αρχείο <strong>.wpress</strong> που δημιουργήθηκε με το All-in-One WP Migration.\n"
+"<a href=\"https://help.servmask.com/knowledgebase/invalid-backup-file/\" target=\"_blank\">Τεχνικές λεπτομέρειες</a>"
+
+#. translators: 1: Link to Unlimited Extension, 2: Link to how to article
+#: lib/controller/class-ai1wm-main-controller.php:891
+msgid "Your file exceeds the upload limit set by your host web server.<br />%1$s<br />%2$s"
+msgstr "Το αρχείο σας υπερβαίνει το όριο μεταφόρτωσης που έχει οριστεί από τον διακομιστή φιλοξενίας σας.<br />%1$s<br />%2$s"
+
+#: lib/controller/class-ai1wm-main-controller.php:886
+msgid "Upload failed"
+msgstr "Η μεταφόρτωση απέτυχε"
+
+#: lib/controller/class-ai1wm-main-controller.php:885
+msgid "Upload failed - connection lost or timeout. Try uploading the file again."
+msgstr "Η μεταφόρτωση απέτυχε - η σύνδεση χάθηκε ή υπήρξε χρονικό όριο. Δοκιμάστε να ανεβάσετε ξανά το αρχείο."
+
+#: lib/controller/class-ai1wm-main-controller.php:871
+msgid "Stopping the import, please wait..."
+msgstr "Διακοπή της εισαγωγής, παρακαλώ περιμένετε..."
+
+#: lib/controller/class-ai1wm-main-controller.php:870
+msgid "Could not stop the import. Please refresh and try again."
+msgstr "Δεν ήταν δυνατή η διακοπή της εισαγωγής. Ανανεώστε και δοκιμάστε ξανά."
+
+#: lib/controller/class-ai1wm-main-controller.php:869
+msgid "Could not prepare blogs for import. Please refresh and try again."
+msgstr "Δεν ήταν δυνατή η προετοιμασία ιστολογίων για εισαγωγή. Ανανεώστε και δοκιμάστε ξανά."
+
+#: lib/controller/class-ai1wm-main-controller.php:868
+msgid "Could not check the decryption password. Please refresh and try again."
+msgstr "Δεν ήταν δυνατός ο έλεγχος του κωδικού πρόσβασης αποκρυπτογράφησης. Ανανεώστε και δοκιμάστε ξανά."
+
+#: lib/controller/class-ai1wm-main-controller.php:867
+msgid "Could not confirm the import. Please refresh and try again."
+msgstr "Δεν ήταν δυνατή η επιβεβαίωση της εισαγωγής. Ανανεώστε και δοκιμάστε ξανά."
+
+#: lib/controller/class-ai1wm-main-controller.php:866
+msgid "Could not start the import. Please refresh and try again."
+msgstr "Δεν ήταν δυνατή η έναρξη της εισαγωγής. Ανανεώστε και δοκιμάστε ξανά."
+
+#: lib/controller/class-ai1wm-main-controller.php:863
+msgid "Are you sure you want to stop the import?"
+msgstr "Είστε βέβαιοι ότι θέλετε να σταματήσετε την εισαγωγή;"
+
+#. translators: Link to how to article
+#: lib/controller/class-ai1wm-main-controller.php:829
+#: lib/controller/class-ai1wm-main-controller.php:902
+#: lib/view/import/pro.php:61
+msgid "If you prefer a manual fix, follow our step-by-step guide on <a href=\"%s\" target=\"_blank\">raising your upload limit</a>."
+msgstr "Αν προτιμάτε μια χειροκίνητη διόρθωση, ακολουθήστε τον οδηγό μας βήμα προς βήμα για <a href=\"%s\" target=\"_blank\">την αύξηση του ορίου μεταφόρτωσης</a>."
+
+#. translators: Link to Unlimited Extension
+#: lib/controller/class-ai1wm-main-controller.php:824
+#: lib/controller/class-ai1wm-main-controller.php:897
+#: lib/view/import/pro.php:49
+msgid "Our <a href=\"%s\" target=\"_blank\">Unlimited Extension</a> bypasses this!"
+msgstr "Η <a href=\"%s\" target=\"_blank\">Unlimited Extension</a> μας παρακάμπτει αυτό!"
+
+#. translators: 1: Max upload file size
+#: lib/controller/class-ai1wm-main-controller.php:817
+msgid "Your file exceeds the <strong>%1$s</strong> upload limit set by your host.<br />%2$s<br />%3$s"
+msgstr "Το αρχείο σας υπερβαίνει το όριο μεταφόρτωσης <strong>%1$s</strong>  που έχει ορίσει ο πάροχος φιλοξενίας σας.<br />%2$s<br />%3$s"
+
+#: lib/controller/class-ai1wm-main-controller.php:852
+msgid "Stopping the export, please wait..."
+msgstr "Διακοπή της εξαγωγής, παρακαλώ περιμένετε..."
+
+#: lib/controller/class-ai1wm-main-controller.php:851
+msgid "Could not stop the export. Please refresh and try again."
+msgstr "Δεν ήταν δυνατή η διακοπή της εξαγωγής. Ανανεώστε και δοκιμάστε ξανά."
+
+#: lib/controller/class-ai1wm-main-controller.php:850
+msgid "Could not run the export. Please refresh and try again."
+msgstr "Δεν ήταν δυνατή η εξαγωγή. Ανανεώστε και δοκιμάστε ξανά."
+
+#: lib/controller/class-ai1wm-main-controller.php:849
+msgid "Could not start the export. Please refresh and try again."
+msgstr "Δεν ήταν δυνατή η έναρξη της εξαγωγής. Ανανεώστε και δοκιμάστε ξανά."
+
+#: lib/controller/class-ai1wm-main-controller.php:846
+msgid "Are you sure you want to stop the export?"
+msgstr "Είστε βέβαιοι ότι θέλετε να σταματήσετε την εξαγωγή;"
+
+#: lib/controller/class-ai1wm-main-controller.php:839
+msgid "Thank you! We have received your request and will be in touch soon."
+msgstr "Ευχαριστούμε! Λάβαμε το αίτημά σας και θα επικοινωνήσουμε σύντομα."
+
+#: lib/controller/class-ai1wm-import-controller.php:99
+#: lib/controller/class-ai1wm-import-controller.php:116
+#: lib/controller/class-ai1wm-import-controller.php:140
+#: lib/controller/class-ai1wm-import-controller.php:142
+#: lib/controller/class-ai1wm-import-controller.php:150
+#: lib/controller/class-ai1wm-main-controller.php:865
+msgid "Import failed"
+msgstr "Η εισαγωγή απέτυχε"
+
+#. translators: Error message.
+#: lib/controller/class-ai1wm-import-controller.php:135
+msgid "Import failed: %s"
+msgstr "Η εισαγωγή απέτυχε: %s"
+
+#. translators: 1: Error code, 2: Error message.
+#: lib/controller/class-ai1wm-import-controller.php:111
+msgid "Import failed (database error). Code: %1$s. %2$s"
+msgstr "Η εισαγωγή απέτυχε (σφάλμα βάσης δεδομένων). Κωδικός: %1$s. %2$s"
+
+#. translators: 1: Error code, 2: Error message.
+#: lib/controller/class-ai1wm-import-controller.php:94
+msgid "Import failed. Code: %1$s. %2$s"
+msgstr "Η εισαγωγή απέτυχε. Κωδικός: %1$s. %2$s"
+
+#: lib/controller/class-ai1wm-export-controller.php:99
+#: lib/controller/class-ai1wm-export-controller.php:115
+#: lib/controller/class-ai1wm-export-controller.php:122
+#: lib/controller/class-ai1wm-main-controller.php:848
+msgid "Export failed"
+msgstr "Η εξαγωγή απέτυχε"
+
+#. translators: 1: Error message.
+#: lib/controller/class-ai1wm-export-controller.php:111
+msgid "Export failed: %s"
+msgstr "Η εξαγωγή απέτυχε: %s"
+
+#. translators: 1: Error code, 2: Error message.
+#: lib/controller/class-ai1wm-export-controller.php:94
+msgid "Export failed (database error). Code: %1$s. Message: %2$s"
+msgstr "Η εξαγωγή απέτυχε (σφάλμα βάσης δεδομένων). Κωδικός: %1$s. Μήνυμα: %2$s"
+
+#: lib/controller/class-ai1wm-backups-controller.php:343
+msgid "Could not list the backup content. Please ensure the backup file is accessible and not corrupted."
+msgstr "Δεν ήταν δυνατή η λίστα του περιεχομένου του αντιγράφου ασφαλείας. Βεβαιωθείτε ότι το αρχείο αντιγράφου ασφαλείας είναι προσβάσιμο και δεν είναι κατεστραμμένο."
+
+#: functions.php:2431
+msgid "Could not decrypt data. The process cannot continue."
+msgstr "Δεν ήταν δυνατή η αποκρυπτογράφηση δεδομένων. Η διαδικασία δεν μπορεί να συνεχιστεί."
+
+#: functions.php:2408
+msgid "Could not obtain cipher length. The process cannot continue."
+msgstr "Δεν ήταν δυνατή η λήψη μήκους κρυπτογράφησης. Η διαδικασία δεν μπορεί να συνεχιστεί."
+
+#: functions.php:2393
+msgid "Could not encrypt data. The process cannot continue."
+msgstr "Δεν ήταν δυνατή η κρυπτογράφηση δεδομένων. Η διαδικασία δεν μπορεί να συνεχιστεί."
+
+#: functions.php:2387
+msgid "Could not generate random bytes. The process cannot continue."
+msgstr "Δεν ήταν δυνατή η δημιουργία τυχαίων byte. Η διαδικασία δεν μπορεί να συνεχιστεί."
+
+#. translators: 1: Meta data stream URI.
+#: functions.php:1678
+msgid "Could not read file: %s. The process cannot continue. <a href=\"https://help.servmask.com/knowledgebase/invalid-file-permissions/\" target=\"_blank\">Technical details</a>"
+msgstr "Δεν ήταν δυνατή η ανάγνωση του αρχείου: %s. Η διαδικασία δεν μπορεί να συνεχιστεί. <a href=\"https://help.servmask.com/knowledgebase/invalid-file-permissions/\" target=\"_blank\">Τεχνικές λεπτομέρειες</a>"
+
+#. translators: 1: Meta data stream URI.
+#: functions.php:1652
+msgid "Out of disk space. Could not write to: %s. The process cannot continue. <a href=\"https://help.servmask.com/knowledgebase/out-of-disk-space/\" target=\"_blank\">Technical details</a>"
+msgstr "Δεν υπάρχει διαθέσιμος χώρος στο δίσκο. Δεν ήταν δυνατή η εγγραφή στο: %s. Η διαδικασία δεν μπορεί να συνεχιστεί. <a href=\"https://help.servmask.com/knowledgebase/out-of-disk-space/\" target=\"_blank\">Τεχνικές λεπτομέρειες</a>"
+
+#. translators: 1: Meta data stream URI.
+#: functions.php:1640 functions.php:1764
+msgid "Could not write to: %s. The process cannot continue. <a href=\"https://help.servmask.com/knowledgebase/invalid-file-permissions/\" target=\"_blank\">Technical details</a>"
+msgstr "Δεν ήταν δυνατή η εγγραφή σε: %s. Η διαδικασία δεν μπορεί να συνεχιστεί. <a href=\"https://help.servmask.com/knowledgebase/invalid-file-permissions/\" target=\"_blank\">Τεχνικές λεπτομέρειες</a>"
+
+#. translators: 1: File path, 2: mode
+#: functions.php:1592 functions.php:1615
+msgid "Could not open %1$s with mode %2$s. The process cannot continue. <a href=\"https://help.servmask.com/knowledgebase/invalid-file-permissions/\" target=\"_blank\">Technical details</a>"
+msgstr "Δεν ήταν δυνατό το άνοιγμα %1$s με τη λειτουργία %2$s. Η διαδικασία δεν μπορεί να συνεχιστεί. <a href=\"https://help.servmask.com/knowledgebase/invalid-file-permissions/\" target=\"_blank\">Τεχνικές λεπτομέρειες</a>"
+
+#: functions.php:110 functions.php:172
+msgid "Your archive file name contains invalid characters: < > : \" | ? * \\0. It must not include these characters. The process cannot continue. <a href=\"https://help.servmask.com/knowledgebase/invalid-archive-name/\" target=\"_blank\">Technical details</a>"
+msgstr "Το όνομα του αρχείου αρχειοθέτησης περιέχει μη έγκυρους χαρακτήρες: < > : \" | ? * \\0. Δεν πρέπει να περιλαμβάνει αυτούς τους χαρακτήρες. Η διαδικασία δεν μπορεί να συνεχιστεί. <a href=\"https://help.servmask.com/knowledgebase/invalid-archive-name/\" target=\"_blank\">Τεχνικές λεπτομέρειες</a>"
+
+#: functions.php:52
+msgid "Your storage directory name contains invalid characters: < > : \" | ? * \\0. It must not include these characters. The process cannot continue. <a href=\"https://help.servmask.com/knowledgebase/invalid-storage-name/\" target=\"_blank\">Technical details</a>"
+msgstr "Το όνομα του καταλόγου αποθήκευσης περιέχει μη έγκυρους χαρακτήρες: < > : \" | ? * \\0. Δεν πρέπει να περιλαμβάνει αυτούς τους χαρακτήρες. Η διαδικασία δεν μπορεί να συνεχιστεί. <a href=\"https://help.servmask.com/knowledgebase/invalid-storage-name/\" target=\"_blank\">Τεχνικές λεπτομέρειες</a>"
+
+#. Description of the plugin
+#: all-in-one-wp-migration.php
+msgid "All-in-One WP Migration makes moving your entire WordPress site simple. Export or import your database, media, plugins, and themes with just a few clicks."
+msgstr "Το All-in-One WP Migration κάνει τη μετακίνηση ολόκληρου του WordPress ιστότοπού σας απλή. Εξάγετε ή εισαγάγετε τη βάση δεδομένων, τα πολυμέσα, τις προσθήκες και τα θέματά σας με λίγα μόνο κλικ."
+
+#: lib/controller/class-ai1wm-main-controller.php:860
+msgid "View Error Log"
+msgstr "Προβολή αρχείου καταγραφής σφαλμάτων"
+
+#: functions.php:120 functions.php:182
+msgid "Invalid archive file type. Only .wpress files are allowed. The process cannot continue. <a href=\"https://help.servmask.com/knowledgebase/invalid-file-type/\" target=\"_blank\">Technical details</a>"
+msgstr "Μη έγκυρος τύπος αρχείου αρχειοθέτησης. Επιτρέπονται μόνο αρχεία .wpress. Η διαδικασία δεν μπορεί να συνεχιστεί. <a href=\"https://help.servmask.com/knowledgebase/invalid-file-type/\" target=\"_blank\">Τεχνικές λεπτομέρειες</a>"
+
+#: lib/view/reset/index.php:41
+msgid "Reset Hub Demo"
+msgstr "Demo του Reset Hub"
+
+#: lib/view/reset/index.php:41
+msgid "Upgrade to Premium "
+msgstr "Αναβαθμίστε σε Premium "
+
+#: lib/view/reset/index.php:39
+msgid "Please note, the features displayed below are part of an image showcasing the potential of Reset Hub in its Premium version. To activate and enjoy these advanced features, <a href=\"https://servmask.com/products/unlimited-extension\" title=\"Upgrade to Premium\" target=\"_blank\">upgrade to Premium now</a>! Elevate your website management experience with these exclusive functionalities and priority support."
+msgstr "Παρακαλώ σημειώστε, οι λειτουργίες που εμφανίζονται παρακάτω είναι μέρος μιας εικόνας που παρουσιάζει τις δυνατότητες του Reset Hub στην Premium έκδοσή του. Για να ενεργοποιήσετε και να απολαύσετε αυτές τις προηγμένες λειτουργίες, <a href=\"https://servmask.com/products/unlimited-extension\" title=\"Αναβάθμιση σε Premium\" target=\"_blank\">αναβαθμίστε σε Premium τώρα</a>! Αναβαθμίστε την εμπειρία διαχείρισης της ιστοσελίδας σας με αυτές τις αποκλειστικές λειτουργίες και την προτεραιότητα στην υποστήριξη."
+
+#: lib/view/reset/index.php:37
+msgid "Experience Full Functionality with Premium!"
+msgstr "Βιώστε την πλήρη λειτουργικότητα με το Premium!"
+
+#: lib/view/reset/index.php:36
+msgid "Star"
+msgstr "Αστέρι"
+
+#: lib/controller/class-ai1wm-main-controller.php:732
+#: lib/controller/class-ai1wm-main-controller.php:733
+msgid "Reset Hub"
+msgstr "Reset Hub"
+
+#: lib/view/main/premium-badge.php:33
+msgid "Premium"
+msgstr "Premium"
+
+#: lib/view/schedules/index.php:111
+msgid "Leverage the simplicity of Dropbox for your backup needs. Direct your scheduled backups to be stored in Dropbox. It's secure, straightforward, and keeps your backups at your fingertips."
+msgstr "Αξιοποιήστε την απλότητα του Dropbox για τις ανάγκες σας σε αντίγραφα ασφαλείας. Καθορίστε τα προγραμματισμένα αντίγραφα ασφαλείας σας να αποθηκεύονται στο Dropbox. Είναι ασφαλές, απλό και διατηρεί τα αντίγραφα ασφαλείας σας στα χέρια σας."
+
+#: lib/view/schedules/index.php:163
+msgid "Tailor your backup schedules to fit the complexity of your WordPress Multisite. Choose to export the entire network or only a selection of subsites according to your requirements. Effortless management for even the most intricate site networks."
+msgstr "Προσαρμόστε τα χρονοδιαγράμματα δημιουργίας αντιγράφων ασφαλείας ανάλογα με την πολυπλοκότητα του WordPress Multisite σας. Επιλέξτε την εξαγωγή ολόκληρου του δικτύου ή μόνο μιας επιλογής υποσελίδων ανάλογα με τις απαιτήσεις σας. Αβίαστη διαχείριση ακόμη και για τα πιο περίπλοκα δίκτυα ιστότοπων."
+
+#: lib/view/schedules/index.php:150
+msgid "We've got you covered with an array of supported storage providers. Whether you prefer Box, Amazon S3, WebDav or something else, you can choose the one that fits your needs best. Secure your backups exactly where you want them."
+msgstr "Σας καλύπτουμε με μια σειρά υποστηριζόμενων παρόχων αποθήκευσης. Είτε προτιμάτε το Box, το Amazon S3, το WebDav ή κάτι άλλο, μπορείτε να επιλέξετε αυτό που ταιριάζει καλύτερα στις ανάγκες σας. Ασφαλίστε τα αντίγραφά σας ακριβώς εκεί που τα θέλετε."
+
+#: lib/view/schedules/index.php:137
+msgid "Enjoy the flexibility of FTP storage. Direct your scheduled backups to your own FTP server. You'll have full control over your data, providing you with a versatile and private storage solution."
+msgstr "Απολαύστε την ευελιξία της αποθήκευσης FTP. Κατευθύνετε τα προγραμματισμένα αντίγραφα ασφαλείας σας στο δικό σας διακομιστή FTP. Θα έχετε τον πλήρη έλεγχο των δεδομένων σας, παρέχοντάς σας μια ευέλικτη και ιδιωτική λύση αποθήκευσης."
+
+#: lib/view/schedules/index.php:124
+msgid "Harness the power of OneDrive for your backups. Set up your scheduled backups to be saved directly in your OneDrive. It's secure, integrated with your Microsoft account, and keeps your data readily accessible."
+msgstr "Αξιοποιήστε τη δύναμη του OneDrive για τα αντίγραφα ασφαλείας σας. Ρυθμίστε τα προγραμματισμένα αντίγραφα ασφαλείας σας ώστε να αποθηκεύονται απευθείας στο OneDrive. Είναι ασφαλές, ενσωματωμένο με το λογαριασμό σας στη Microsoft και διατηρεί τα δεδομένα σας εύκολα προσβάσιμα."
+
+#: lib/view/schedules/index.php:98
+msgid "Benefit from the robustness of Google Drive. Schedule your backups to be saved directly to your Google Drive account. Simple, secure, and integrated into a platform you already use."
+msgstr "Επωφεληθείτε από την ανθεκτικότητα του Google Drive. Προγραμματίστε την αποθήκευση των αντιγράφων ασφαλείας σας απευθείας στο λογαριασμό σας στο Google Drive. Απλό, ασφαλές και ενσωματωμένο σε μια πλατφόρμα που ήδη χρησιμοποιείτε."
+
+#: lib/view/schedules/index.php:85
+msgid "Manage your storage effectively with our flexible retention settings. Decide how many backups you want to keep at a time. Old backups are automatically cleared, keeping your storage neat and efficient."
+msgstr "Διαχειριστείτε αποτελεσματικά την αποθήκευσή σας με τις ευέλικτες ρυθμίσεις διατήρησης. Αποφασίστε πόσα αντίγραφα ασφαλείας θέλετε να διατηρείτε κάθε φορά. Τα παλιά αντίγραφα ασφαλείας διαγράφονται αυτόματα, διατηρώντας την αποθήκευσή σας τακτοποιημένη και αποτελεσματική."
+
+#: lib/view/schedules/index.php:77 lib/view/schedules/index.php:82
+msgid "Retention settings"
+msgstr "Ρυθμίσεις διατήρησης"
+
+#: lib/view/schedules/index.php:72
+msgid "Stay informed, not overwhelmed. Tailor your notification preferences to get updates that matter to you. Whether it's the status of each backup, or just critical alerts, control what you want to be notified about."
+msgstr "Μείνετε ενημερωμένοι, όχι καταβεβλημένοι. Προσαρμόστε τις προτιμήσεις ειδοποιήσεών σας για να λαμβάνετε τις ενημερώσεις που σας ενδιαφέρουν. Είτε πρόκειται για την κατάσταση κάθε αντιγράφου ασφαλείας, είτε μόνο για κρίσιμες ειδοποιήσεις, ελέγξτε για τι θέλετε να λαμβάνετε ειδοποιήσεις."
+
+#: lib/view/schedules/index.php:64 lib/view/schedules/index.php:69
+msgid "Notification settings"
+msgstr "Ρυθμίσεις ειδοποιήσεων"
+
+#: lib/view/schedules/index.php:59
+msgid "Never worry about forgetting to back up your site again. Choose from various scheduling options, from daily to monthly, and we'll automate the rest. Backups happen like clockwork, giving you peace of mind and a solid safety net"
+msgstr "Μην ανησυχείτε ποτέ ξανά ότι θα ξεχάσετε να δημιουργήσετε αντίγραφα ασφαλείας του ιστότοπού σας. Επιλέξτε από διάφορες επιλογές προγραμματισμού, από καθημερινό έως μηνιαίο, και εμείς θα αυτοματοποιήσουμε τα υπόλοιπα. Τα αντίγραφα ασφαλείας γίνονται σαν ρολόι, δίνοντάς σας ηρεμία και ένα σταθερό δίχτυ ασφαλείας"
+
+#: lib/view/schedules/index.php:56 lib/view/schedules/index.php:69
+#: lib/view/schedules/index.php:82 lib/view/schedules/index.php:95
+#: lib/view/schedules/index.php:108 lib/view/schedules/index.php:121
+#: lib/view/schedules/index.php:134 lib/view/schedules/index.php:147
+#: lib/view/schedules/index.php:160
+msgid "Enable this feature"
+msgstr "Ενεργοποίηση της λειτουργίας"
+
+#: lib/view/schedules/index.php:51
+msgid "Backup scheduler"
+msgstr "Προγραμματιστής αντιγράφων ασφαλείας"
+
+#: lib/view/schedules/index.php:45 lib/view/schedules/index.php:155
+#: lib/view/schedules/index.php:160
+msgid "Multisite Schedules"
+msgstr "Χρονοδιαγράμματα πολλαπλών τοποθεσιών"
+
+#: lib/view/schedules/index.php:44 lib/view/schedules/index.php:142
+#: lib/view/schedules/index.php:147
+msgid "More Storage Providers"
+msgstr "Περισσότεροι πάροχοι αποθήκευσης"
+
+#: lib/view/schedules/index.php:43 lib/view/schedules/index.php:129
+#: lib/view/schedules/index.php:134
+msgid "FTP Storage"
+msgstr "Αποθήκευση FTP"
+
+#: lib/view/schedules/index.php:42 lib/view/schedules/index.php:116
+#: lib/view/schedules/index.php:121
+msgid "OneDrive Storage"
+msgstr "Αποθήκευση OneDrive"
+
+#: lib/view/schedules/index.php:41 lib/view/schedules/index.php:103
+#: lib/view/schedules/index.php:108
+msgid "Dropbox Storage"
+msgstr "Αποθήκευση Dropbox"
+
+#: lib/view/schedules/index.php:40 lib/view/schedules/index.php:90
+#: lib/view/schedules/index.php:95
+msgid "Google Drive Storage"
+msgstr "Αποθήκευση στο Google Drive"
+
+#: lib/view/schedules/index.php:39
+msgid "Retention Settings"
+msgstr "Ρυθμίσεις διατήρησης"
+
+#: lib/view/schedules/index.php:38
+msgid "Notification Settings"
+msgstr "Ρυθμίσεις ειδοποιήσεων"
+
+#: lib/view/schedules/index.php:37 lib/view/schedules/index.php:56
+msgid "Backup Scheduler"
+msgstr "Προγραμματιστής αντιγράφων ασφαλείας"
+
+#: lib/controller/class-ai1wm-main-controller.php:741
+#: lib/controller/class-ai1wm-main-controller.php:742
+msgid "Schedules"
+msgstr "Χρονοδιαγράμματα"
+
+#: lib/model/import/class-ai1wm-import-check-encryption.php:69
+msgid "Backup is encrypted. Please provide decryption password: "
+msgstr "Η δημιουργία αντιγράφων ασφαλείας είναι κρυπτογραφημένη. Παρακαλούμε παρέχετε το συνθηματικό αποκρυπτογράφησης: "
+
+#: lib/view/export/advanced-settings.php:66
+msgid "Password-protect and encrypt backups"
+msgstr "Προστασία με κωδικό πρόσβασης και κρυπτογράφηση αντιγράφων ασφαλείας"
+
+#: lib/view/export/advanced-settings.php:53
+msgid "A password is required"
+msgstr "Απαιτείται κωδικός πρόσβασης"
+
+#: lib/view/export/advanced-settings.php:46
+msgid "Encrypt this backup with a password"
+msgstr "Προστατέψτε αυτό το αντίγραφο ασφαλείας με κωδικό πρόσβασης"
+
+#: lib/model/import/class-ai1wm-import-check-encryption.php:56
+msgid "Importing an encrypted backup is not supported on this server. The process cannot continue. <a href=\"https://help.servmask.com/knowledgebase/unable-to-encrypt-and-decrypt-backups/\" target=\"_blank\">Technical details</a>"
+msgstr "Η εισαγωγή κρυπτογραφημένου αντιγράφου ασφαλείας δεν υποστηρίζεται σε αυτόν τον διακομιστή. <a href=\"https://help.servmask.com/knowledgebase/unable-to-encrypt-and-decrypt-backups/\" target=\"_blank\">Τεχνικές λεπτομέρειες</a>"
+
+#: lib/controller/class-ai1wm-main-controller.php:884
+#: lib/view/export/advanced-settings.php:58
+msgid "The passwords do not match"
+msgstr "Οι κωδικοί δεν ταιριάζουν"
+
+#: lib/controller/class-ai1wm-main-controller.php:883
+#: lib/view/export/advanced-settings.php:56
+msgid "Repeat the password"
+msgstr "Επαναλάβετε τον κωδικό πρόσβασης"
+
+#: lib/controller/class-ai1wm-main-controller.php:931
+msgid "Submit"
+msgstr "Υποβολή"
+
+#: lib/controller/class-ai1wm-main-controller.php:879
+msgid "The backup is encrypted"
+msgstr "Το αντίγραφο ασφαλείας είναι κρυπτογραφημένο"
+
+#: lib/view/backups/backups-list.php:137
+msgid "List"
+msgstr "Λίστα"
+
+#: lib/view/backups/backups-list.php:135
+msgid "Show backup content"
+msgstr "Εμφάνιση περιεχομένου αντιγράφου ασφαλείας"
+
+#: lib/view/backups/backups-list.php:128
+msgid "Downloading is not possible because backups directory is not accessible."
+msgstr "Η λήψη δεν είναι δυνατή καθώς δεν είναι προσβάσιμος ο κατάλογος των αντιγράφων ασφαλείας."
+
+#: lib/controller/class-ai1wm-main-controller.php:929
+msgid "Reading..."
+msgstr "Πραγματοποιείται ανάγνωση..."
+
+#: lib/controller/class-ai1wm-main-controller.php:928
+msgid "List the content of the backup"
+msgstr "Εμφάνιση του περιεχομένου του αντιγράφου ασφαλείας"
+
+#: lib/controller/class-ai1wm-main-controller.php:926
+msgid "Error"
+msgstr "Σφάλμα"
+
+#: lib/view/backups/backups-list.php:101
+msgid "More"
+msgstr "Περισσότερα"
+
+#. translators: 1: Number of backups.
+#: lib/controller/class-ai1wm-main-controller.php:858
+msgid "You have %d backups"
+msgstr "Έχετε %d αντίγραφο ασφαλείας"
+
+#. translators: 1: Number of backups.
+#. translators: Numbers of backups.
+#: lib/controller/class-ai1wm-main-controller.php:856
+#: lib/view/main/backups.php:33
+msgid "You have %d backup"
+msgid_plural "You have %d backups"
+msgstr[0] "Έχετε %d αντίγραφο ασφαλείας"
+msgstr[1] "Έχετε %d αντίγραφα ασφαλείας"
+
+#. translators: 1: Error message.
+#: lib/view/updater/error.php:33
+msgid "Error: %s"
+msgstr "Σφάλμα: %s"
+
+#. translators: 1: Number of files, 2: Progress.
+#: lib/model/export/class-ai1wm-export-themes.php:109
+#: lib/model/export/class-ai1wm-export-themes.php:153
+msgid "Archiving %1$d theme files...<br />%2$d%% complete"
+msgstr "Αρχειοθέτηση %1$d αρχείων θέματος εμφάνισης ... <br />ολοκληρώθηκε %2$d%%"
+
+#: lib/view/main/contact-support.php:33
+msgid "Contact Support"
+msgstr "Επικοινωνήστε με την υποστήριξη"
+
+#: lib/model/import/class-ai1wm-import-permalinks.php:38
+msgid "Retrieving WordPress permalinks settings..."
+msgstr "Ανάκτηση των ρυθμίσεων των μόνιμων συνδέσμων του WordPress..."
+
+#: lib/view/import/avada.php:46
+msgid "» <a class=\"ai1wm-no-underline\" href=\"https://theme-fusion.com/documentation/avada/installation-maintenance/important-update-information/#clear-caches\" target=\"_blank\">Reset Avada Fusion Builder cache</a>.<br />"
+msgstr "» <a class=\"ai1wm-no-underline\" href=\"https://theme-fusion.com/documentation/avada/installation-maintenance/important-update-information/#clear-caches\" target=\"_blank\">Επαναφορά της cache του Avada Fusion Builder</a>.<br />"
+
+#: lib/view/import/avada.php:43
+msgid "» <a class=\"ai1wm-no-underline\" href=\"https://classic.oxygenbuilder.com/documentation/other/importing-exporting/#resigning\" target=\"_blank\">Re-sign Oxygen Builder shortcodes</a>.<br />"
+msgstr "» <a class=\"ai1wm-no-underline\" href=\"https://classic.oxygenbuilder.com/documentation/other/importing-exporting/#resigning\" target=\"_blank\">Εκ νέου υπογραφή των shortcodes του Oxygen Builder</a>. <br />"
+
+#: lib/view/import/avada.php:33
+msgid "» Permalinks are set to default. <a class=\"ai1wm-no-underline\" href=\"https://help.servmask.com/knowledgebase/permalinks-are-set-to-default/\" target=\"_blank\">Why?</a><br />"
+msgstr "» Οι μόνιμοι σύνδεσμοι έχουν οριστεί στις προεπιλογές. <a class=\"ai1wm-no-underline\" href=\"https://help.servmask.com/knowledgebase/permalinks-are-set-to-default/\" target=\"_blank\">Γιατί;</a><br />"
+
+#: lib/view/main/translate.php:33
+msgid "Translate"
+msgstr "Μεταφράστε"
+
+#. translators: 1: Number of files, 2: Progress.
+#: lib/model/export/class-ai1wm-export-media.php:109
+#: lib/model/export/class-ai1wm-export-media.php:153
+msgid "Archiving %1$d media files...<br />%2$d%% complete"
+msgstr "Αρχειοθέτηση %1$dαρχείων πολυμέσων...<br />%2$d%% ολοκληρώθηκε"
+
+#. translators: 1: Number of files, 2: Progress.
+#: lib/model/export/class-ai1wm-export-content.php:109
+#: lib/model/export/class-ai1wm-export-content.php:153
+msgid "Archiving %1$d content files...<br />%2$d%% complete"
+msgstr "Αρχειοθέτηση %1$d αρχείων περιεχομένου...<br />%2$d%% ολοκληρώθηκε"
+
+#: lib/controller/class-ai1wm-main-controller.php:876
+msgid "I have enough disk space"
+msgstr "Έχω αρκετό χώρο στο δίσκο"
+
+#. translators: 1: Source PHP version, 2: Target PHP version.
+#: lib/model/import/class-ai1wm-import-confirm.php:103
+msgid ""
+"Your backup is from a PHP %1$s but the site that you are importing to is PHP %2$s.\n"
+"\t\t\t\t\t\t\tThis could cause the import to fail. Technical details: https://help.servmask.com/knowledgebase/migrate-wordpress-from-php-5-to-php-7/"
+msgstr ""
+"Το αντίγραφο ασφαλείας σας είναι από PHP %1$s αλλά ο ιστότοπος που προσπαθείτε να εισάγετε είναι σε PHP %2$s. \n"
+"Αυτό μπορεί να προκαλέσει αποτυχία εισαγωγής. Τεχνικές λεπτομέρειες: https://help.servmask.com/knowledgebase/migrate-wordpress-from-php-5-to-php-7/"
+
+#: lib/view/backups/backups-list.php:51 lib/view/backups/index.php:51
+msgid "Refreshing backup list..."
+msgstr "Ανανέωση λίστας αντιγράφων ασφαλείας..."
+
+#. translators: Storage path
+#: lib/view/import/import-permissions.php:38
+msgid ""
+"<h3>Could not import site</h3>\n"
+"\t\t\t\t<p>Please ensure the directory <strong>%s</strong> has read/write permissions.</p>\n"
+"\t\t\t\t<p><a href=\"https://help.servmask.com/knowledgebase/invalid-file-permissions/\" target=\"_blank\">Technical details</a></p>"
+msgstr ""
+"<h3>Ο ιστότοπος δεν μπορούσε να εισαχθεί</h3>\n"
+"<p>Παρακαλούμε σιγουρευτείτε πως ο κατάλογος αποθήκευσης <strong>%s</strong> έχει δικαιώματα ανάγνωσης και εγγραφής.</p>\n"
+"<p><a href=\"https://help.servmask.com/knowledgebase/invalid-file-permissions/\" target=\"_blank\">Τεχνικές λεπτομέρειες</a></p>"
+
+#. translators: Storage path.
+#: lib/view/export/export-permissions.php:38
+msgid ""
+"<h3>Could not export site</h3>\n"
+"\t\t\t\t<p>Please ensure the directory <strong>%s</strong> has read/write permissions.</p>\n"
+"\t\t\t\t<p><a href=\"https://help.servmask.com/knowledgebase/invalid-file-permissions/\" target=\"_blank\">Technical details</a></p>"
+msgstr ""
+"<h3>Ο ιστότοπος δεν μπορούσε να εξαχθεί</h3>\n"
+"<p>Παρακαλούμε σιγουρευτείτε πως ο κατάλογος αποθήκευσης <strong>%s</strong> έχει δικαιώματα ανάγνωσης και εγγραφής.</p>\n"
+"<p><a href=\"https://help.servmask.com/knowledgebase/invalid-file-permissions/\" target=\"_blank\">Τεχνικές λεπτομέρειες</a></p>"
+
+#. translators: Backups path
+#: lib/view/backups/backups-permissions.php:38
+msgid ""
+"<h3>Could not restore site</h3>\n"
+"\t\t\t\t<p>Please ensure the directory <strong>%s</strong> has read/write permissions.</p>\n"
+"\t\t\t\t<p><a href=\"https://help.servmask.com/knowledgebase/invalid-file-permissions/\" target=\"_blank\">Technical details</a></p>"
+msgstr ""
+"<h3>Ο ιστότοπος δεν μπόρεσε να επαναφερθεί</h3>\n"
+"<p>Παρακαλούμε σιγουρευτείτε πως ο κατάλογος αποθήκευσης <strong>%s</strong> έχει δικαιώματα ανάγνωσης και εγγραφής.</p>\n"
+"<p><a href=\"https://help.servmask.com/knowledgebase/invalid-file-permissions/\" target=\"_blank\">Τεχνικές λεπτομέρειες</a></p>"
+
+#: lib/view/main/missing-role-capability-notice.php:37
+msgid ""
+"Your current profile role does not have Export/Import capabilities enabled.\n"
+"\t\t\t\t<a href=\"https://help.servmask.com/knowledgebase/how-to-add-import-and-export-capabilities-to-wordpress-users/\" target=\"_blank\">Technical details</a>"
+msgstr ""
+"Ο τρέχων ρόλος του προφίλ σας δεν έχει ενεργοποιημένες δυνατότητες Εξαγωγής/Εισαγωγής. \n"
+"<a href=\"https://help.servmask.com/knowledgebase/how-to-add-import-and-export-capabilities-to-wordpress-users/\" target=\"_blank\">Τεχνικές λεπτομέρειες</a>"
+
+#: lib/view/import/button-file.php:33
+msgid "To choose a file please go inside the link and click on the browse button."
+msgstr "Για να επιλέξετε ένα αρχείο παρακαλούμε πηγαίνετε μέσα στον σύνδεσμο και κάντε κλικ στο κουμπί περιήγηση."
+
+#: lib/controller/class-ai1wm-main-controller.php:874
+msgid "Finish"
+msgstr "Τέλος"
+
+#: lib/model/import/class-ai1wm-import-validate.php:87
+msgid ""
+"Please ensure your file was created with the All-in-One WP Migration plugin.\n"
+"\t\t\t\t\t\t<a href=\"https://help.servmask.com/knowledgebase/invalid-backup-file/\" target=\"_blank\">Technical details</a>"
+msgstr ""
+"Βεβαιωθείτε ότι το αρχείο σας έχει εξαχθεί χρησιμοποιώντας το πρόσθετο All-in-One WP Migration.\n"
+"<a href=\"https://help.servmask.com/knowledgebase/invalid-backup-file/\" target=\"_blank\">Τεχνικές λεπτομέρειες</a>"
+
+#: lib/model/import/class-ai1wm-import-validate.php:74
+msgid "The archive file appears to be corrupted. Follow <a href=\"https://help.servmask.com/knowledgebase/corrupted-archive/\" target=\"_blank\">this article</a> for possible fixes."
+msgstr "Το αρχείο αρχειοθέτησης είναι κατεστραμμένο. Ακολουθήστε την <a href=\"https://help.servmask.com/knowledgebase/corrupted-archive/\" target=\"_blank\"> αυτό το άρθρο </a> για να επιλύσετε το πρόβλημα."
+
+#. translators: 1: Source PHP version, 2: Target PHP version.
+#: lib/model/import/class-ai1wm-import-confirm.php:115
+msgid "Your backup is from a PHP %1$s but the site that you are importing to is PHP %2$s. This could cause the import to fail. <a href=\"https://help.servmask.com/knowledgebase/migrate-wordpress-from-php-5-to-php-7/\" target=\"_blank\">Technical details</a>"
+msgstr "Το αντίγραφο ασφαλείας σας είναι από PHP %1$s., αλλά η τοποθεσία που εισάγετε είναι PHP  %2$s. Αυτό μπορεί να προκαλέσει την αποτυχία της εισαγωγής. <a href=\"https://help.servmask.com/knowledgebase/migrate-wordpress-from-php-5-to-php-7/\" target=\"_blank\">Τεχνικές λεπτομέρειες </a>"
+
+#: lib/view/import/import-buttons.php:41
+msgid "Drag & Drop a backup to import it"
+msgstr "Σύρετε και αποθέστε ένα αντίγραφο ασφαλείας για να το εισαγάγετε"
+
+#. translators: 1: Progress, 2: Number of records.
+#: lib/model/export/class-ai1wm-export-database.php:81
+#: lib/model/export/class-ai1wm-export-database.php:192
+msgid "Exporting database...<br />%1$d%% complete<br />%2$s records saved"
+msgstr "Εξαγωγή βάσης δεδομένων... <br />%1$d%% ολοκληρώθηκε <br />%2$s εγγραφές αποθηκεύτηκαν"
+
+#: lib/controller/class-ai1wm-main-controller.php:920
+msgid "Backup restore requires the Unlimited Extension. <a href=\"https://servmask.com/products/unlimited-extension\" target=\"_blank\">Get it here</a>"
+msgstr "Η επαναφορά ενός αντιγράφου ασφαλείας είναι διαθέσιμη μέσω του Unlimited extension. <a href=\"https://servmask.com/products/unlimited-extension\" target=\"_blank\">Αποκτήστε το εδώ</a>"
+
+#: lib/controller/class-ai1wm-main-controller.php:251
+msgid "All-in-One WP Migration Command"
+msgstr "Εντολή All-in-One WP Migration"
+
+#: lib/controller/class-ai1wm-main-controller.php:847
+#: lib/model/export/class-ai1wm-export-init.php:47
+msgid "Preparing to export..."
+msgstr "Προετοιμασία για εξαγωγή..."
+
+#. translators: Human time diff
+#: lib/view/backups/backups-list.php:90
+msgid "%s ago"
+msgstr "πριν από %s"
+
+#: lib/controller/class-ai1wm-main-controller.php:843
+msgid "Your purchase ID is invalid. Please <a href=\"mailto:support@servmask.com\">contact us</a>."
+msgstr "Tο ID αγοράς σας δεν είναι έγκυρο, παρακαλώ <a href=\"mailto:support@servmask.com\">επικοινωνήστε μαζί μας</a>."
+
+#: lib/controller/class-ai1wm-main-controller.php:915
+msgid "Are you sure you want to delete this backup?"
+msgstr "Είστε σίγουροι ότι θέλετε να διαγράψετε αυτό το αντίγραφο ασφαλείας;"
+
+#: lib/controller/class-ai1wm-main-controller.php:878
+msgid "Please do not close this browser window or your import will fail"
+msgstr "Παρακαλώ μην κλείσετε το παράθυρο γιατί η εισαγωγή θα αποτύχει"
+
+#: lib/controller/class-ai1wm-main-controller.php:877
+msgid "Continue"
+msgstr "Συνέχεια"
+
+#: lib/controller/class-ai1wm-main-controller.php:875
+msgid "Proceed"
+msgstr "Συνέχεια"
+
+#: lib/controller/class-ai1wm-main-controller.php:873
+msgid "Stop import"
+msgstr "Παύση εισαγωγής"
+
+#: lib/controller/class-ai1wm-main-controller.php:854
+msgid "Stop export"
+msgstr "Παύση εισαγωγής"
+
+#: lib/controller/class-ai1wm-main-controller.php:853
+#: lib/controller/class-ai1wm-main-controller.php:872
+#: lib/controller/class-ai1wm-main-controller.php:930
+msgid "Close"
+msgstr "Κλείσιμο"
+
+#: lib/model/export/class-ai1wm-export-config.php:38
+msgid "Preparing configuration..."
+msgstr "Προετοιμασία αρχείου ρυθμίσεων ..."
+
+#. translators: Progress.
+#: lib/model/export/class-ai1wm-export-database-file.php:95
+#: lib/model/export/class-ai1wm-export-database-file.php:137
+msgid "Archiving database...<br />%d%% complete"
+msgstr "Η αρχειοθέτηση της βάσης δεδομένων...<br />%d%% ολοκληρώθηκε"
+
+#. translators: Progress.
+#: lib/model/import/class-ai1wm-import-database.php:81
+#: lib/model/import/class-ai1wm-import-database.php:1037
+msgid "Restoring database...<br />%d%% complete"
+msgstr "Επαναφορά της βάσης δεδομένων...<br />%d%% ολοκληρώθηκε"
+
+#. translators: Progress.
+#: lib/model/import/class-ai1wm-import-database-file.php:85
+#: lib/model/import/class-ai1wm-import-database-file.php:142
+msgid "Unpacking database...<br />%d%% complete"
+msgstr "Εξαγωγή της βάσης δεδομένων...<br />%d%% ολοκληρώθηκε"
+
+#: lib/controller/class-ai1wm-main-controller.php:864
+msgid "Preparing to import..."
+msgstr "Προετοιμασία για εισαγωγή..."
+
+#: lib/controller/class-ai1wm-main-controller.php:1407
+msgid "Monthly"
+msgstr "Μηνιαία"
+
+#: lib/controller/class-ai1wm-main-controller.php:1403
+msgid "Weekly"
+msgstr "Εβδομαδιαία"
+
+#: lib/model/import/class-ai1wm-import-mu-plugins.php:37
+msgid "Activating mu-plugins..."
+msgstr "Ενεργοποίηση mu-plugins..."
+
+#: lib/view/export/advanced-settings.php:97
+msgid "Do <strong>not</strong> replace email domain"
+msgstr "<strong>Μην</strong> αντικαταστήσετε το email domain"
+
+#: lib/model/import/class-ai1wm-import-blogs.php:37
+msgid "Preparing blogs..."
+msgstr "Προετοιμασία blogs."
+
+#: lib/controller/class-ai1wm-main-controller.php:842
+#: lib/view/updater/check.php:33
+msgid "Check for updates"
+msgstr "Ελεγχος για ενημερώσεις"
+
+#. Author of the plugin
+#: all-in-one-wp-migration.php
+msgid "ServMask"
+msgstr "ServMask"
+
+#. Plugin URI of the plugin
+#. Author URI of the plugin
+#: all-in-one-wp-migration.php
+msgid "https://servmask.com/"
+msgstr "https://servmask.com/"
+
+#: lib/view/import/index.php:39
+msgid "Import Site"
+msgstr "Εισαγωγή ιστότοπου"
+
+#: lib/view/import/import-buttons.php:45
+msgid "Import From"
+msgstr "Εισαγωγή από"
+
+#: lib/view/export/index.php:39
+msgid "Export Site"
+msgstr "Εξαγωγή ιστοτόπου"
+
+#: lib/view/export/help-section.php:52
+msgid "Once the file is successfully downloaded on your computer, you can import it to any of your WordPress sites."
+msgstr "Μόλις το αρχείο κατέβει με επιτυχία στον υπολογιστή σας, μπορείτε να το εισαγάγετε σε οποιονδήποτε από τους ιστότοπους του WordPress."
+
+#: lib/view/export/help-section.php:48
+msgid "Press \"Export\" button and the site archive file will pop up in your browser."
+msgstr "Πατήστε το κουμπί \"Εξαγωγή\" και το αρχείο αρχειοθέτησης του ιστοτόπου θα εμφανιστεί στο πρόγραμμα περιήγησής σας."
+
+#: lib/view/export/help-section.php:44
+msgid "In the advanced settings section you can configure more precisely the way of exporting."
+msgstr "Στην ενότητα Σύνθετες ρυθμίσεις μπορείτε να ρυθμίσετε με μεγαλύτερη ακρίβεια τον τρόπο εξαγωγής."
+
+#: lib/view/export/find-replace.php:54
+msgid "Add"
+msgstr "Προσθήκη"
+
+#: lib/view/export/find-replace.php:41
+msgid "in the database"
+msgstr "στην βάση δεδομένων"
+
+#: lib/view/export/find-replace.php:40
+msgid "<another-text>"
+msgstr "<another-text>"
+
+#: lib/view/export/find-replace.php:39 lib/view/export/find-replace.php:47
+msgid "Replace with"
+msgstr "Αντικατάσταση με"
+
+#: lib/view/export/find-replace.php:38
+msgid "<text>"
+msgstr "<text>"
+
+#: lib/view/export/button-file.php:33 lib/view/import/button-file.php:34
+msgid "File"
+msgstr "Αρχείο"
+
+#: lib/view/export/advanced-settings.php:38
+msgid "(click to expand)"
+msgstr "(κάντε κλικ για επέκταση)"
+
+#: lib/view/export/advanced-settings.php:37
+msgid "Advanced options"
+msgstr "Προχωρημένες επιλογές"
+
+#: lib/view/common/leave-feedback.php:69
+msgid "Cancel"
+msgstr "Άκυρο"
+
+#: lib/view/common/leave-feedback.php:72
+msgid "Send"
+msgstr "Αποστολή"
+
+#: lib/controller/class-ai1wm-main-controller.php:882
+#: lib/view/export/advanced-settings.php:51
+msgid "Enter a password"
+msgstr "Εισάγετε εναν κωδικό"
+
+#: lib/view/common/sidebar-right.php:41
+msgid "Leave Feedback"
+msgstr "Αφήστε σχόλια"
+
+#: lib/view/backups/index.php:59
+msgid "Create backup"
+msgstr "Δημιουργία αντιγράφου ασφαλείας"
+
+#: lib/view/backups/backups-list.php:142 lib/view/backups/backups-list.php:144
+msgid "Delete"
+msgstr "Διαγραφή"
+
+#: lib/view/backups/backups-list.php:107 lib/view/backups/backups-list.php:109
+msgid "Restore"
+msgstr "Επαναφορά"
+
+#: lib/view/backups/backups-list.php:115 lib/view/backups/backups-list.php:117
+#: lib/view/backups/backups-list.php:120 lib/view/backups/backups-list.php:122
+#: lib/view/backups/backups-list.php:130
+msgid "Download"
+msgstr "Λήψη"
+
+#: lib/view/backups/backups-list.php:43
+msgid "Size"
+msgstr "Μέγεθος"
+
+#: lib/view/backups/backups-list.php:42
+msgid "Date"
+msgstr "Ημερομηνία"
+
+#: lib/view/backups/backups-list.php:41
+msgid "Name"
+msgstr "Όνομα"
+
+#: lib/model/import/class-ai1wm-import-done.php:365
+#: lib/model/import/class-ai1wm-import-done.php:367
+#: lib/model/import/class-ai1wm-import-done.php:369
+msgid "Your site has been imported successfully!"
+msgstr "Ο ιστότοπος σας έχει εισαχθεί επιτυχώς!"
+
+#. translators: 1: Number of files, 2: Progress.
+#: lib/model/import/class-ai1wm-import-content.php:109
+#: lib/model/import/class-ai1wm-import-content.php:263
+msgid "Restoring %1$d files...<br />%2$d%% complete"
+msgstr "Επαναφορά %1$d αρχείων... <br />%2$d%% ολοκληρώθηκε"
+
+#: lib/model/export/class-ai1wm-export-download.php:43
+msgid "Renaming export file..."
+msgstr "Μετονομασία του εξαγόμενου αρχείου ..."
+
+#. translators: 1: Number of files, 2: Progress.
+#: lib/model/export/class-ai1wm-export-plugins.php:109
+#: lib/model/export/class-ai1wm-export-plugins.php:153
+msgid "Archiving %1$d plugin files...<br />%2$d%% complete"
+msgstr "Αρχειοθέτηση %1$d αρχείων πρόσθετων...<br />%2$d%% ολοκληρώθηκε"
+
+#: lib/controller/class-ai1wm-main-controller.php:722
+#: lib/controller/class-ai1wm-main-controller.php:723
+#: lib/view/backups/index.php:39
+msgid "Backups"
+msgstr "Αντίγραφα ασφαλείας"
+
+#: lib/controller/class-ai1wm-main-controller.php:713
+#: lib/controller/class-ai1wm-main-controller.php:714
+msgid "Import"
+msgstr "Εισαγωγή"
+
+#: lib/controller/class-ai1wm-main-controller.php:704
+#: lib/controller/class-ai1wm-main-controller.php:705
+msgid "Export"
+msgstr "Εξαγωγή"
+
+#: lib/view/main/multisite-notice.php:43
+msgid "Get multisite"
+msgstr "Πάρτε το Multisite"

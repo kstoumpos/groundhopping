@@ -1,0 +1,858 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Athens Groundhopper 0.1.0\n"
+"PO-Revision-Date: 2026-12-06 16:10+0200\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Domain: athens-groundhopper\n"
+
+msgid "That ground’s not on the map."
+msgstr ""
+
+msgid ""
+"The page you’re after has moved, been renamed, or never existed. Try a "
+"search, or jump straight to one of the guides below."
+msgstr ""
+
+msgid "Search"
+msgstr ""
+
+msgid "Search clubs, grounds, fixtures…"
+msgstr ""
+
+msgid "Support the AED Fund"
+msgstr ""
+
+msgid "Most amateur grounds in Athens don’t have a confirmed AED."
+msgstr ""
+
+msgid ""
+"Greek law only requires a permanently installed defibrillator at large, "
+"professional-level venues. Everywhere below that — EPSA and EPSP pitches, "
+"historic refugee clubs, women’s league grounds — is left to arrange its own."
+" Most haven’t been able to."
+msgstr ""
+
+msgid ""
+"We run <strong class=\"text-paper-light\">one campaign at a time</strong>, "
+"for one ground. Every donation happens on a third-party platform, not "
+"through us, so the running total below is never a number we typed in "
+"ourselves."
+msgstr ""
+
+msgid "Current campaign"
+msgstr ""
+
+msgid "For"
+msgstr ""
+
+msgid "No campaign running right now."
+msgstr ""
+
+msgid ""
+"Check back soon — we’ll open the next one for whichever ground needs it "
+"most."
+msgstr ""
+
+msgid "Previously funded"
+msgstr ""
+
+msgid "AED installed"
+msgstr ""
+
+msgid "Fully funded"
+msgstr ""
+
+msgid "Other ways to help"
+msgstr ""
+
+msgid "Spread the word"
+msgstr ""
+
+msgid ""
+"Most grounds get funded by groundhoppers and supporters who’ve actually "
+"stood on that terrace. Tell your club or local group about the current "
+"campaign."
+msgstr ""
+
+msgid "Flag a ground"
+msgstr ""
+
+msgid ""
+"Run or volunteer at a ground without an AED? Get in touch and we’ll get it "
+"in line for a future campaign."
+msgstr ""
+
+msgid "Already covered?"
+msgstr ""
+
+msgid ""
+"If a ground already has a working AED, let us know so we can mark it "
+"confirmed on the site."
+msgstr ""
+
+msgid "Questions"
+msgstr ""
+
+msgid "Why only one campaign at a time?"
+msgstr ""
+
+msgid ""
+"So attention and donations go to one ground until it’s actually funded, "
+"instead of being split thin across several at once."
+msgstr ""
+
+msgid "How is the next ground chosen?"
+msgstr ""
+
+msgid ""
+"We pick it directly, prioritizing grounds that don’t yet have a confirmed "
+"AED and see frequent matchday use. Know a ground that should be next? Get in"
+" touch."
+msgstr ""
+
+msgid "Where does the money actually go?"
+msgstr ""
+
+msgid ""
+"Directly to the AED unit, its installation, and a basic training session for"
+" the host club — nothing else. The donation and the running total both "
+"happen on the third-party platform linked above, not on this site."
+msgstr ""
+
+msgid "Clubs"
+msgstr ""
+
+msgid "Plays at %s"
+msgstr ""
+
+msgid "Previous"
+msgstr ""
+
+msgid "Next"
+msgstr ""
+
+msgid "No clubs added yet."
+msgstr ""
+
+msgid "Fixtures"
+msgstr ""
+
+msgid "Upcoming"
+msgstr ""
+
+msgid "Results"
+msgstr ""
+
+msgid ""
+"Fixture details are refreshed weekly. Kickoffs, grounds and prices can move "
+"— worth a quick check again a few days before you travel."
+msgstr ""
+
+msgid "No results yet."
+msgstr ""
+
+msgid "No upcoming fixtures scheduled."
+msgstr ""
+
+msgid "Grounds"
+msgstr ""
+
+msgid "%s capacity"
+msgstr ""
+
+msgid "No grounds added yet."
+msgstr ""
+
+msgid ""
+"An independent, club-neutral guide to Champions League nights, non-league "
+"Sundays and women’s football across Athens & Attica."
+msgstr ""
+
+msgid "Guide"
+msgstr ""
+
+msgid "Weekend Radar"
+msgstr ""
+
+msgid "Tickets & Law"
+msgstr ""
+
+msgid "All Grounds"
+msgstr ""
+
+msgid "All Clubs"
+msgstr ""
+
+msgid "Contact"
+msgstr ""
+
+msgid "against modern football"
+msgstr ""
+
+msgid "A Groundhopping.gr field recording"
+msgstr ""
+
+msgid "Athens & Attica, GR"
+msgstr ""
+
+msgid "Find a match tonight, anywhere in Athens."
+msgstr ""
+
+msgid ""
+"Champions League nights, non-league Sundays, women’s football — one club-"
+"neutral guide to every ground, kickoff and terrace in the city."
+msgstr ""
+
+msgid "See this weekend’s matches"
+msgstr ""
+
+msgid "Shot on every terrace in Attica"
+msgstr ""
+
+msgid "Hopping Match Finder"
+msgstr ""
+
+msgid "Month"
+msgstr ""
+
+msgid "Any month (upcoming)"
+msgstr ""
+
+msgid "Area"
+msgstr ""
+
+msgid "Any area"
+msgstr ""
+
+msgid "Athens centre"
+msgstr ""
+
+msgid "Piraeus"
+msgstr ""
+
+msgid "East Attica"
+msgstr ""
+
+msgid "West Attica"
+msgstr ""
+
+msgid "International"
+msgstr ""
+
+msgid "3rd Division"
+msgstr ""
+
+msgid "Non-League"
+msgstr ""
+
+msgid "Women’s"
+msgstr ""
+
+msgid "No upcoming fixtures yet. Try a different month or area."
+msgstr ""
+
+msgid "grounds hosting a match this weekend"
+msgstr ""
+
+msgid "Saturday"
+msgstr ""
+
+msgid "Sunday"
+msgstr ""
+
+msgid "Tickets & Law — survival notes"
+msgstr ""
+
+msgid "Bring ID"
+msgstr ""
+
+msgid ""
+"Greek clubs commonly require a valid photo ID at the gate for away and "
+"neutral supporters. Carry a passport or EU ID card, not just a photo of one."
+msgstr ""
+
+msgid "Keep it neutral on transit"
+msgstr ""
+
+msgid ""
+"Leave colours out of sight on the metro, bus and tram around derby fixtures."
+" This is a practical safety note, not a style choice."
+msgstr ""
+
+msgid "Respect the ground"
+msgstr ""
+
+msgid ""
+"Amateur grounds sit inside residential neighbourhoods. Keep noise, parking "
+"and matchday behaviour considerate — these clubs depend on local goodwill."
+msgstr ""
+
+msgid "Artificial turf"
+msgstr ""
+
+msgid "Grass"
+msgstr ""
+
+msgid "Clay"
+msgstr ""
+
+msgid "Dirt"
+msgstr ""
+
+msgid "Sand"
+msgstr ""
+
+msgid "Hybrid grass"
+msgstr ""
+
+msgid "Search results for “%1$s” on %2$s."
+msgstr ""
+
+msgid "At %s."
+msgstr ""
+
+msgid "%1$s — groundhopping guide, fixtures and matchday info. Plays at %2$s."
+msgstr ""
+
+msgid "%s — groundhopping guide, fixtures and matchday info."
+msgstr ""
+
+msgid ""
+"%1$s, %2$s — matchday guide: getting there, the terrace, and the area around"
+" it."
+msgstr ""
+
+msgid ""
+"%s — matchday guide: getting there, the terrace, and the area around it."
+msgstr ""
+
+msgid "help fund a defibrillator for this ground."
+msgstr ""
+
+msgid ""
+"Every upcoming match and recent result across Athens & Attica football — "
+"Super League down to grassroots amateur leagues and women’s football."
+msgstr ""
+
+msgid ""
+"Every club in the Athens Groundhopper guide, from historic refugee clubs to "
+"grassroots amateur league sides."
+msgstr ""
+
+msgid ""
+"Every ground in the Athens Groundhopper guide — matchday logistics, transit,"
+" and terrace notes."
+msgstr ""
+
+msgid ""
+"The independent, uncommercialized guide to Athens & Attica football — Super "
+"League, grassroots amateur leagues, and women’s football, beyond the "
+"corporate fixtures."
+msgstr ""
+
+msgid "EPSA Athens"
+msgstr ""
+
+msgid "EPS Piraeus"
+msgstr ""
+
+msgid "EPSANA (East Attica)"
+msgstr ""
+
+msgid "EPSDA (West Attica)"
+msgstr ""
+
+msgid "ESPG (Women’s)"
+msgstr ""
+
+msgid "Super League 1"
+msgstr ""
+
+msgid "Super League 2"
+msgstr ""
+
+msgid "Gamma Ethniki"
+msgstr ""
+
+msgid "AED confirmed on site"
+msgstr ""
+
+msgid "No AED confirmed on site"
+msgstr ""
+
+msgid "AED status unverified"
+msgstr ""
+
+msgid "Live now"
+msgstr ""
+
+msgid "Full time"
+msgstr ""
+
+msgid "Postponed"
+msgstr ""
+
+msgid ""
+"No fixtures match those filters right now. Try a different month, area or "
+"tier."
+msgstr ""
+
+msgid "GROUNDHOPPING.GR // THE INDEPENDENT ATHENS FOOTBALL RADAR"
+msgstr ""
+
+msgid "KEEP IT NEUTRAL ON METRO & PUBLIC TRANSIT"
+msgstr ""
+
+msgid "SUPPORT BOTH MEN’S EPSA & WOMEN’S LEAGUES (WFL)"
+msgstr ""
+
+msgid "RESPECT THE NEIGHBORHOODS & LOCAL TERRACES"
+msgstr ""
+
+msgid "GROUNDHOPPING.GR // AGAINST MODERN FOOTBALL"
+msgstr ""
+
+msgid "Athens Concrete & Terrace Archive"
+msgstr ""
+
+msgid "General question"
+msgstr ""
+
+msgid "Fixture or ground correction"
+msgstr ""
+
+msgid "I run or represent a club"
+msgstr ""
+
+msgid "Partnership or press"
+msgstr ""
+
+msgid "Something else"
+msgstr ""
+
+msgid "Ground guide"
+msgstr ""
+
+msgid ""
+"%d fixture this weekend doesn’t have a confirmed ground location yet, so it "
+"isn’t shown on the map."
+msgstr ""
+
+msgid ""
+"%d fixtures this weekend don’t have a confirmed ground location yet, so they"
+" aren’t shown on the map."
+msgstr ""
+
+msgid "Select Saturday or Sunday to see this weekend’s matches."
+msgstr ""
+
+msgid "%1$s vs %2$s"
+msgstr ""
+
+msgid "Nothing found."
+msgstr ""
+
+msgid ""
+"Thanks — your message is on its way. We usually reply within a few days."
+msgstr ""
+
+msgid ""
+"Please fill in your name, a valid email address and a message of at least a "
+"few words."
+msgstr ""
+
+msgid "The form expired before it was sent. Please try again."
+msgstr ""
+
+msgid "Too many messages in a short time. Please try again in an hour."
+msgstr ""
+
+msgid "Get in touch."
+msgstr ""
+
+msgid ""
+"Spotted a wrong kickoff time, run a club we should feature, or just have a "
+"question about a matchday in Athens? Send us a message."
+msgstr ""
+
+msgid "Corrections"
+msgstr ""
+
+msgid ""
+"Include the match or ground and what changed — we check it against the "
+"league before updating."
+msgstr ""
+
+msgid "Tell us about your ground, matchday and how visitors can find you."
+msgstr ""
+
+msgid "Language"
+msgstr ""
+
+msgid "Write in English or Greek — whichever you prefer."
+msgstr ""
+
+msgid "Name"
+msgstr ""
+
+msgid "Email"
+msgstr ""
+
+msgid "Topic"
+msgstr ""
+
+msgid "Message"
+msgstr ""
+
+msgid "We only use your details to reply to this message."
+msgstr ""
+
+msgid "Send message"
+msgstr ""
+
+msgid "AED Campaigns"
+msgstr ""
+
+msgid "Posts"
+msgstr ""
+
+msgid "Pages"
+msgstr ""
+
+msgid "Results for “%s”."
+msgstr ""
+
+msgid "Nothing found for “%s”."
+msgstr ""
+
+msgid "Why this ground needs an AED"
+msgstr ""
+
+msgid "Club info"
+msgstr ""
+
+msgid "Home ground"
+msgstr ""
+
+msgid "Address"
+msgstr ""
+
+msgid "GGA code"
+msgstr ""
+
+msgid "Union"
+msgstr ""
+
+msgid "Fixture"
+msgstr ""
+
+msgid "vs"
+msgstr ""
+
+msgid "Updated weekly — confirm again a few days out"
+msgstr ""
+
+msgid "Ground"
+msgstr ""
+
+msgid "Door"
+msgstr ""
+
+msgid "Vibe:"
+msgstr ""
+
+msgid "Transit:"
+msgstr ""
+
+msgid "Ground Guide & Area Tips"
+msgstr ""
+
+msgid "Ground facts"
+msgstr ""
+
+msgid "Surface"
+msgstr ""
+
+msgid "Dimensions"
+msgstr ""
+
+msgid "Capacity"
+msgstr ""
+
+msgid "Changing rooms"
+msgstr ""
+
+msgid "Lighting"
+msgstr ""
+
+msgid "Stands"
+msgstr ""
+
+msgid "Yes"
+msgstr ""
+
+msgid "No"
+msgstr ""
+
+msgid "AED"
+msgstr ""
+
+msgid "AED fund"
+msgstr ""
+
+msgid "No AED campaign running for this ground yet."
+msgstr ""
+
+msgid "Funds raised toward this ground’s AED"
+msgstr ""
+
+msgid "%1$s raised of %2$s"
+msgstr ""
+
+msgid "Donate on the platform"
+msgstr ""
+
+msgid "Full campaign details"
+msgstr ""
+
+msgid "Door:"
+msgstr ""
+
+msgid ""
+"You’re on the list. We’ll be in touch when there’s news — and when the app "
+"is ready."
+msgstr ""
+
+msgid "That email address doesn’t look right. Please check it and try again."
+msgstr ""
+
+msgid "Please tick the box so we know it’s OK to email you."
+msgstr ""
+
+msgid "Too many attempts in a short time. Please try again in an hour."
+msgstr ""
+
+msgid "Mailing list"
+msgstr ""
+
+msgid "Stay in the loop."
+msgstr ""
+
+msgid ""
+"Sign up to hear our news first — new grounds and leagues on the site, "
+"matchday picks, and early access to the Groundhopping.gr app, coming soon."
+msgstr ""
+
+msgid "Email address"
+msgstr ""
+
+msgid "you@example.com"
+msgstr ""
+
+msgid "Subscribe"
+msgstr ""
+
+msgid ""
+"I’d like to receive emails from Groundhopping.gr. I can unsubscribe at any "
+"time."
+msgstr ""
+
+msgid "Home"
+msgstr ""
+
+msgid "Athens & Attica · EN / GR"
+msgstr ""
+
+msgid "Find a match *tonight*, anywhere in Athens."
+msgstr ""
+
+msgid ""
+"Super League 2 nights, non-league Sundays, women's football — one club-"
+"neutral guide to every ground, kickoff and terrace in the city."
+msgstr ""
+
+msgid "See this weekend's matches"
+msgstr ""
+
+msgid "EPSA · EPSP · Amateur football"
+msgstr ""
+
+msgid "Sunday league, *real* stakes."
+msgstr ""
+
+msgid ""
+"Grassroots football across Attica — no half-empty stands, no corporate "
+"script, just the game as it's meant to be."
+msgstr ""
+
+msgid "WFL · Women's Football League"
+msgstr ""
+
+msgid "Women's football, *undiluted*."
+msgstr ""
+
+msgid ""
+"Top-flight women's football in Athens — the same passion, a fraction of the "
+"attention."
+msgstr ""
+
+msgid "Super League 2 — refugee clubs, real history"
+msgstr ""
+
+msgid "Amateur football, Athens-style"
+msgstr ""
+
+msgid "Top-flight women’s football, Athens"
+msgstr ""
+
+msgid "Top-flight women's football, Athens"
+msgstr ""
+
+msgid "Main menu"
+msgstr ""
+
+msgid "Open menu"
+msgstr ""
+
+msgid "Close menu"
+msgstr ""
+
+msgid "Club stories"
+msgstr ""
+
+msgid "Big moments"
+msgstr ""
+
+msgid "People"
+msgstr ""
+
+msgid "Blog"
+msgstr ""
+
+msgid "This story is currently available in Greek only."
+msgstr ""
+
+msgid "This story is currently available in English only."
+msgstr ""
+
+msgid "Read the story"
+msgstr ""
+
+msgid "Stories from the terraces."
+msgstr ""
+
+msgid ""
+"Club histories, great days and the people who keep amateur football in "
+"Athens going — told from the stands."
+msgstr ""
+
+msgid "Story categories"
+msgstr ""
+
+msgid "All stories"
+msgstr ""
+
+msgid "The first stories are on their way."
+msgstr ""
+
+msgid "Know a club story that deserves telling?"
+msgstr ""
+
+msgid "Tell us about it."
+msgstr ""
+
+msgid "Clubs in this story"
+msgstr ""
+
+msgid "Grounds in this story"
+msgstr ""
+
+msgid "More stories"
+msgstr ""
+
+msgid "From the blog"
+msgstr ""
+
+msgid "%d min read"
+msgid_plural "%d min read"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: social network name, e.g. Facebook
+msgid "Groundhopping.gr on %s"
+msgstr ""
+
+msgid "Follow us"
+msgstr ""
+
+msgid "Matchday photos, weekend picks and news from the grounds."
+msgstr ""
+
+msgid "You can also message us on social media."
+msgstr ""
+
+msgid "Or follow us"
+msgstr ""
+
+# Accessibility (skip link, ticker pause, hero slideshow controls)
+msgid "Skip to content"
+msgstr ""
+
+msgid "Pause scrolling text"
+msgstr ""
+
+msgid "Resume scrolling text"
+msgstr ""
+
+msgid "Pause slideshow"
+msgstr ""
+
+msgid "Play slideshow"
+msgstr ""
+
+#. translators: 1: slide number, 2: total slides
+#, php-format
+msgid "Show slide %1$d of %2$d"
+msgstr ""
+
+# Legal pages (inc/legal.php, page-legal.php)
+msgid "Terms of Use"
+msgstr ""
+
+msgid "Privacy Policy"
+msgstr ""
+
+msgid "Cookie Policy"
+msgstr ""
+
+msgid "Legal pages"
+msgstr ""
+
+#. translators: %s: date
+#, php-format
+msgid "Last updated: %s"
+msgstr ""
+
+# Cookie consent banner (inc/consent.php)
+msgid "Cookies"
+msgstr ""
+
+msgid "This site uses cookies to improve your experience. Do you agree?"
+msgstr ""
+
+msgid "Accept cookies"
+msgstr ""
+
+msgid "Reject"
+msgstr ""
+
+msgid "Cookie settings"
+msgstr ""
+
+msgid "Admin preview: Google Analytics isn’t connected yet, so visitors don’t see this banner."
+msgstr ""
