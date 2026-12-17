@@ -320,23 +320,47 @@ function ag_render_post_related_box( $post ) {
 			'fields'         => 'ids',
 			'no_found_rows'  => true,
 		) );
-		printf( '<p style="margin:12px 0 4px"><strong>%s</strong></p>', esc_html( $label ) );
+		printf(
+			'<p style="margin:12px 0 4px"><strong>%s</strong> <span class="description ag-related-count" data-target="ag-related-%s">(%d)</span></p>',
+			esc_html( $label ),
+			esc_attr( $type ),
+			count( $selected )
+		);
 		printf( '<input type="search" placeholder="Αναζήτηση…" class="ag-related-filter" data-target="ag-related-%1$s" style="width:100%%;margin-bottom:4px">', esc_attr( $type ) );
-		printf( '<select multiple id="ag-related-%1$s" name="ag_related_%1$s[]" size="8" style="width:100%%">', esc_attr( $type ) );
+		printf(
+			'<div id="ag-related-%1$s" class="ag-related-list" style="max-height:190px;overflow-y:auto;border:1px solid #dcdcde;border-radius:4px;padding:4px 8px;background:#fff">',
+			esc_attr( $type )
+		);
 		foreach ( $items as $id ) {
-			printf( '<option value="%d"%s>%s</option>', (int) $id, selected( in_array( (int) $id, $selected, true ), true, false ), esc_html( get_the_title( $id ) ) );
+			printf(
+				'<label class="ag-related-row" style="display:block;padding:3px 0;cursor:pointer"><input type="checkbox" class="ag-related-checkbox" name="ag_related_%1$s[]" value="%2$d"%3$s> %4$s</label>',
+				esc_attr( $type ),
+				(int) $id,
+				checked( in_array( (int) $id, $selected, true ), true, false ),
+				esc_html( get_the_title( $id ) )
+			);
 		}
-		echo '</select>';
+		echo '</div>';
 	}
-	echo '<p class="description">Ctrl/Cmd + κλικ για πολλαπλή επιλογή.</p>';
+	echo '<p class="description">Τσεκάρισε όσες χρειάζεσαι· μπορείς να διαλέξεις παραπάνω από μία.</p>';
 	?>
 	<script>
 	document.querySelectorAll( '.ag-related-filter' ).forEach( function ( input ) {
 		input.addEventListener( 'input', function () {
 			var q = input.value.toLocaleLowerCase( 'el' );
-			document.getElementById( input.dataset.target ).querySelectorAll( 'option' ).forEach( function ( o ) {
-				o.hidden = q && ! o.selected && -1 === o.textContent.toLocaleLowerCase( 'el' ).indexOf( q );
+			document.getElementById( input.dataset.target ).querySelectorAll( '.ag-related-row' ).forEach( function ( row ) {
+				var isChecked = row.querySelector( 'input' ).checked;
+				row.hidden = q && ! isChecked && -1 === row.textContent.toLocaleLowerCase( 'el' ).indexOf( q );
 			} );
+		} );
+	} );
+	document.querySelectorAll( '.ag-related-list' ).forEach( function ( list ) {
+		var counter = document.querySelector( '.ag-related-count[data-target="' + list.id + '"]' );
+		if ( ! counter ) {
+			return;
+		}
+		list.addEventListener( 'change', function () {
+			counter.textContent = '(' + list.querySelectorAll( '.ag-related-checkbox:checked' ).length + ')';
 		} );
 	} );
 	</script>
